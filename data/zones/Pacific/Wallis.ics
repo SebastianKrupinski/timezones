@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sebastiankrupinski/timezones//NONSGML tzdb 2026f//EN
+BEGIN:VTIMEZONE
+TZID:Pacific/Wallis
+TZURL:https://raw.githubusercontent.com/SebastianKrupinski/timezones/main/d
+ ata/zones/Pacific/Wallis.ics
+X-LIC-LOCATION:Pacific/Wallis
+X-PROLEPTIC-TZNAME:LMT
+BEGIN:STANDARD
+TZNAME:+12
+TZOFFSETFROM:+121520
+TZOFFSETTO:+1200
+DTSTART:19010101T000000
+END:STANDARD
+END:VTIMEZONE
+END:VCALENDAR

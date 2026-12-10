@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sebastiankrupinski/timezones//NONSGML tzdb 2026f//EN
+BEGIN:VTIMEZONE
+TZID:America/Dominica
+TZURL:https://raw.githubusercontent.com/SebastianKrupinski/timezones/main/d
+ ata/zones/America/Dominica.ics
+X-LIC-LOCATION:America/Dominica
+X-PROLEPTIC-TZNAME:LMT
+BEGIN:STANDARD
+TZNAME:AST
+TZOFFSETFROM:-040536
+TZOFFSETTO:-0400
+DTSTART:19110701T000100
+END:STANDARD
+END:VTIMEZONE
+END:VCALENDAR

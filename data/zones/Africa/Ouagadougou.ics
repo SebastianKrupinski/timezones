@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sebastiankrupinski/timezones//NONSGML tzdb 2026f//EN
+BEGIN:VTIMEZONE
+TZID:Africa/Ouagadougou
+TZURL:https://raw.githubusercontent.com/SebastianKrupinski/timezones/main/d
+ ata/zones/Africa/Ouagadougou.ics
+X-LIC-LOCATION:Africa/Ouagadougou
+X-PROLEPTIC-TZNAME:LMT
+BEGIN:STANDARD
+TZNAME:GMT
+TZOFFSETFROM:-000604
+TZOFFSETTO:+0000
+DTSTART:19120101T000000
+END:STANDARD
+END:VTIMEZONE
+END:VCALENDAR

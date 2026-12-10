@@ -1,0 +1,26 @@
+{
+  "canonical": {
+    "Europe/Warsaw": "Europe/Warsaw",
+    "Asia/Calcutta": "Asia/Kolkata",
+    "Europe/Kiev": "Europe/Kyiv",
+    "US/Eastern": "America/New_York",
+    "UTC": "Etc/UTC",
+    "America/Godthab": "America/Nuuk",
+    "Pacific Standard Time": "America/Los_Angeles",
+    "India Standard Time": "Asia/Kolkata",
+    "W. Europe Standard Time": "Europe/Berlin",
+    "europe/warsaw": "Europe/Warsaw",
+    "asia/calcutta": "Asia/Kolkata",
+    "Mars/Olympus": null,
+    "": null
+  },
+  "countries": {
+    "PL": [
+      "Europe/Warsaw"
+    ],
+    "pl": [
+      "Europe/Warsaw"
+    ],
+    "ZZ": []
+  }
+}

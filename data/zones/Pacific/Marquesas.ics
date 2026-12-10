@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sebastiankrupinski/timezones//NONSGML tzdb 2026f//EN
+BEGIN:VTIMEZONE
+TZID:Pacific/Marquesas
+TZURL:https://raw.githubusercontent.com/SebastianKrupinski/timezones/main/d
+ ata/zones/Pacific/Marquesas.ics
+X-LIC-LOCATION:Pacific/Marquesas
+X-PROLEPTIC-TZNAME:LMT
+BEGIN:STANDARD
+TZNAME:-0930
+TZOFFSETFROM:-0918
+TZOFFSETTO:-0930
+DTSTART:19121001T000000
+END:STANDARD
+END:VTIMEZONE
+END:VCALENDAR

@@ -1,0 +1,15 @@
+timezones
+Code (generator, TypeScript and PHP wrappers): GNU Affero General Public
+License v3.0 or later, see LICENSE.
+
+This package contains data derived from:
+
+IANA Time Zone Database (tzdata, tzcode)
+  https://www.iana.org/time-zones
+  The tz database is in the public domain.
+
+Unicode CLDR (common/supplemental/windowsZones.xml), used for the Windows
+time zone name mapping ("windows" in data/timezones.json and data/timezones.php)
+  https://cldr.unicode.org
+  Copyright © 1991-2026 Unicode, Inc.
+  Distributed under the Unicode License v3: https://www.unicode.org/license.txt

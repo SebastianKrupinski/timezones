@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sebastiankrupinski/timezones//NONSGML tzdb 2026f//EN
+BEGIN:VTIMEZONE
+TZID:Indian/Comoro
+TZURL:https://raw.githubusercontent.com/SebastianKrupinski/timezones/main/d
+ ata/zones/Indian/Comoro.ics
+X-LIC-LOCATION:Indian/Comoro
+X-PROLEPTIC-TZNAME:LMT
+BEGIN:STANDARD
+TZNAME:EAT
+TZOFFSETFROM:+025304
+TZOFFSETTO:+0300
+DTSTART:19110701T000000
+END:STANDARD
+END:VTIMEZONE
+END:VCALENDAR

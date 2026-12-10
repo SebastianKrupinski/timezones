@@ -1,0 +1,94 @@
+/**
+ * Time zones from the IANA tz database (with CLDR Windows names), from
+ * data/timezones.json: look a zone up by any of its names and get its
+ * metadata and its history as iCalendar VTIMEZONE observances.
+ */
+import timezones from '../../data/timezones.json' with { type: 'json' };
+import type { ZoneEntry } from './types.ts';
+
+export type { Observance, Rule, ZoneEntry } from './types.ts';
+
+/** A zone entry with its canonical id */
+export interface Zone extends ZoneEntry {
+  id: string;
+}
+
+/** Contents of data/timezones.json */
+export interface TimezonesData {
+  /** IANA tz database release, e.g. "2026f" */
+  tzdb: string;
+  /** CLDR release the Windows names come from */
+  cldr: string;
+  zones: Record<string, ZoneEntry>;
+  /** Legacy name -> canonical id */
+  aliases: Record<string, string>;
+  /** Windows name -> canonical id (CLDR default territory) */
+  windows: Record<string, string>;
+  /** ISO 3166 code -> English name */
+  countries: Record<string, string>;
+}
+
+/** The raw data, as in data/timezones.json; treat it as read-only */
+export const data = timezones as unknown as TimezonesData;
+
+/** IANA tz database release the data was built from, e.g. "2026f" */
+export const tzdb: string = data.tzdb;
+/** CLDR release the Windows names come from */
+export const cldr: string = data.cldr;
+
+/** Canonical zone ids, sorted */
+export function zoneIds(): string[] {
+  return Object.keys(data.zones);
+}
+
+/** Whether the id is a canonical zone id (not an alias or Windows name) */
+export function isZone(id: string): boolean {
+  return Object.hasOwn(data.zones, id);
+}
+
+let lowercased: Map<string, string> | null = null;
+
+/**
+ * The canonical zone id for a zone id, legacy alias (Asia/Calcutta) or
+ * Windows name (India Standard Time); case-insensitive. Null when unknown.
+ */
+export function canonical(name: string): string | null {
+  if (typeof name !== 'string' || name === '') return null;
+  if (isZone(name)) return name;
+  if (Object.hasOwn(data.aliases, name)) return data.aliases[name] ?? null;
+  if (Object.hasOwn(data.windows, name)) return data.windows[name] ?? null;
+  if (!lowercased) {
+    lowercased = new Map();
+    for (const [key, id] of [...Object.entries(data.windows), ...Object.entries(data.aliases)]) lowercased.set(key.toLowerCase(), id);
+    for (const id of Object.keys(data.zones)) lowercased.set(id.toLowerCase(), id);
+  }
+  return lowercased.get(name.toLowerCase()) ?? null;
+}
+
+/** A zone by any name canonical() accepts; null when unknown */
+export function zone(name: string): Zone | null {
+  const id = canonical(name);
+  const entry = id === null ? undefined : data.zones[id];
+  return id === null || !entry ? null : { id, ...entry };
+}
+
+/** Legacy name -> canonical zone id */
+export function aliases(): Record<string, string> {
+  return { ...data.aliases };
+}
+
+/** Windows time zone name -> canonical zone id (CLDR default territory) */
+export function windowsZones(): Record<string, string> {
+  return { ...data.windows };
+}
+
+/** ISO 3166 country code -> English name */
+export function countries(): Record<string, string> {
+  return { ...data.countries };
+}
+
+/** Canonical zone ids of a country (ISO 3166 code, case-insensitive) */
+export function zonesOfCountry(code: string): string[] {
+  const upper = code.toUpperCase();
+  return Object.entries(data.zones).filter(([, entry]) => entry.countries.includes(upper)).map(([id]) => id);
+}

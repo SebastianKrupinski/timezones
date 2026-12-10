@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sebastiankrupinski/timezones//NONSGML tzdb 2026f//EN
+BEGIN:VTIMEZONE
+TZID:Pacific/Guadalcanal
+TZURL:https://raw.githubusercontent.com/SebastianKrupinski/timezones/main/d
+ ata/zones/Pacific/Guadalcanal.ics
+X-LIC-LOCATION:Pacific/Guadalcanal
+X-PROLEPTIC-TZNAME:LMT
+BEGIN:STANDARD
+TZNAME:+11
+TZOFFSETFROM:+103948
+TZOFFSETTO:+1100
+DTSTART:19121001T000000
+END:STANDARD
+END:VTIMEZONE
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sebastiankrupinski/timezones//NONSGML tzdb 2026f//EN
+BEGIN:VTIMEZONE
+TZID:America/Guadeloupe
+TZURL:https://raw.githubusercontent.com/SebastianKrupinski/timezones/main/d
+ ata/zones/America/Guadeloupe.ics
+X-LIC-LOCATION:America/Guadeloupe
+X-PROLEPTIC-TZNAME:LMT
+BEGIN:STANDARD
+TZNAME:AST
+TZOFFSETFROM:-040608
+TZOFFSETTO:-0400
+DTSTART:19110608T000000
+END:STANDARD
+END:VTIMEZONE
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sebastiankrupinski/timezones//NONSGML tzdb 2026f//EN
+BEGIN:VTIMEZONE
+TZID:Pacific/Tahiti
+TZURL:https://raw.githubusercontent.com/SebastianKrupinski/timezones/main/d
+ ata/zones/Pacific/Tahiti.ics
+X-LIC-LOCATION:Pacific/Tahiti
+X-PROLEPTIC-TZNAME:LMT
+BEGIN:STANDARD
+TZNAME:-10
+TZOFFSETFROM:-095816
+TZOFFSETTO:-1000
+DTSTART:19121001T000000
+END:STANDARD
+END:VTIMEZONE
+END:VCALENDAR

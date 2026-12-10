@@ -1,0 +1,40 @@
+{
+    "name": "sebastiankrupinski/timezones",
+    "description": "IANA time zone data as readable JSON and PHP arrays, with iCalendar VTIMEZONE files for every zone, legacy aliases, Windows names and small PHP and TypeScript wrappers",
+    "type": "library",
+    "license": "AGPL-3.0-or-later",
+    "keywords": [
+        "timezone",
+        "tzdb",
+        "iana",
+        "olson",
+        "dst",
+        "windows",
+        "icalendar",
+        "vtimezone",
+        "ics"
+    ],
+    "homepage": "https://github.com/SebastianKrupinski/timezones",
+    "require": {
+        "php": ">=8.2"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "SebastianKrupinski\\TimeZones\\": "php/src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "SebastianKrupinski\\TimeZones\\Tests\\": "tests/php/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}

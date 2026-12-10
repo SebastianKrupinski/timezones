@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sebastiankrupinski/timezones//NONSGML tzdb 2026f//EN
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+TZURL:https://raw.githubusercontent.com/SebastianKrupinski/timezones/main/d
+ ata/zones/Asia/Riyadh.ics
+X-LIC-LOCATION:Asia/Riyadh
+X-PROLEPTIC-TZNAME:LMT
+BEGIN:STANDARD
+TZNAME:+03
+TZOFFSETFROM:+030652
+TZOFFSETTO:+0300
+DTSTART:19470314T000000
+END:STANDARD
+END:VTIMEZONE
+END:VCALENDAR

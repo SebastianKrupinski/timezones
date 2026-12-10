@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sebastiankrupinski/timezones//NONSGML tzdb 2026f//EN
+BEGIN:VTIMEZONE
+TZID:America/Anguilla
+TZURL:https://raw.githubusercontent.com/SebastianKrupinski/timezones/main/d
+ ata/zones/America/Anguilla.ics
+X-LIC-LOCATION:America/Anguilla
+X-PROLEPTIC-TZNAME:LMT
+BEGIN:STANDARD
+TZNAME:AST
+TZOFFSETFROM:-041216
+TZOFFSETTO:-0400
+DTSTART:19120302T000000
+END:STANDARD
+END:VTIMEZONE
+END:VCALENDAR

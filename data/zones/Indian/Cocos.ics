@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sebastiankrupinski/timezones//NONSGML tzdb 2026f//EN
+BEGIN:VTIMEZONE
+TZID:Indian/Cocos
+TZURL:https://raw.githubusercontent.com/SebastianKrupinski/timezones/main/d
+ ata/zones/Indian/Cocos.ics
+X-LIC-LOCATION:Indian/Cocos
+X-PROLEPTIC-TZNAME:LMT
+BEGIN:STANDARD
+TZNAME:+0630
+TZOFFSETFROM:+062740
+TZOFFSETTO:+0630
+DTSTART:19000101T000000
+END:STANDARD
+END:VTIMEZONE
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sebastiankrupinski/timezones//NONSGML tzdb 2026f//EN
+BEGIN:VTIMEZONE
+TZID:Pacific/Gambier
+TZURL:https://raw.githubusercontent.com/SebastianKrupinski/timezones/main/d
+ ata/zones/Pacific/Gambier.ics
+X-LIC-LOCATION:Pacific/Gambier
+X-PROLEPTIC-TZNAME:LMT
+BEGIN:STANDARD
+TZNAME:-09
+TZOFFSETFROM:-085948
+TZOFFSETTO:-0900
+DTSTART:19121001T000000
+END:STANDARD
+END:VTIMEZONE
+END:VCALENDAR

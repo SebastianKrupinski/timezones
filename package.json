@@ -1,0 +1,55 @@
+{
+  "name": "@sebastiankrupinski/timezones",
+  "version": "2026.6.0",
+  "description": "IANA time zone data as readable JSON and PHP arrays, with iCalendar VTIMEZONE files for every zone, legacy aliases, Windows names and small TypeScript and PHP wrappers",
+  "license": "AGPL-3.0-or-later",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./ts/dist/index.d.ts",
+      "default": "./ts/dist/index.js"
+    },
+    "./timezones.json": "./data/timezones.json"
+  },
+  "files": [
+    "ts/dist",
+    "ts/src",
+    "data/timezones.json",
+    "NOTICE",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node -e \"require('node:fs').rmSync('ts/dist', { recursive: true, force: true })\" && tsc -p tsconfig.build.json",
+    "typecheck": "npm run build && tsc -p tsconfig.json",
+    "prepare": "npm run build",
+    "pretest": "npm run build",
+    "test": "node --test \"tests/ts/**/*.test.ts\"",
+    "data": "node generator/build.ts",
+    "data:check": "node generator/build.ts --check",
+    "data:latest": "node generator/build.ts --latest"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.0",
+    "typescript": "^7.0.2"
+  },
+  "keywords": [
+    "timezone",
+    "tzdb",
+    "iana",
+    "olson",
+    "dst",
+    "windows",
+    "icalendar",
+    "vtimezone",
+    "ics"
+  ],
+  "homepage": "https://github.com/SebastianKrupinski/timezones",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SebastianKrupinski/timezones.git"
+  }
+}

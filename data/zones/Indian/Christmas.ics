@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sebastiankrupinski/timezones//NONSGML tzdb 2026f//EN
+BEGIN:VTIMEZONE
+TZID:Indian/Christmas
+TZURL:https://raw.githubusercontent.com/SebastianKrupinski/timezones/main/d
+ ata/zones/Indian/Christmas.ics
+X-LIC-LOCATION:Indian/Christmas
+X-PROLEPTIC-TZNAME:LMT
+BEGIN:STANDARD
+TZNAME:+07
+TZOFFSETFROM:+070252
+TZOFFSETTO:+0700
+DTSTART:18950201T000000
+END:STANDARD
+END:VTIMEZONE
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sebastiankrupinski/timezones//NONSGML tzdb 2026f//EN
+BEGIN:VTIMEZONE
+TZID:Africa/Libreville
+TZURL:https://raw.githubusercontent.com/SebastianKrupinski/timezones/main/d
+ ata/zones/Africa/Libreville.ics
+X-LIC-LOCATION:Africa/Libreville
+X-PROLEPTIC-TZNAME:LMT
+BEGIN:STANDARD
+TZNAME:WAT
+TZOFFSETFROM:+003748
+TZOFFSETTO:+0100
+DTSTART:19120101T000000
+END:STANDARD
+END:VTIMEZONE
+END:VCALENDAR
