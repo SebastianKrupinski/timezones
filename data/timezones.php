@@ -3714,7 +3714,7 @@ return [
       ]
     ],
     'America/Puerto_Rico' => [
-      'countries' => ['PR'],
+      'countries' => ['PR', 'BL', 'BQ', 'MF', 'SX'],
       'coordinates' => [18.4683, -66.1061],
       'comment' => '',
       'proleptic' => 'LMT',
@@ -7649,7 +7649,7 @@ return [
       ]
     ],
     'Europe/Belgrade' => [
-      'countries' => ['RS'],
+      'countries' => ['RS', 'ME'],
       'coordinates' => [44.8333, 20.5],
       'comment' => '',
       'proleptic' => 'LMT',
@@ -7669,7 +7669,7 @@ return [
       ]
     ],
     'Europe/Berlin' => [
-      'countries' => ['DE'],
+      'countries' => ['DE', 'SJ'],
       'coordinates' => [52.5, 13.3667],
       'comment' => 'most of Germany',
       'proleptic' => 'LMT',
@@ -8070,7 +8070,7 @@ return [
       ]
     ],
     'Europe/Helsinki' => [
-      'countries' => ['FI'],
+      'countries' => ['FI', 'AX'],
       'coordinates' => [60.1667, 24.9667],
       'comment' => '',
       'proleptic' => 'LMT',
@@ -8865,7 +8865,7 @@ return [
       ]
     ],
     'Europe/Prague' => [
-      'countries' => ['CZ'],
+      'countries' => ['CZ', 'SK'],
       'coordinates' => [50.0833, 14.4333],
       'comment' => '',
       'proleptic' => 'LMT',
@@ -8927,7 +8927,7 @@ return [
       ]
     ],
     'Europe/Rome' => [
-      'countries' => ['IT'],
+      'countries' => ['IT', 'SM', 'VA'],
       'coordinates' => [41.9, 12.4833],
       'comment' => '',
       'proleptic' => 'LMT',
@@ -9412,7 +9412,7 @@ return [
       ]
     ],
     'Europe/Zurich' => [
-      'countries' => ['CH'],
+      'countries' => ['CH', 'DE'],
       'coordinates' => [47.3833, 8.5333],
       'comment' => '',
       'proleptic' => 'LMT',

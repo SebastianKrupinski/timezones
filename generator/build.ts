@@ -195,7 +195,10 @@ function parseCoordinates(value: string): [number, number] {
   return [degrees(match[1], match[2], match[3], match[4]), degrees(match[5], match[6], match[7], match[8])];
 }
 
-/** zone.tab (one country per line, matches the backzone build) with zone1970.tab as fallback */
+/**
+ * zone.tab (one country per line, matches the backzone build) with zone1970.tab as fallback;
+ * rows of linked ids are kept under the link and folded into their zone by the caller
+ */
 function parseZoneMetadata(zoneTab: string, zone1970Tab: string): Map<string, ZoneMetadata> {
   const metadata = new Map<string, ZoneMetadata>();
   for (const [codes = '', coordinates = '', id = '', comment = ''] of tabLines(zone1970Tab)) {
@@ -313,6 +316,15 @@ async function build(): Promise<Output> {
     for (const name of links.keys()) {
       const target = canonical(name);
       if (target) aliases.push([name, target]);
+    }
+
+    for (const [id, info] of metadata) {
+      if (zoneSet.has(id)) continue;
+      const target = canonical(id);
+      if (!target) continue;
+      const entry = metadata.get(target);
+      if (entry) entry.countries = [...new Set([...entry.countries, ...info.countries])];
+      else metadata.set(target, { countries: [...info.countries], coordinates: null, comment: '' });
     }
 
     const windows: [string, string][] = [];
