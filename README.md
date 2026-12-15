@@ -65,6 +65,9 @@ One with a `rule` and no `end` is in force today, and one without a `rule` is a 
 
 Other zone fields come from IANA's `zone.tab`/`zone1970.tab`: `countries` (ISO 3166 codes; empty for zones like `Etc/UTC`),
 `coordinates` (`[latitude, longitude]` or `null`) and `comment`.
+A country whose `zone.tab` zone is a link is listed under the zone it links to:
+`Europe/Prague` has `["CZ", "SK"]`, as `Europe/Bratislava` links to it.
+`coordinates` and `comment` stay those of the zone's own row.
 `aliases` maps legacy names to canonical ids (`Asia/Calcutta` → `Asia/Kolkata`).
 `windows` maps Windows time zone names to canonical ids, from CLDR's default-territory mapping.
 

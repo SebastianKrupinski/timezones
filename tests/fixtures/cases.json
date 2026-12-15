@@ -21,6 +21,22 @@
     "pl": [
       "Europe/Warsaw"
     ],
+    "SK": [
+      "Europe/Prague"
+    ],
+    "VA": [
+      "Europe/Rome"
+    ],
+    "SM": [
+      "Europe/Rome"
+    ],
+    "AX": [
+      "Europe/Helsinki"
+    ],
+    "DE": [
+      "Europe/Berlin",
+      "Europe/Zurich"
+    ],
     "ZZ": []
   }
 }
