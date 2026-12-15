@@ -36,9 +36,14 @@ export const tzdb: string = data.tzdb;
 /** CLDR release the Windows names come from */
 export const cldr: string = data.cldr;
 
-/** Canonical zone ids, sorted */
-export function zoneIds(): string[] {
+/** Every canonical zone id, selectable or not, sorted */
+export function allZoneIds(): string[] {
   return Object.keys(data.zones);
+}
+
+/** Canonical zone ids pickers offer (see ZoneEntry.selectable), sorted */
+export function selectableZoneIds(): string[] {
+  return Object.entries(data.zones).filter(([, entry]) => entry.selectable).map(([id]) => id);
 }
 
 /** Whether the id is a canonical zone id (not an alias or Windows name) */

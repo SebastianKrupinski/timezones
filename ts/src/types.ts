@@ -49,6 +49,8 @@ export interface ZoneEntry {
   coordinates: [number, number] | null;
   /** e.g. "most of Spain"; often empty */
   comment: string;
+  /** Whether pickers offer it: false for Etc/GMT±N, EST5EDT and the like; still a valid zone */
+  selectable: boolean;
   /** Abbreviation in use before the first observance (X-PROLEPTIC-TZNAME), usually "LMT" */
   proleptic: string | null;
   observances: Observance[];

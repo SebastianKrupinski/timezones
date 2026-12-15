@@ -13,7 +13,7 @@ namespace SebastianKrupinski\TimeZones;
  *
  * @phpstan-type RuleData array{month: int, week?: int, weekday?: string, day?: int, days?: array{0: int, 1: int}}
  * @phpstan-type ObservanceData array{type: 'standard'|'daylight', name: string, from: string, to: string, start: string, end?: string, rule?: RuleData}
- * @phpstan-type ZoneData array{countries: list<string>, coordinates: array{0: float|int, 1: float|int}|null, comment: string, proleptic: string|null, observances: list<ObservanceData>}
+ * @phpstan-type ZoneData array{countries: list<string>, coordinates: array{0: float|int, 1: float|int}|null, comment: string, selectable: bool, proleptic: string|null, observances: list<ObservanceData>}
  * @phpstan-type Data array{tzdb: string, cldr: string, zones: array<string, ZoneData>, aliases: array<string, string>, windows: array<string, string>, countries: array<string, string>}
  */
 final class TimeZones
@@ -44,10 +44,22 @@ final class TimeZones
         return self::data()['cldr'];
     }
 
-    /** @return list<string> canonical zone ids, sorted */
-    public static function zoneIds(): array
+    /** @return list<string> every canonical zone id, selectable or not, sorted */
+    public static function allZoneIds(): array
     {
         return array_keys(self::data()['zones']);
+    }
+
+    /** @return list<string> canonical zone ids pickers offer (see Zone::$selectable), sorted */
+    public static function selectableZoneIds(): array
+    {
+        $ids = [];
+        foreach (self::data()['zones'] as $id => $entry) {
+            if ($entry['selectable']) {
+                $ids[] = (string) $id;
+            }
+        }
+        return $ids;
     }
 
     /** Whether the id is a canonical zone id (not an alias or Windows name) */
