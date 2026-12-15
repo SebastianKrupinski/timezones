@@ -10,6 +10,7 @@ return [
       'countries' => ['CI'],
       'coordinates' => [5.3167, -4.0333],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'GMT', 'from' => '-00:16:08', 'to' => '+00:00', 'start' => '1912-01-01T00:00:00']
@@ -19,6 +20,7 @@ return [
       'countries' => ['GH'],
       'coordinates' => [5.55, -0.2167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'GMT', 'from' => '-00:00:52', 'to' => '+00:00', 'start' => '1915-11-02T00:00:00'],
@@ -36,6 +38,7 @@ return [
       'countries' => ['ET'],
       'coordinates' => [9.0333, 38.7],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'ADMT', 'from' => '+02:34:48', 'to' => '+02:35:20', 'start' => '1870-01-01T00:00:00'],
@@ -46,6 +49,7 @@ return [
       'countries' => ['DZ'],
       'coordinates' => [36.7833, 3.05],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'PMT', 'from' => '+00:12:12', 'to' => '+00:09:21', 'start' => '1891-03-16T00:00:00'],
@@ -84,6 +88,7 @@ return [
       'countries' => ['ER'],
       'coordinates' => [15.3333, 38.8833],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'AMT', 'from' => '+02:35:32', 'to' => '+02:35:32', 'start' => '1870-01-01T00:00:00'],
@@ -95,6 +100,7 @@ return [
       'countries' => ['ML'],
       'coordinates' => [12.65, -8],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'GMT', 'from' => '-00:32', 'to' => '+00:00', 'start' => '1912-01-01T00:00:00'],
@@ -106,6 +112,7 @@ return [
       'countries' => ['CF'],
       'coordinates' => [4.3667, 18.5833],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'WAT', 'from' => '+01:14:20', 'to' => '+01:00', 'start' => '1912-01-01T00:00:00']
@@ -115,6 +122,7 @@ return [
       'countries' => ['GM'],
       'coordinates' => [13.4667, -16.65],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'BMT', 'from' => '-01:06:36', 'to' => '-01:06:36', 'start' => '1912-01-01T00:00:00'],
@@ -126,6 +134,7 @@ return [
       'countries' => ['GW'],
       'coordinates' => [11.85, -15.5833],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-01', 'from' => '-01:02:20', 'to' => '-01:00', 'start' => '1911-12-31T23:57:40'],
@@ -136,6 +145,7 @@ return [
       'countries' => ['MW'],
       'coordinates' => [-15.7833, 35],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'ZMT', 'from' => '+02:20', 'to' => '+02:21:10', 'start' => '1911-07-24T00:00:00'],
@@ -147,6 +157,7 @@ return [
       'countries' => ['CG'],
       'coordinates' => [-4.2667, 15.2833],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'WAT', 'from' => '+01:01:08', 'to' => '+01:00', 'start' => '1912-01-01T00:00:00']
@@ -156,6 +167,7 @@ return [
       'countries' => ['BI'],
       'coordinates' => [-3.3833, 29.3667],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CAT', 'from' => '+01:57:28', 'to' => '+02:00', 'start' => '1890-01-01T00:00:00']
@@ -165,6 +177,7 @@ return [
       'countries' => ['EG'],
       'coordinates' => [30.05, 31.25],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'EET', 'from' => '+02:05:09', 'to' => '+02:00', 'start' => '1900-10-01T00:00:00'],
@@ -213,6 +226,7 @@ return [
       'countries' => ['MA'],
       'coordinates' => [33.65, -7.5833],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+00', 'from' => '-00:30:20', 'to' => '+00:00', 'start' => '1913-10-26T00:00:00'],
@@ -290,6 +304,7 @@ return [
       'countries' => ['ES'],
       'coordinates' => [35.8833, -5.3167],
       'comment' => 'Ceuta, Melilla',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'WET', 'from' => '-00:21:16', 'to' => '+00:00', 'start' => '1900-12-31T23:38:44'],
@@ -321,6 +336,7 @@ return [
       'countries' => ['GN'],
       'coordinates' => [9.5167, -13.7167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'GMT', 'from' => '-00:54:52', 'to' => '+00:00', 'start' => '1912-01-01T00:00:00'],
@@ -332,6 +348,7 @@ return [
       'countries' => ['SN'],
       'coordinates' => [14.6667, -17.4333],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-01', 'from' => '-01:09:44', 'to' => '-01:00', 'start' => '1912-01-01T00:00:00'],
@@ -342,6 +359,7 @@ return [
       'countries' => ['TZ'],
       'coordinates' => [-6.8, 39.2833],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'EAT', 'from' => '+02:37:08', 'to' => '+03:00', 'start' => '1931-01-01T00:00:00'],
@@ -353,6 +371,7 @@ return [
       'countries' => ['DJ'],
       'coordinates' => [11.6, 43.15],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'EAT', 'from' => '+02:52:36', 'to' => '+03:00', 'start' => '1911-07-01T00:00:00']
@@ -362,6 +381,7 @@ return [
       'countries' => ['CM'],
       'coordinates' => [4.05, 9.7],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'WAT', 'from' => '+00:38:48', 'to' => '+01:00', 'start' => '1912-01-01T00:00:00']
@@ -371,6 +391,7 @@ return [
       'countries' => ['EH'],
       'coordinates' => [27.15, -13.2],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-01', 'from' => '-00:52:48', 'to' => '-01:00', 'start' => '1934-01-01T00:00:00'],
@@ -437,6 +458,7 @@ return [
       'countries' => ['SL'],
       'coordinates' => [8.5, -13.25],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'FMT', 'from' => '-00:53', 'to' => '-00:53', 'start' => '1882-01-01T00:00:00'],
@@ -453,6 +475,7 @@ return [
       'countries' => ['BW'],
       'coordinates' => [-24.65, 25.9167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'SAST', 'from' => '+01:43:40', 'to' => '+01:30', 'start' => '1885-01-01T00:00:00'],
@@ -465,6 +488,7 @@ return [
       'countries' => ['ZW'],
       'coordinates' => [-17.8333, 31.05],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CAT', 'from' => '+02:04:12', 'to' => '+02:00', 'start' => '1903-03-01T00:00:00']
@@ -474,6 +498,7 @@ return [
       'countries' => ['ZA'],
       'coordinates' => [-26.25, 28],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'SAST', 'from' => '+01:52', 'to' => '+01:30', 'start' => '1892-02-08T00:00:00'],
@@ -486,6 +511,7 @@ return [
       'countries' => ['SS'],
       'coordinates' => [4.85, 31.6167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CAT', 'from' => '+02:06:28', 'to' => '+02:00', 'start' => '1931-01-01T00:00:00'],
@@ -501,6 +527,7 @@ return [
       'countries' => ['UG'],
       'coordinates' => [0.3167, 32.4167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'EAT', 'from' => '+02:09:40', 'to' => '+03:00', 'start' => '1928-07-01T00:00:00'],
@@ -513,6 +540,7 @@ return [
       'countries' => ['SD'],
       'coordinates' => [15.6, 32.5333],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CAT', 'from' => '+02:10:08', 'to' => '+02:00', 'start' => '1931-01-01T00:00:00'],
@@ -528,6 +556,7 @@ return [
       'countries' => ['RW'],
       'coordinates' => [-1.95, 30.0667],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CAT', 'from' => '+02:00:16', 'to' => '+02:00', 'start' => '1935-06-01T00:00:00']
@@ -537,6 +566,7 @@ return [
       'countries' => ['CD'],
       'coordinates' => [-4.3, 15.3],
       'comment' => 'Dem. Rep. of Congo (west)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'WAT', 'from' => '+01:01:12', 'to' => '+01:00', 'start' => '1897-11-09T00:00:00']
@@ -546,6 +576,7 @@ return [
       'countries' => ['NG'],
       'coordinates' => [6.45, 3.4],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'GMT', 'from' => '+00:13:35', 'to' => '+00:00', 'start' => '1905-07-01T00:00:00'],
@@ -558,6 +589,7 @@ return [
       'countries' => ['GA'],
       'coordinates' => [0.3833, 9.45],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'WAT', 'from' => '+00:37:48', 'to' => '+01:00', 'start' => '1912-01-01T00:00:00']
@@ -567,6 +599,7 @@ return [
       'countries' => ['TG'],
       'coordinates' => [6.1333, 1.2167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'GMT', 'from' => '+00:04:52', 'to' => '+00:00', 'start' => '1893-01-01T00:00:00']
@@ -576,6 +609,7 @@ return [
       'countries' => ['AO'],
       'coordinates' => [-8.8, 13.2333],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'LMT', 'from' => '+00:52:56', 'to' => '+00:52:04', 'start' => '1892-01-01T00:00:00'],
@@ -586,6 +620,7 @@ return [
       'countries' => ['CD'],
       'coordinates' => [-11.6667, 27.4667],
       'comment' => 'Dem. Rep. of Congo (east)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'WAT', 'from' => '+01:49:52', 'to' => '+01:00', 'start' => '1897-11-09T00:00:00'],
@@ -596,6 +631,7 @@ return [
       'countries' => ['ZM'],
       'coordinates' => [-15.4167, 28.2833],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CAT', 'from' => '+01:53:08', 'to' => '+02:00', 'start' => '1903-03-01T00:00:00']
@@ -605,6 +641,7 @@ return [
       'countries' => ['GQ'],
       'coordinates' => [3.75, 8.7833],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'GMT', 'from' => '+00:35:08', 'to' => '+00:00', 'start' => '1912-01-01T00:00:00'],
@@ -615,6 +652,7 @@ return [
       'countries' => ['MZ'],
       'coordinates' => [-25.9667, 32.5833],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CAT', 'from' => '+02:10:18', 'to' => '+02:00', 'start' => '1909-01-01T00:00:00']
@@ -624,6 +662,7 @@ return [
       'countries' => ['LS'],
       'coordinates' => [-29.4667, 27.5],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'SAST', 'from' => '+01:50', 'to' => '+02:00', 'start' => '1903-03-01T00:00:00'],
@@ -635,6 +674,7 @@ return [
       'countries' => ['SZ'],
       'coordinates' => [-26.3, 31.1],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'SAST', 'from' => '+02:04:24', 'to' => '+02:00', 'start' => '1903-03-01T00:00:00']
@@ -644,6 +684,7 @@ return [
       'countries' => ['SO'],
       'coordinates' => [2.0667, 45.3667],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'EAT', 'from' => '+03:01:28', 'to' => '+03:00', 'start' => '1893-11-01T00:00:00'],
@@ -655,6 +696,7 @@ return [
       'countries' => ['LR'],
       'coordinates' => [6.3, -10.7833],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'MMT', 'from' => '-00:43:08', 'to' => '-00:43:08', 'start' => '1882-01-01T00:00:00'],
@@ -666,6 +708,7 @@ return [
       'countries' => ['KE'],
       'coordinates' => [-1.2833, 36.8167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+0230', 'from' => '+02:27:16', 'to' => '+02:30', 'start' => '1908-05-01T00:00:00'],
@@ -679,6 +722,7 @@ return [
       'countries' => ['TD'],
       'coordinates' => [12.1167, 15.05],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'WAT', 'from' => '+01:00:12', 'to' => '+01:00', 'start' => '1912-01-01T00:00:00'],
@@ -690,6 +734,7 @@ return [
       'countries' => ['NE'],
       'coordinates' => [13.5167, 2.1167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-01', 'from' => '+00:08:28', 'to' => '-01:00', 'start' => '1912-01-01T00:00:00'],
@@ -701,6 +746,7 @@ return [
       'countries' => ['MR'],
       'coordinates' => [18.1, -15.95],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'GMT', 'from' => '-01:03:48', 'to' => '+00:00', 'start' => '1912-01-01T00:00:00'],
@@ -712,6 +758,7 @@ return [
       'countries' => ['BF'],
       'coordinates' => [12.3667, -1.5167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'GMT', 'from' => '-00:06:04', 'to' => '+00:00', 'start' => '1912-01-01T00:00:00']
@@ -721,6 +768,7 @@ return [
       'countries' => ['BJ'],
       'coordinates' => [6.4833, 2.6167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'GMT', 'from' => '+00:10:28', 'to' => '+00:00', 'start' => '1912-01-01T00:00:00'],
@@ -731,6 +779,7 @@ return [
       'countries' => ['ST'],
       'coordinates' => [0.3333, 6.7333],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'LMT', 'from' => '+00:26:56', 'to' => '-00:36:45', 'start' => '1884-01-01T00:00:00'],
@@ -743,6 +792,7 @@ return [
       'countries' => ['LY'],
       'coordinates' => [32.9, 13.1833],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CET', 'from' => '+00:52:44', 'to' => '+01:00', 'start' => '1920-01-01T00:00:00'],
@@ -774,6 +824,7 @@ return [
       'countries' => ['TN'],
       'coordinates' => [36.8, 10.1833],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'PMT', 'from' => '+00:40:44', 'to' => '+00:09:21', 'start' => '1881-05-12T00:00:00'],
@@ -809,6 +860,7 @@ return [
       'countries' => ['NA'],
       'coordinates' => [-22.5667, 17.1],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+0130', 'from' => '+01:08:24', 'to' => '+01:30', 'start' => '1892-02-08T00:00:00'],
@@ -826,6 +878,7 @@ return [
       'countries' => ['US'],
       'coordinates' => [51.88, -176.6581],
       'comment' => 'Alaska - western Aleutians',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'LMT', 'from' => '+12:13:22', 'to' => '-11:46:38', 'start' => '1867-10-19T12:44:35'],
@@ -852,6 +905,7 @@ return [
       'countries' => ['US'],
       'coordinates' => [61.2181, -149.9003],
       'comment' => 'Alaska (most areas)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'LMT', 'from' => '+14:00:24', 'to' => '-09:59:36', 'start' => '1867-10-19T14:31:37'],
@@ -878,6 +932,7 @@ return [
       'countries' => ['AI'],
       'coordinates' => [18.2, -63.0667],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'AST', 'from' => '-04:12:16', 'to' => '-04:00', 'start' => '1912-03-02T00:00:00']
@@ -887,6 +942,7 @@ return [
       'countries' => ['AG'],
       'coordinates' => [17.05, -61.8],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'EST', 'from' => '-04:07:12', 'to' => '-05:00', 'start' => '1912-03-02T00:00:00'],
@@ -897,6 +953,7 @@ return [
       'countries' => ['BR'],
       'coordinates' => [-7.2, -48.2],
       'comment' => 'Tocantins',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-03', 'from' => '-03:12:48', 'to' => '-03:00', 'start' => '1914-01-01T00:00:00'],
@@ -941,6 +998,7 @@ return [
       'countries' => ['AR'],
       'coordinates' => [-34.6, -58.45],
       'comment' => 'Buenos Aires (BA, CF)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CMT', 'from' => '-03:53:48', 'to' => '-04:16:48', 'start' => '1894-10-31T00:00:00'],
@@ -980,6 +1038,7 @@ return [
       'countries' => ['AR'],
       'coordinates' => [-28.4667, -65.7833],
       'comment' => 'Catamarca (CT), Chubut (CH)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CMT', 'from' => '-04:23:08', 'to' => '-04:16:48', 'start' => '1894-10-31T00:00:00'],
@@ -1024,6 +1083,7 @@ return [
       'countries' => ['AR'],
       'coordinates' => [-31.4, -64.1833],
       'comment' => 'Argentina (most areas: CB, CC, CN, ER, FM, MN, SE, SF)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CMT', 'from' => '-04:16:48', 'to' => '-04:16:48', 'start' => '1894-10-31T00:00:00'],
@@ -1067,6 +1127,7 @@ return [
       'countries' => ['AR'],
       'coordinates' => [-24.1833, -65.3],
       'comment' => 'Jujuy (JY)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CMT', 'from' => '-04:21:12', 'to' => '-04:16:48', 'start' => '1894-10-31T00:00:00'],
@@ -1111,6 +1172,7 @@ return [
       'countries' => ['AR'],
       'coordinates' => [-29.4333, -66.85],
       'comment' => 'La Rioja (LR)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CMT', 'from' => '-04:27:24', 'to' => '-04:16:48', 'start' => '1894-10-31T00:00:00'],
@@ -1154,6 +1216,7 @@ return [
       'countries' => ['AR'],
       'coordinates' => [-32.8833, -68.8167],
       'comment' => 'Mendoza (MZ)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CMT', 'from' => '-04:35:16', 'to' => '-04:16:48', 'start' => '1894-10-31T00:00:00'],
@@ -1199,6 +1262,7 @@ return [
       'countries' => ['AR'],
       'coordinates' => [-51.6333, -69.2167],
       'comment' => 'Santa Cruz (SC)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CMT', 'from' => '-04:36:52', 'to' => '-04:16:48', 'start' => '1894-10-31T00:00:00'],
@@ -1239,6 +1303,7 @@ return [
       'countries' => ['AR'],
       'coordinates' => [-24.7833, -65.4167],
       'comment' => 'Salta (SA, LP, NQ, RN)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CMT', 'from' => '-04:21:40', 'to' => '-04:16:48', 'start' => '1894-10-31T00:00:00'],
@@ -1281,6 +1346,7 @@ return [
       'countries' => ['AR'],
       'coordinates' => [-31.5333, -68.5167],
       'comment' => 'San Juan (SJ)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CMT', 'from' => '-04:34:04', 'to' => '-04:16:48', 'start' => '1894-10-31T00:00:00'],
@@ -1324,6 +1390,7 @@ return [
       'countries' => ['AR'],
       'coordinates' => [-33.3167, -66.35],
       'comment' => 'San Luis (SL)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CMT', 'from' => '-04:25:24', 'to' => '-04:16:48', 'start' => '1894-10-31T00:00:00'],
@@ -1371,6 +1438,7 @@ return [
       'countries' => ['AR'],
       'coordinates' => [-26.8167, -65.2167],
       'comment' => 'Tucuman (TM)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CMT', 'from' => '-04:20:52', 'to' => '-04:16:48', 'start' => '1894-10-31T00:00:00'],
@@ -1416,6 +1484,7 @@ return [
       'countries' => ['AR'],
       'coordinates' => [-54.8, -68.3],
       'comment' => 'Tierra del Fuego (TF)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CMT', 'from' => '-04:33:12', 'to' => '-04:16:48', 'start' => '1894-10-31T00:00:00'],
@@ -1456,6 +1525,7 @@ return [
       'countries' => ['AW'],
       'coordinates' => [12.5, -69.9667],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-0430', 'from' => '-04:40:24', 'to' => '-04:30', 'start' => '1912-02-12T00:00:00'],
@@ -1466,6 +1536,7 @@ return [
       'countries' => ['PY'],
       'coordinates' => [-25.2667, -57.6667],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'AMT', 'from' => '-03:50:40', 'to' => '-03:50:40', 'start' => '1890-01-01T00:00:00'],
@@ -1501,6 +1572,7 @@ return [
       'countries' => ['CA'],
       'coordinates' => [48.7586, -91.6217],
       'comment' => 'EST - ON (Atikokan), NU (Coral H)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CST', 'from' => '-06:06:28', 'to' => '-06:00', 'start' => '1895-01-01T00:00:00'],
@@ -1516,6 +1588,7 @@ return [
       'countries' => ['BR'],
       'coordinates' => [-12.9833, -38.5167],
       'comment' => 'Bahia',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-03', 'from' => '-02:34:04', 'to' => '-03:00', 'start' => '1914-01-01T00:00:00'],
@@ -1564,6 +1637,7 @@ return [
       'countries' => ['MX'],
       'coordinates' => [20.8, -105.25],
       'comment' => 'Bahia de Banderas',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'MST', 'from' => '-07:01', 'to' => '-07:00', 'start' => '1921-12-31T23:59:00'],
@@ -1588,6 +1662,7 @@ return [
       'countries' => ['BB'],
       'coordinates' => [13.1, -59.6167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'AST', 'from' => '-03:58:29', 'to' => '-04:00', 'start' => '1911-08-28T00:00:00'],
@@ -1608,6 +1683,7 @@ return [
       'countries' => ['BR'],
       'coordinates' => [-1.45, -48.4833],
       'comment' => 'Para (east), Amapa',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-03', 'from' => '-03:13:56', 'to' => '-03:00', 'start' => '1914-01-01T00:00:00'],
@@ -1637,6 +1713,7 @@ return [
       'countries' => ['BZ'],
       'coordinates' => [17.5, -88.2],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CST', 'from' => '-05:52:48', 'to' => '-06:00', 'start' => '1912-04-01T00:00:00'],
@@ -1657,6 +1734,7 @@ return [
       'countries' => ['CA'],
       'coordinates' => [51.4167, -57.1167],
       'comment' => 'AST - QC (Lower North Shore)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'AST', 'from' => '-03:48:28', 'to' => '-04:00', 'start' => '1884-01-01T00:00:00'],
@@ -1671,6 +1749,7 @@ return [
       'countries' => ['BR'],
       'coordinates' => [2.8167, -60.6667],
       'comment' => 'Roraima',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-04', 'from' => '-04:02:40', 'to' => '-04:00', 'start' => '1914-01-01T00:00:00'],
@@ -1703,6 +1782,7 @@ return [
       'countries' => ['CO'],
       'coordinates' => [4.6, -74.0833],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'BMT', 'from' => '-04:56:16', 'to' => '-04:56:16', 'start' => '1884-03-13T00:00:00'],
@@ -1715,6 +1795,7 @@ return [
       'countries' => ['US'],
       'coordinates' => [43.6136, -116.2025],
       'comment' => 'Mountain - ID (south), OR (east)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'PST', 'from' => '-07:44:49', 'to' => '-08:00', 'start' => '1883-11-18T12:15:11'],
@@ -1738,6 +1819,7 @@ return [
       'countries' => ['CA'],
       'coordinates' => [69.1139, -105.0528],
       'comment' => 'Mountain - NU (west)',
+      'selectable' => true,
       'proleptic' => '-00',
       'observances' => [
         ['type' => 'standard', 'name' => 'MST', 'from' => '+00:00', 'to' => '-07:00', 'start' => '1920-01-01T00:00:00'],
@@ -1762,6 +1844,7 @@ return [
       'countries' => ['BR'],
       'coordinates' => [-20.45, -54.6167],
       'comment' => 'Mato Grosso do Sul',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-04', 'from' => '-03:38:28', 'to' => '-04:00', 'start' => '1914-01-01T00:00:00'],
@@ -1819,6 +1902,7 @@ return [
       'countries' => ['MX'],
       'coordinates' => [21.0833, -86.7667],
       'comment' => 'Quintana Roo',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CST', 'from' => '-05:47:04', 'to' => '-06:00', 'start' => '1922-01-01T00:12:56'],
@@ -1842,6 +1926,7 @@ return [
       'countries' => ['VE'],
       'coordinates' => [10.5, -66.9333],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CMT', 'from' => '-04:27:44', 'to' => '-04:27:40', 'start' => '1890-01-01T00:00:00'],
@@ -1855,6 +1940,7 @@ return [
       'countries' => ['GF'],
       'coordinates' => [4.9333, -52.3333],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-04', 'from' => '-03:29:20', 'to' => '-04:00', 'start' => '1911-07-01T00:00:00'],
@@ -1865,6 +1951,7 @@ return [
       'countries' => ['KY'],
       'coordinates' => [19.3, -81.3833],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'KMT', 'from' => '-05:25:32', 'to' => '-05:07:10', 'start' => '1890-01-01T00:00:00'],
@@ -1875,6 +1962,7 @@ return [
       'countries' => ['US'],
       'coordinates' => [41.85, -87.65],
       'comment' => 'Central (most areas)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CST', 'from' => '-05:50:36', 'to' => '-06:00', 'start' => '1883-11-18T12:09:24'],
@@ -1905,6 +1993,7 @@ return [
       'countries' => ['MX'],
       'coordinates' => [28.6333, -106.0833],
       'comment' => 'Chihuahua (most areas)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'MST', 'from' => '-07:04:20', 'to' => '-07:00', 'start' => '1921-12-31T23:55:40'],
@@ -1929,6 +2018,7 @@ return [
       'countries' => ['MX'],
       'coordinates' => [31.7333, -106.4833],
       'comment' => 'Chihuahua (US border - west)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'MST', 'from' => '-07:05:56', 'to' => '-07:00', 'start' => '1921-12-31T23:54:04'],
@@ -1958,6 +2048,7 @@ return [
       'countries' => ['CR'],
       'coordinates' => [9.9333, -84.0833],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'SJMT', 'from' => '-05:36:13', 'to' => '-05:36:13', 'start' => '1890-01-01T00:00:00'],
@@ -1973,6 +2064,7 @@ return [
       'countries' => ['CL'],
       'coordinates' => [-45.5667, -72.0667],
       'comment' => 'Aysen Region',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'SMT', 'from' => '-04:48:16', 'to' => '-04:42:45', 'start' => '1890-01-01T00:00:00'],
@@ -2025,6 +2117,7 @@ return [
       'countries' => ['CA'],
       'coordinates' => [49.1, -116.5167],
       'comment' => 'MST - BC (Creston)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'MST', 'from' => '-07:46:04', 'to' => '-07:00', 'start' => '1884-01-01T00:00:00'],
@@ -2036,6 +2129,7 @@ return [
       'countries' => ['BR'],
       'coordinates' => [-15.5833, -56.0833],
       'comment' => 'Mato Grosso',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-04', 'from' => '-03:44:20', 'to' => '-04:00', 'start' => '1914-01-01T00:00:00'],
@@ -2092,6 +2186,7 @@ return [
       'countries' => ['CW'],
       'coordinates' => [12.1833, -69],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-0430', 'from' => '-04:35:47', 'to' => '-04:30', 'start' => '1912-02-12T00:00:00'],
@@ -2102,6 +2197,7 @@ return [
       'countries' => ['GL'],
       'coordinates' => [76.7667, -18.6667],
       'comment' => 'National Park (east coast)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-03', 'from' => '-01:14:40', 'to' => '-03:00', 'start' => '1916-07-28T00:00:00'],
@@ -2115,6 +2211,7 @@ return [
       'countries' => ['CA'],
       'coordinates' => [64.0667, -139.4167],
       'comment' => 'MST - Yukon (west)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'YST', 'from' => '-09:17:40', 'to' => '-09:00', 'start' => '1900-08-20T00:00:00'],
@@ -2140,6 +2237,7 @@ return [
       'countries' => ['CA'],
       'coordinates' => [55.7667, -120.2333],
       'comment' => 'MST - BC (Dawson Cr, Ft St John)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'PST', 'from' => '-08:00:56', 'to' => '-08:00', 'start' => '1884-01-01T00:00:00'],
@@ -2158,6 +2256,7 @@ return [
       'countries' => ['US'],
       'coordinates' => [39.7392, -104.9842],
       'comment' => 'Mountain (most areas)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'MST', 'from' => '-06:59:56', 'to' => '-07:00', 'start' => '1883-11-18T12:00:04'],
@@ -2181,6 +2280,7 @@ return [
       'countries' => ['US'],
       'coordinates' => [42.3314, -83.0458],
       'comment' => 'Eastern - MI (most areas)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CST', 'from' => '-05:32:11', 'to' => '-06:00', 'start' => '1905-01-01T00:00:00'],
@@ -2206,6 +2306,7 @@ return [
       'countries' => ['DM'],
       'coordinates' => [15.3, -61.4],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'AST', 'from' => '-04:05:36', 'to' => '-04:00', 'start' => '1911-07-01T00:01:00']
@@ -2215,6 +2316,7 @@ return [
       'countries' => ['CA'],
       'coordinates' => [53.55, -113.4667],
       'comment' => 'CST - AB, BC(E), NT(E), SK(W)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'MST', 'from' => '-07:33:52', 'to' => '-07:00', 'start' => '1906-09-01T00:00:00'],
@@ -2241,6 +2343,7 @@ return [
       'countries' => ['BR'],
       'coordinates' => [-6.6667, -69.8667],
       'comment' => 'Amazonas (west)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-05', 'from' => '-04:39:28', 'to' => '-05:00', 'start' => '1914-01-01T00:00:00'],
@@ -2274,6 +2377,7 @@ return [
       'countries' => ['SV'],
       'coordinates' => [13.7, -89.2],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CST', 'from' => '-05:56:48', 'to' => '-06:00', 'start' => '1921-01-01T00:00:00'],
@@ -2285,6 +2389,7 @@ return [
       'countries' => ['CA'],
       'coordinates' => [58.8, -122.7],
       'comment' => 'MST - BC (Ft Nelson)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'PST', 'from' => '-08:10:47', 'to' => '-08:00', 'start' => '1884-01-01T00:00:00'],
@@ -2306,6 +2411,7 @@ return [
       'countries' => ['BR'],
       'coordinates' => [-3.7167, -38.5],
       'comment' => 'Brazil (northeast: MA, PI, CE, RN, PB)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-03', 'from' => '-02:34', 'to' => '-03:00', 'start' => '1914-01-01T00:00:00'],
@@ -2343,6 +2449,7 @@ return [
       'countries' => ['CA'],
       'coordinates' => [46.2, -59.95],
       'comment' => 'Atlantic - NS (Cape Breton)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'AST', 'from' => '-03:59:48', 'to' => '-04:00', 'start' => '1902-06-15T00:00:00'],
@@ -2364,6 +2471,7 @@ return [
       'countries' => ['CA'],
       'coordinates' => [53.3333, -60.4167],
       'comment' => 'Atlantic - Labrador (most areas)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'NST', 'from' => '-04:01:40', 'to' => '-03:30:52', 'start' => '1884-01-01T00:00:00'],
@@ -2399,6 +2507,7 @@ return [
       'countries' => ['TC'],
       'coordinates' => [21.4667, -71.1333],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'KMT', 'from' => '-04:44:32', 'to' => '-05:07:10', 'start' => '1890-01-01T00:00:00'],
@@ -2418,6 +2527,7 @@ return [
       'countries' => ['GD'],
       'coordinates' => [12.05, -61.75],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'AST', 'from' => '-04:07', 'to' => '-04:00', 'start' => '1911-07-01T00:00:00']
@@ -2427,6 +2537,7 @@ return [
       'countries' => ['GP'],
       'coordinates' => [16.2333, -61.5333],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'AST', 'from' => '-04:06:08', 'to' => '-04:00', 'start' => '1911-06-08T00:00:00']
@@ -2436,6 +2547,7 @@ return [
       'countries' => ['GT'],
       'coordinates' => [14.6333, -90.5167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CST', 'from' => '-06:02:04', 'to' => '-06:00', 'start' => '1918-10-05T00:00:00'],
@@ -2453,6 +2565,7 @@ return [
       'countries' => ['EC'],
       'coordinates' => [-2.1667, -79.8333],
       'comment' => 'Ecuador (mainland)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'QMT', 'from' => '-05:19:20', 'to' => '-05:14', 'start' => '1890-01-01T00:00:00'],
@@ -2465,6 +2578,7 @@ return [
       'countries' => ['GY'],
       'coordinates' => [6.8, -58.1667],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-04', 'from' => '-03:52:39', 'to' => '-04:00', 'start' => '1911-08-01T00:00:00'],
@@ -2477,6 +2591,7 @@ return [
       'countries' => ['CA'],
       'coordinates' => [44.65, -63.6],
       'comment' => 'Atlantic - NS (most areas), PE',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'AST', 'from' => '-04:14:24', 'to' => '-04:00', 'start' => '1902-06-15T00:00:00'],
@@ -2534,6 +2649,7 @@ return [
       'countries' => ['CU'],
       'coordinates' => [23.1333, -82.3667],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'HMT', 'from' => '-05:29:28', 'to' => '-05:29:36', 'start' => '1890-01-01T00:00:00'],
@@ -2583,6 +2699,7 @@ return [
       'countries' => ['MX'],
       'coordinates' => [29.0667, -110.9667],
       'comment' => 'Sonora',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'MST', 'from' => '-07:23:52', 'to' => '-07:00', 'start' => '1921-12-31T23:36:08'],
@@ -2600,6 +2717,7 @@ return [
       'countries' => ['US'],
       'coordinates' => [39.7683, -86.1581],
       'comment' => 'Eastern - IN (most areas)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CST', 'from' => '-05:44:38', 'to' => '-06:00', 'start' => '1883-11-18T12:15:22'],
@@ -2626,6 +2744,7 @@ return [
       'countries' => ['US'],
       'coordinates' => [41.2958, -86.625],
       'comment' => 'Central - IN (Starke)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CST', 'from' => '-05:46:30', 'to' => '-06:00', 'start' => '1883-11-18T12:13:30'],
@@ -2658,6 +2777,7 @@ return [
       'countries' => ['US'],
       'coordinates' => [38.3756, -86.3447],
       'comment' => 'Eastern - IN (Crawford)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CST', 'from' => '-05:45:23', 'to' => '-06:00', 'start' => '1883-11-18T12:14:37'],
@@ -2687,6 +2807,7 @@ return [
       'countries' => ['US'],
       'coordinates' => [38.4919, -87.2786],
       'comment' => 'Eastern - IN (Pike)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CST', 'from' => '-05:49:07', 'to' => '-06:00', 'start' => '1883-11-18T12:10:53'],
@@ -2718,6 +2839,7 @@ return [
       'countries' => ['US'],
       'coordinates' => [37.9531, -86.7614],
       'comment' => 'Central - IN (Perry)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CST', 'from' => '-05:47:03', 'to' => '-06:00', 'start' => '1883-11-18T12:12:57'],
@@ -2746,6 +2868,7 @@ return [
       'countries' => ['US'],
       'coordinates' => [38.7478, -85.0672],
       'comment' => 'Eastern - IN (Switzerland)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CST', 'from' => '-05:40:16', 'to' => '-06:00', 'start' => '1883-11-18T12:19:44'],
@@ -2767,6 +2890,7 @@ return [
       'countries' => ['US'],
       'coordinates' => [38.6772, -87.5286],
       'comment' => 'Eastern - IN (Da, Du, K, Mn)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CST', 'from' => '-05:50:07', 'to' => '-06:00', 'start' => '1883-11-18T12:09:53'],
@@ -2798,6 +2922,7 @@ return [
       'countries' => ['US'],
       'coordinates' => [41.0514, -86.6031],
       'comment' => 'Eastern - IN (Pulaski)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CST', 'from' => '-05:46:25', 'to' => '-06:00', 'start' => '1883-11-18T12:13:35'],
@@ -2823,6 +2948,7 @@ return [
       'countries' => ['CA'],
       'coordinates' => [68.3497, -133.7167],
       'comment' => 'CST - NT (west)',
+      'selectable' => true,
       'proleptic' => '-00',
       'observances' => [
         ['type' => 'standard', 'name' => 'PST', 'from' => '+00:00', 'to' => '-08:00', 'start' => '1953-01-01T00:00:00'],
@@ -2841,6 +2967,7 @@ return [
       'countries' => ['CA'],
       'coordinates' => [63.7333, -68.4667],
       'comment' => 'Eastern - NU (most areas)',
+      'selectable' => true,
       'proleptic' => '-00',
       'observances' => [
         ['type' => 'daylight', 'name' => 'EWT', 'from' => '+00:00', 'to' => '-04:00', 'start' => '1942-08-01T00:00:00'],
@@ -2862,6 +2989,7 @@ return [
       'countries' => ['JM'],
       'coordinates' => [17.9681, -76.7933],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'KMT', 'from' => '-05:07:10', 'to' => '-05:07:10', 'start' => '1890-01-01T00:00:00'],
@@ -2876,6 +3004,7 @@ return [
       'countries' => ['US'],
       'coordinates' => [58.3019, -134.4197],
       'comment' => 'Alaska - Juneau area',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'LMT', 'from' => '+15:02:19', 'to' => '-08:57:41', 'start' => '1867-10-19T15:33:32'],
@@ -2905,6 +3034,7 @@ return [
       'countries' => ['US'],
       'coordinates' => [38.2542, -85.7594],
       'comment' => 'Eastern - KY (Louisville area)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CST', 'from' => '-05:43:02', 'to' => '-06:00', 'start' => '1883-11-18T12:16:58'],
@@ -2939,6 +3069,7 @@ return [
       'countries' => ['US'],
       'coordinates' => [36.8297, -84.8492],
       'comment' => 'Eastern - KY (Wayne)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CST', 'from' => '-05:39:24', 'to' => '-06:00', 'start' => '1883-11-18T12:20:36'],
@@ -2964,6 +3095,7 @@ return [
       'countries' => ['BO'],
       'coordinates' => [-16.5, -68.15],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CMT', 'from' => '-04:32:36', 'to' => '-04:32:36', 'start' => '1890-01-01T00:00:00'],
@@ -2975,6 +3107,7 @@ return [
       'countries' => ['PE'],
       'coordinates' => [-12.05, -77.05],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'LMT', 'from' => '-05:08:12', 'to' => '-05:08:36', 'start' => '1890-01-01T00:00:00'],
@@ -2995,6 +3128,7 @@ return [
       'countries' => ['US'],
       'coordinates' => [34.0522, -118.2428],
       'comment' => 'Pacific',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'PST', 'from' => '-07:52:58', 'to' => '-08:00', 'start' => '1883-11-18T12:07:02'],
@@ -3021,6 +3155,7 @@ return [
       'countries' => ['BR'],
       'coordinates' => [-9.6667, -35.7167],
       'comment' => 'Alagoas, Sergipe',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-03', 'from' => '-02:22:52', 'to' => '-03:00', 'start' => '1914-01-01T00:00:00'],
@@ -3060,6 +3195,7 @@ return [
       'countries' => ['NI'],
       'coordinates' => [12.15, -86.2833],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'MMT', 'from' => '-05:45:08', 'to' => '-05:45:12', 'start' => '1890-01-01T00:00:00'],
@@ -3082,6 +3218,7 @@ return [
       'countries' => ['BR'],
       'coordinates' => [-3.1333, -60.0167],
       'comment' => 'Amazonas (east)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-04', 'from' => '-04:00:04', 'to' => '-04:00', 'start' => '1914-01-01T00:00:00'],
@@ -3113,6 +3250,7 @@ return [
       'countries' => ['MQ'],
       'coordinates' => [14.6, -61.0833],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'FFMT', 'from' => '-04:04:20', 'to' => '-04:04:20', 'start' => '1890-01-01T00:00:00'],
@@ -3125,6 +3263,7 @@ return [
       'countries' => ['MX'],
       'coordinates' => [25.8333, -97.5],
       'comment' => 'Coahuila, Nuevo Leon, Tamaulipas (US border)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CST', 'from' => '-06:30', 'to' => '-06:00', 'start' => '1921-12-31T23:30:00'],
@@ -3144,6 +3283,7 @@ return [
       'countries' => ['MX'],
       'coordinates' => [23.2167, -106.4167],
       'comment' => 'Baja California Sur, Nayarit (most areas), Sinaloa',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'MST', 'from' => '-07:05:40', 'to' => '-07:00', 'start' => '1921-12-31T23:54:20'],
@@ -3165,6 +3305,7 @@ return [
       'countries' => ['US'],
       'coordinates' => [45.1078, -87.6142],
       'comment' => 'Central - MI (Wisconsin border)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CST', 'from' => '-05:50:27', 'to' => '-06:00', 'start' => '1885-09-18T12:00:00'],
@@ -3191,6 +3332,7 @@ return [
       'countries' => ['MX'],
       'coordinates' => [20.9667, -89.6167],
       'comment' => 'Campeche, Yucatan',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CST', 'from' => '-05:58:28', 'to' => '-06:00', 'start' => '1922-01-01T00:01:32'],
@@ -3208,6 +3350,7 @@ return [
       'countries' => ['US'],
       'coordinates' => [55.1269, -131.5764],
       'comment' => 'Alaska - Annette Island',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'LMT', 'from' => '+15:13:42', 'to' => '-08:46:18', 'start' => '1867-10-19T15:44:55'],
@@ -3232,6 +3375,7 @@ return [
       'countries' => ['MX'],
       'coordinates' => [19.4, -99.15],
       'comment' => 'Central Mexico',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'MST', 'from' => '-06:36:36', 'to' => '-07:00', 'start' => '1922-01-01T00:23:24'],
@@ -3260,6 +3404,7 @@ return [
       'countries' => ['PM'],
       'coordinates' => [47.05, -56.3333],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'AST', 'from' => '-03:44:40', 'to' => '-04:00', 'start' => '1911-06-15T00:00:00'],
@@ -3274,6 +3419,7 @@ return [
       'countries' => ['CA'],
       'coordinates' => [46.1, -64.7833],
       'comment' => 'Atlantic - New Brunswick',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'EST', 'from' => '-04:19:08', 'to' => '-05:00', 'start' => '1883-12-09T00:00:00'],
@@ -3304,6 +3450,7 @@ return [
       'countries' => ['MX'],
       'coordinates' => [25.6667, -100.3167],
       'comment' => 'Durango; Coahuila, Nuevo Leon, Tamaulipas (most areas)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'MST', 'from' => '-06:41:16', 'to' => '-07:00', 'start' => '1921-12-31T23:18:44'],
@@ -3326,6 +3473,7 @@ return [
       'countries' => ['UY'],
       'coordinates' => [-34.9092, -56.2125],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'MMT', 'from' => '-03:44:51', 'to' => '-03:44:51', 'start' => '1908-06-10T00:00:00'],
@@ -3385,6 +3533,7 @@ return [
       'countries' => ['MS'],
       'coordinates' => [16.7167, -62.2167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'AST', 'from' => '-04:08:52', 'to' => '-04:00', 'start' => '1911-07-01T00:01:00']
@@ -3394,6 +3543,7 @@ return [
       'countries' => ['BS'],
       'coordinates' => [25.0833, -77.35],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'EST', 'from' => '-05:09:30', 'to' => '-05:00', 'start' => '1912-03-02T00:00:00'],
@@ -3413,6 +3563,7 @@ return [
       'countries' => ['US'],
       'coordinates' => [40.7142, -74.0064],
       'comment' => 'Eastern (most areas)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'EST', 'from' => '-04:56:02', 'to' => '-05:00', 'start' => '1883-11-18T12:03:58'],
@@ -3437,6 +3588,7 @@ return [
       'countries' => ['US'],
       'coordinates' => [64.5011, -165.4064],
       'comment' => 'Alaska (west)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'LMT', 'from' => '+12:58:22', 'to' => '-11:01:38', 'start' => '1867-10-19T13:29:35'],
@@ -3463,6 +3615,7 @@ return [
       'countries' => ['BR'],
       'coordinates' => [-3.85, -32.4167],
       'comment' => 'Atlantic islands',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-02', 'from' => '-02:09:40', 'to' => '-02:00', 'start' => '1914-01-01T00:00:00'],
@@ -3500,6 +3653,7 @@ return [
       'countries' => ['US'],
       'coordinates' => [47.2642, -101.7778],
       'comment' => 'Central - ND (Mercer)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'MST', 'from' => '-06:47:07', 'to' => '-07:00', 'start' => '1883-11-18T12:12:53'],
@@ -3525,6 +3679,7 @@ return [
       'countries' => ['US'],
       'coordinates' => [47.1164, -101.2992],
       'comment' => 'Central - ND (Oliver)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'MST', 'from' => '-06:45:12', 'to' => '-07:00', 'start' => '1883-11-18T12:14:48'],
@@ -3550,6 +3705,7 @@ return [
       'countries' => ['US'],
       'coordinates' => [46.845, -101.4108],
       'comment' => 'Central - ND (Morton rural)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'MST', 'from' => '-06:45:39', 'to' => '-07:00', 'start' => '1883-11-18T12:14:21'],
@@ -3575,6 +3731,7 @@ return [
       'countries' => ['GL'],
       'coordinates' => [64.1833, -51.7333],
       'comment' => 'most of Greenland',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-03', 'from' => '-03:26:56', 'to' => '-03:00', 'start' => '1916-07-28T00:00:00'],
@@ -3591,6 +3748,7 @@ return [
       'countries' => ['MX'],
       'coordinates' => [29.5667, -104.4167],
       'comment' => 'Chihuahua (US border - east)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'MST', 'from' => '-06:57:40', 'to' => '-07:00', 'start' => '1922-01-01T00:02:20'],
@@ -3619,6 +3777,7 @@ return [
       'countries' => ['PA'],
       'coordinates' => [8.9667, -79.5333],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CMT', 'from' => '-05:18:08', 'to' => '-05:19:36', 'start' => '1890-01-01T00:00:00'],
@@ -3629,6 +3788,7 @@ return [
       'countries' => ['SR'],
       'coordinates' => [5.8333, -55.1667],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'PMT', 'from' => '-03:40:40', 'to' => '-03:40:52', 'start' => '1911-01-01T00:00:00'],
@@ -3641,6 +3801,7 @@ return [
       'countries' => ['US'],
       'coordinates' => [33.4483, -112.0733],
       'comment' => 'MST - AZ (except Navajo)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'MST', 'from' => '-07:28:18', 'to' => '-07:00', 'start' => '1883-11-18T11:31:42'],
@@ -3658,6 +3819,7 @@ return [
       'countries' => ['HT'],
       'coordinates' => [18.5333, -72.3333],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'PPMT', 'from' => '-04:49:20', 'to' => '-04:49', 'start' => '1890-01-01T00:00:00'],
@@ -3679,6 +3841,7 @@ return [
       'countries' => ['TT'],
       'coordinates' => [10.65, -61.5167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'AST', 'from' => '-04:06:04', 'to' => '-04:00', 'start' => '1912-03-02T00:00:00']
@@ -3688,6 +3851,7 @@ return [
       'countries' => ['BR'],
       'coordinates' => [-8.7667, -63.9],
       'comment' => 'Rondonia',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-04', 'from' => '-04:15:36', 'to' => '-04:00', 'start' => '1914-01-01T00:00:00'],
@@ -3717,6 +3881,7 @@ return [
       'countries' => ['PR', 'BL', 'BQ', 'MF', 'SX'],
       'coordinates' => [18.4683, -66.1061],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'AST', 'from' => '-04:24:25', 'to' => '-04:00', 'start' => '1899-03-28T12:00:00'],
@@ -3729,6 +3894,7 @@ return [
       'countries' => ['CL'],
       'coordinates' => [-53.15, -70.9167],
       'comment' => 'Magallanes Region',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'SMT', 'from' => '-04:43:40', 'to' => '-04:42:45', 'start' => '1890-01-01T00:00:00'],
@@ -3778,6 +3944,7 @@ return [
       'countries' => ['CA'],
       'coordinates' => [62.8167, -92.0831],
       'comment' => 'Central - NU (central)',
+      'selectable' => true,
       'proleptic' => '-00',
       'observances' => [
         ['type' => 'standard', 'name' => 'CST', 'from' => '+00:00', 'to' => '-06:00', 'start' => '1957-01-01T00:00:00'],
@@ -3796,6 +3963,7 @@ return [
       'countries' => ['BR'],
       'coordinates' => [-8.05, -34.9],
       'comment' => 'Pernambuco',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-03', 'from' => '-02:19:36', 'to' => '-03:00', 'start' => '1914-01-01T00:00:00'],
@@ -3833,6 +4001,7 @@ return [
       'countries' => ['CA'],
       'coordinates' => [50.4, -104.65],
       'comment' => 'CST - SK (most areas)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'MST', 'from' => '-06:58:36', 'to' => '-07:00', 'start' => '1905-09-01T00:00:00'],
@@ -3860,6 +4029,7 @@ return [
       'countries' => ['CA'],
       'coordinates' => [74.6956, -94.8292],
       'comment' => 'Central - NU (Resolute)',
+      'selectable' => true,
       'proleptic' => '-00',
       'observances' => [
         ['type' => 'standard', 'name' => 'CST', 'from' => '+00:00', 'to' => '-06:00', 'start' => '1947-08-31T00:00:00'],
@@ -3880,6 +4050,7 @@ return [
       'countries' => ['BR'],
       'coordinates' => [-9.9667, -67.8],
       'comment' => 'Acre',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-05', 'from' => '-04:31:12', 'to' => '-05:00', 'start' => '1914-01-01T00:00:00'],
@@ -3911,6 +4082,7 @@ return [
       'countries' => ['BR'],
       'coordinates' => [-2.4333, -54.8667],
       'comment' => 'Para (west)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-04', 'from' => '-03:38:48', 'to' => '-04:00', 'start' => '1914-01-01T00:00:00'],
@@ -3941,6 +4113,7 @@ return [
       'countries' => ['CL'],
       'coordinates' => [-33.45, -70.6667],
       'comment' => 'most of Chile',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'SMT', 'from' => '-04:42:45', 'to' => '-04:42:45', 'start' => '1890-01-01T00:00:00'],
@@ -3994,6 +4167,7 @@ return [
       'countries' => ['DO'],
       'coordinates' => [18.4667, -69.9],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'SDMT', 'from' => '-04:39:36', 'to' => '-04:40', 'start' => '1890-01-01T00:00:00'],
@@ -4013,6 +4187,7 @@ return [
       'countries' => ['BR'],
       'coordinates' => [-23.5333, -46.6167],
       'comment' => 'Brazil (southeast: GO, DF, MG, ES, RJ, SP, PR, SC, RS)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-03', 'from' => '-03:06:28', 'to' => '-03:00', 'start' => '1914-01-01T00:00:00'],
@@ -4070,6 +4245,7 @@ return [
       'countries' => ['GL'],
       'coordinates' => [70.4833, -21.9667],
       'comment' => 'Scoresbysund/Ittoqqortoormiit',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-02', 'from' => '-01:27:52', 'to' => '-02:00', 'start' => '1916-07-28T00:00:00'],
@@ -4088,6 +4264,7 @@ return [
       'countries' => ['US'],
       'coordinates' => [57.1764, -135.3019],
       'comment' => 'Alaska - Sitka area',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'LMT', 'from' => '+14:58:47', 'to' => '-09:01:13', 'start' => '1867-10-19T15:30:00'],
@@ -4113,6 +4290,7 @@ return [
       'countries' => ['CA'],
       'coordinates' => [47.5667, -52.7167],
       'comment' => 'Newfoundland, Labrador (SE)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'NST', 'from' => '-03:30:52', 'to' => '-03:30:52', 'start' => '1884-01-01T00:00:00'],
@@ -4152,6 +4330,7 @@ return [
       'countries' => ['KN'],
       'coordinates' => [17.3, -62.7167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'AST', 'from' => '-04:10:52', 'to' => '-04:00', 'start' => '1912-03-02T00:00:00']
@@ -4161,6 +4340,7 @@ return [
       'countries' => ['LC'],
       'coordinates' => [14.0167, -61],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CMT', 'from' => '-04:04', 'to' => '-04:04', 'start' => '1890-01-01T00:00:00'],
@@ -4171,6 +4351,7 @@ return [
       'countries' => ['VI'],
       'coordinates' => [18.35, -64.9333],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'AST', 'from' => '-04:19:44', 'to' => '-04:00', 'start' => '1911-07-01T00:00:00']
@@ -4180,6 +4361,7 @@ return [
       'countries' => ['VC'],
       'coordinates' => [13.15, -61.2333],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'KMT', 'from' => '-04:04:56', 'to' => '-04:04:56', 'start' => '1890-01-01T00:00:00'],
@@ -4190,6 +4372,7 @@ return [
       'countries' => ['CA'],
       'coordinates' => [50.2833, -107.8333],
       'comment' => 'CST - SK (midwest)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'MST', 'from' => '-07:11:20', 'to' => '-07:00', 'start' => '1905-09-01T00:00:00'],
@@ -4213,6 +4396,7 @@ return [
       'countries' => ['HN'],
       'coordinates' => [14.1, -87.2167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CST', 'from' => '-05:48:52', 'to' => '-06:00', 'start' => '1921-04-01T00:00:00'],
@@ -4226,6 +4410,7 @@ return [
       'countries' => ['GL'],
       'coordinates' => [76.5667, -68.7833],
       'comment' => 'Thule/Pituffik',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'AST', 'from' => '-04:35:08', 'to' => '-04:00', 'start' => '1916-07-28T00:00:00'],
@@ -4241,6 +4426,7 @@ return [
       'countries' => ['MX'],
       'coordinates' => [32.5333, -117.0167],
       'comment' => 'Baja California',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'MST', 'from' => '-07:48:04', 'to' => '-07:00', 'start' => '1921-12-31T23:11:56'],
@@ -4273,6 +4459,7 @@ return [
       'countries' => ['CA'],
       'coordinates' => [43.65, -79.3833],
       'comment' => 'Eastern - ON & QC (most areas)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'EST', 'from' => '-05:17:32', 'to' => '-05:00', 'start' => '1895-01-01T00:00:00'],
@@ -4308,6 +4495,7 @@ return [
       'countries' => ['VG'],
       'coordinates' => [18.45, -64.6167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'AST', 'from' => '-04:18:28', 'to' => '-04:00', 'start' => '1911-07-01T00:00:00']
@@ -4317,6 +4505,7 @@ return [
       'countries' => ['CA'],
       'coordinates' => [49.2667, -123.1167],
       'comment' => 'MST - BC (most areas)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'PST', 'from' => '-08:12:28', 'to' => '-08:00', 'start' => '1884-01-01T00:00:00'],
@@ -4337,6 +4526,7 @@ return [
       'countries' => ['CA'],
       'coordinates' => [60.7167, -135.05],
       'comment' => 'MST - Yukon (east)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'YST', 'from' => '-09:00:12', 'to' => '-09:00', 'start' => '1900-08-20T00:00:00'],
@@ -4362,6 +4552,7 @@ return [
       'countries' => ['CA'],
       'coordinates' => [49.8833, -97.15],
       'comment' => 'EST - Manitoba, ON (northwest)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CST', 'from' => '-06:28:36', 'to' => '-06:00', 'start' => '1887-07-16T00:00:00'],
@@ -4399,6 +4590,7 @@ return [
       'countries' => ['US'],
       'coordinates' => [59.5469, -139.7272],
       'comment' => 'Alaska - Yakutat',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'LMT', 'from' => '+14:41:05', 'to' => '-09:18:55', 'start' => '1867-10-19T15:12:18'],
@@ -4423,6 +4615,7 @@ return [
       'countries' => ['AQ'],
       'coordinates' => [-66.2833, 110.5167],
       'comment' => 'Casey',
+      'selectable' => true,
       'proleptic' => '-00',
       'observances' => [
         ['type' => 'standard', 'name' => '+08', 'from' => '+00:00', 'to' => '+08:00', 'start' => '1969-01-01T00:00:00'],
@@ -4445,6 +4638,7 @@ return [
       'countries' => ['AQ'],
       'coordinates' => [-68.5833, 77.9667],
       'comment' => 'Davis',
+      'selectable' => true,
       'proleptic' => '-00',
       'observances' => [
         ['type' => 'standard', 'name' => '+07', 'from' => '+00:00', 'to' => '+07:00', 'start' => '1957-01-13T00:00:00'],
@@ -4460,6 +4654,7 @@ return [
       'countries' => ['AQ'],
       'coordinates' => [-66.6667, 140.0167],
       'comment' => 'Dumont-d\'Urville',
+      'selectable' => true,
       'proleptic' => '-00',
       'observances' => [
         ['type' => 'standard', 'name' => '+10', 'from' => '+00:00', 'to' => '+10:00', 'start' => '1947-01-01T00:00:00'],
@@ -4471,6 +4666,7 @@ return [
       'countries' => ['AU'],
       'coordinates' => [-54.5, 158.95],
       'comment' => 'Macquarie Island',
+      'selectable' => true,
       'proleptic' => '-00',
       'observances' => [
         ['type' => 'standard', 'name' => 'AEST', 'from' => '+00:00', 'to' => '+10:00', 'start' => '1899-11-01T00:00:00'],
@@ -4504,6 +4700,7 @@ return [
       'countries' => ['AQ'],
       'coordinates' => [-67.6, 62.8833],
       'comment' => 'Mawson',
+      'selectable' => true,
       'proleptic' => '-00',
       'observances' => [
         ['type' => 'standard', 'name' => '+06', 'from' => '+00:00', 'to' => '+06:00', 'start' => '1954-02-13T00:00:00'],
@@ -4514,6 +4711,7 @@ return [
       'countries' => ['AQ'],
       'coordinates' => [-77.8333, 166.6],
       'comment' => 'New Zealand time - McMurdo, South Pole',
+      'selectable' => true,
       'proleptic' => '-00',
       'observances' => [
         ['type' => 'standard', 'name' => 'NZST', 'from' => '+00:00', 'to' => '+12:00', 'start' => '1956-01-01T00:00:00'],
@@ -4532,6 +4730,7 @@ return [
       'countries' => ['AQ'],
       'coordinates' => [-64.8, -64.1],
       'comment' => 'Palmer',
+      'selectable' => true,
       'proleptic' => '-00',
       'observances' => [
         ['type' => 'daylight', 'name' => '-03', 'from' => '+00:00', 'to' => '-03:00', 'start' => '1965-01-01T00:00:00'],
@@ -4571,6 +4770,7 @@ return [
       'countries' => ['AQ'],
       'coordinates' => [-67.5667, -68.1333],
       'comment' => 'Rothera',
+      'selectable' => true,
       'proleptic' => '-00',
       'observances' => [
         ['type' => 'standard', 'name' => '-03', 'from' => '+00:00', 'to' => '-03:00', 'start' => '1976-12-01T00:00:00']
@@ -4580,6 +4780,7 @@ return [
       'countries' => ['AQ'],
       'coordinates' => [-69.0061, 39.59],
       'comment' => 'Syowa',
+      'selectable' => true,
       'proleptic' => '-00',
       'observances' => [
         ['type' => 'standard', 'name' => '+03', 'from' => '+00:00', 'to' => '+03:00', 'start' => '1957-01-29T00:00:00']
@@ -4589,6 +4790,7 @@ return [
       'countries' => ['AQ'],
       'coordinates' => [-72.0114, 2.535],
       'comment' => 'Troll',
+      'selectable' => true,
       'proleptic' => '-00',
       'observances' => [
         ['type' => 'standard', 'name' => '+00', 'from' => '+00:00', 'to' => '+00:00', 'start' => '2005-02-12T00:00:00'],
@@ -4600,6 +4802,7 @@ return [
       'countries' => ['AQ'],
       'coordinates' => [-78.4, 106.9],
       'comment' => 'Vostok',
+      'selectable' => true,
       'proleptic' => '-00',
       'observances' => [
         ['type' => 'standard', 'name' => '+07', 'from' => '+00:00', 'to' => '+07:00', 'start' => '1957-12-16T00:00:00'],
@@ -4612,6 +4815,7 @@ return [
       'countries' => ['YE'],
       'coordinates' => [12.75, 45.2],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+03', 'from' => '+02:59:54', 'to' => '+03:00', 'start' => '1950-01-01T00:00:00']
@@ -4621,6 +4825,7 @@ return [
       'countries' => ['KZ'],
       'coordinates' => [43.25, 76.95],
       'comment' => 'most of Kazakhstan',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+05', 'from' => '+05:07:48', 'to' => '+05:00', 'start' => '1924-05-02T00:00:00'],
@@ -4642,6 +4847,7 @@ return [
       'countries' => ['JO'],
       'coordinates' => [31.95, 35.9333],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'EET', 'from' => '+02:23:44', 'to' => '+02:00', 'start' => '1931-01-01T00:00:00'],
@@ -4690,6 +4896,7 @@ return [
       'countries' => ['RU'],
       'coordinates' => [64.75, 177.4833],
       'comment' => 'MSK+09 - Bering Sea',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+12', 'from' => '+11:49:56', 'to' => '+12:00', 'start' => '1924-05-02T00:00:00'],
@@ -4716,6 +4923,7 @@ return [
       'countries' => ['KZ'],
       'coordinates' => [44.5167, 50.2667],
       'comment' => 'Mangghystau/Mankistau',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+04', 'from' => '+03:21:04', 'to' => '+04:00', 'start' => '1924-05-02T00:00:00'],
@@ -4742,6 +4950,7 @@ return [
       'countries' => ['KZ'],
       'coordinates' => [50.2833, 57.1667],
       'comment' => 'Aqtobe/Aktobe',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+04', 'from' => '+03:48:40', 'to' => '+04:00', 'start' => '1924-05-02T00:00:00'],
@@ -4765,6 +4974,7 @@ return [
       'countries' => ['TM'],
       'coordinates' => [37.95, 58.3833],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+04', 'from' => '+03:53:32', 'to' => '+04:00', 'start' => '1924-05-02T00:00:00'],
@@ -4782,6 +4992,7 @@ return [
       'countries' => ['KZ'],
       'coordinates' => [47.1167, 51.9333],
       'comment' => 'Atyrau/Atirau/Gur\'yev',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+03', 'from' => '+03:27:44', 'to' => '+03:00', 'start' => '1924-05-02T00:00:00'],
@@ -4808,6 +5019,7 @@ return [
       'countries' => ['IQ'],
       'coordinates' => [33.35, 44.4167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'BMT', 'from' => '+02:57:40', 'to' => '+02:57:36', 'start' => '1890-01-01T00:00:00'],
@@ -4826,6 +5038,7 @@ return [
       'countries' => ['BH'],
       'coordinates' => [26.3833, 50.5833],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+0330', 'from' => '+03:22:20', 'to' => '+03:30', 'start' => '1941-07-20T00:00:00'],
@@ -4837,6 +5050,7 @@ return [
       'countries' => ['AZ'],
       'coordinates' => [40.3833, 49.85],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+03', 'from' => '+03:19:24', 'to' => '+03:00', 'start' => '1924-05-02T00:00:00'],
@@ -4859,6 +5073,7 @@ return [
       'countries' => ['TH'],
       'coordinates' => [13.75, 100.5167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'BMT', 'from' => '+06:42:04', 'to' => '+06:42:04', 'start' => '1880-01-01T00:00:00'],
@@ -4869,6 +5084,7 @@ return [
       'countries' => ['RU'],
       'coordinates' => [53.3667, 83.75],
       'comment' => 'MSK+04 - Altai',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+06', 'from' => '+05:35', 'to' => '+06:00', 'start' => '1919-12-10T00:00:00'],
@@ -4895,6 +5111,7 @@ return [
       'countries' => ['LB'],
       'coordinates' => [33.8833, 35.5],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'EET', 'from' => '+02:22', 'to' => '+02:00', 'start' => '1880-01-01T00:00:00'],
@@ -4929,6 +5146,7 @@ return [
       'countries' => ['KG'],
       'coordinates' => [42.9, 74.6],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+05', 'from' => '+04:58:24', 'to' => '+05:00', 'start' => '1924-05-02T00:00:00'],
@@ -4950,6 +5168,7 @@ return [
       'countries' => ['BN'],
       'coordinates' => [4.9333, 114.9167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+0730', 'from' => '+07:39:40', 'to' => '+07:30', 'start' => '1926-03-01T00:00:00'],
@@ -4960,6 +5179,7 @@ return [
       'countries' => ['RU'],
       'coordinates' => [52.05, 113.4667],
       'comment' => 'MSK+06 - Zabaykalsky',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+08', 'from' => '+07:33:52', 'to' => '+08:00', 'start' => '1919-12-15T00:00:00'],
@@ -4983,6 +5203,7 @@ return [
       'countries' => ['LK'],
       'coordinates' => [6.9333, 79.85],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'MMT', 'from' => '+05:19:24', 'to' => '+05:19:32', 'start' => '1880-01-01T00:00:00'],
@@ -4999,6 +5220,7 @@ return [
       'countries' => ['SY'],
       'coordinates' => [33.5, 36.3],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'EET', 'from' => '+02:25:12', 'to' => '+02:00', 'start' => '1920-01-01T00:00:00'],
@@ -5050,6 +5272,7 @@ return [
       'countries' => ['BD'],
       'coordinates' => [23.7167, 90.4167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'HMT', 'from' => '+06:01:40', 'to' => '+05:53:20', 'start' => '1890-01-01T00:00:00'],
@@ -5065,6 +5288,7 @@ return [
       'countries' => ['TL'],
       'coordinates' => [-8.55, 125.5833],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+08', 'from' => '+08:22:20', 'to' => '+08:00', 'start' => '1912-01-01T00:22:20'],
@@ -5077,6 +5301,7 @@ return [
       'countries' => ['AE'],
       'coordinates' => [25.3, 55.3],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+04', 'from' => '+03:41:12', 'to' => '+04:00', 'start' => '1920-01-01T00:00:00']
@@ -5086,6 +5311,7 @@ return [
       'countries' => ['TJ'],
       'coordinates' => [38.5833, 68.8],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+05', 'from' => '+04:35:12', 'to' => '+05:00', 'start' => '1924-05-02T00:00:00'],
@@ -5102,6 +5328,7 @@ return [
       'countries' => ['CY'],
       'coordinates' => [35.1167, 33.95],
       'comment' => 'Northern Cyprus',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'EET', 'from' => '+02:15:48', 'to' => '+02:00', 'start' => '1921-11-14T00:00:00'],
@@ -5125,6 +5352,7 @@ return [
       'countries' => ['PS'],
       'coordinates' => [31.5, 34.4667],
       'comment' => 'Gaza Strip',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'EET', 'from' => '+02:17:52', 'to' => '+02:00', 'start' => '1900-10-01T00:00:00'],
@@ -5338,6 +5566,7 @@ return [
       'countries' => ['PS'],
       'coordinates' => [31.5333, 35.095],
       'comment' => 'West Bank',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'EET', 'from' => '+02:20:23', 'to' => '+02:00', 'start' => '1900-10-01T00:00:00'],
@@ -5552,6 +5781,7 @@ return [
       'countries' => ['VN'],
       'coordinates' => [10.75, 106.6667],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'PLMT', 'from' => '+07:06:30', 'to' => '+07:06:30', 'start' => '1906-07-01T00:00:00'],
@@ -5569,6 +5799,7 @@ return [
       'countries' => ['HK'],
       'coordinates' => [22.2833, 114.15],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'HKT', 'from' => '+07:36:42', 'to' => '+08:00', 'start' => '1904-10-30T00:36:42'],
@@ -5600,6 +5831,7 @@ return [
       'countries' => ['MN'],
       'coordinates' => [48.0167, 91.65],
       'comment' => 'Bayan-Olgii, Hovd, Uvs',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+06', 'from' => '+06:06:36', 'to' => '+06:00', 'start' => '1905-08-01T00:00:00'],
@@ -5619,6 +5851,7 @@ return [
       'countries' => ['RU'],
       'coordinates' => [52.2667, 104.3333],
       'comment' => 'MSK+05 - Irkutsk, Buryatia',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'IMT', 'from' => '+06:57:05', 'to' => '+06:57:05', 'start' => '1880-01-01T00:00:00'],
@@ -5642,6 +5875,7 @@ return [
       'countries' => ['ID'],
       'coordinates' => [-6.1667, 106.8],
       'comment' => 'Java, Sumatra',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'BMT', 'from' => '+07:07:12', 'to' => '+07:07:12', 'start' => '1867-08-10T00:00:00'],
@@ -5658,6 +5892,7 @@ return [
       'countries' => ['ID'],
       'coordinates' => [-2.5333, 140.7],
       'comment' => 'New Guinea (West Papua / Irian Jaya), Malukus/Moluccas',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+09', 'from' => '+09:22:48', 'to' => '+09:00', 'start' => '1932-11-01T00:00:00'],
@@ -5669,6 +5904,7 @@ return [
       'countries' => ['IL'],
       'coordinates' => [31.7806, 35.2239],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'JMT', 'from' => '+02:20:54', 'to' => '+02:20:40', 'start' => '1880-01-01T00:00:00'],
@@ -5754,6 +5990,7 @@ return [
       'countries' => ['AF'],
       'coordinates' => [34.5167, 69.2],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+04', 'from' => '+04:36:48', 'to' => '+04:00', 'start' => '1890-01-01T00:00:00'],
@@ -5764,6 +6001,7 @@ return [
       'countries' => ['RU'],
       'coordinates' => [53.0167, 158.65],
       'comment' => 'MSK+09 - Kamchatka',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+11', 'from' => '+10:34:36', 'to' => '+11:00', 'start' => '1922-11-10T00:00:00'],
@@ -5787,6 +6025,7 @@ return [
       'countries' => ['PK'],
       'coordinates' => [24.8667, 67.05],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+0530', 'from' => '+04:28:12', 'to' => '+05:30', 'start' => '1907-01-01T00:00:00'],
@@ -5805,6 +6044,7 @@ return [
       'countries' => ['NP'],
       'coordinates' => [27.7167, 85.3167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+0530', 'from' => '+05:41:16', 'to' => '+05:30', 'start' => '1920-01-01T00:00:00'],
@@ -5815,6 +6055,7 @@ return [
       'countries' => ['RU'],
       'coordinates' => [62.6564, 135.5539],
       'comment' => 'MSK+06 - Tomponsky, Ust-Maysky',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+08', 'from' => '+09:02:13', 'to' => '+08:00', 'start' => '1919-12-15T00:00:00'],
@@ -5841,6 +6082,7 @@ return [
       'countries' => ['IN'],
       'coordinates' => [22.5333, 88.3667],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'HMT', 'from' => '+05:53:28', 'to' => '+05:53:20', 'start' => '1854-06-28T00:00:00'],
@@ -5856,6 +6098,7 @@ return [
       'countries' => ['RU'],
       'coordinates' => [56.0167, 92.8333],
       'comment' => 'MSK+04 - Krasnoyarsk area',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+06', 'from' => '+06:11:26', 'to' => '+06:00', 'start' => '1920-01-06T00:00:00'],
@@ -5878,6 +6121,7 @@ return [
       'countries' => ['MY'],
       'coordinates' => [3.1667, 101.7],
       'comment' => 'Malaysia (peninsula)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'SMT', 'from' => '+06:46:46', 'to' => '+06:55:25', 'start' => '1901-01-01T00:00:00'],
@@ -5894,6 +6138,7 @@ return [
       'countries' => ['MY'],
       'coordinates' => [1.55, 110.3333],
       'comment' => 'Sabah, Sarawak',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+0730', 'from' => '+07:21:20', 'to' => '+07:30', 'start' => '1926-03-01T00:00:00'],
@@ -5908,6 +6153,7 @@ return [
       'countries' => ['KW'],
       'coordinates' => [29.3333, 47.9833],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+03', 'from' => '+03:11:56', 'to' => '+03:00', 'start' => '1950-01-01T00:00:00']
@@ -5917,6 +6163,7 @@ return [
       'countries' => ['MO'],
       'coordinates' => [22.1972, 113.5417],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CST', 'from' => '+07:34:10', 'to' => '+08:00', 'start' => '1904-10-30T00:00:00'],
@@ -5954,6 +6201,7 @@ return [
       'countries' => ['RU'],
       'coordinates' => [59.5667, 150.8],
       'comment' => 'MSK+08 - Magadan',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+10', 'from' => '+10:03:12', 'to' => '+10:00', 'start' => '1924-05-02T00:00:00'],
@@ -5977,6 +6225,7 @@ return [
       'countries' => ['ID'],
       'coordinates' => [-5.1167, 119.4],
       'comment' => 'Borneo (east, south), Sulawesi/Celebes, Bali, Nusa Tengarra, Timor (west)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'MMT', 'from' => '+07:57:36', 'to' => '+07:57:36', 'start' => '1920-01-01T00:00:00'],
@@ -5989,6 +6238,7 @@ return [
       'countries' => ['PH'],
       'coordinates' => [14.5867, 120.9678],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'LMT', 'from' => '-15:56:08', 'to' => '+08:03:52', 'start' => '1844-12-31T00:00:00'],
@@ -6011,6 +6261,7 @@ return [
       'countries' => ['OM'],
       'coordinates' => [23.6, 58.5833],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+04', 'from' => '+03:54:24', 'to' => '+04:00', 'start' => '1920-01-01T00:00:00']
@@ -6020,6 +6271,7 @@ return [
       'countries' => ['CY'],
       'coordinates' => [35.1667, 33.3667],
       'comment' => 'most of Cyprus',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'EET', 'from' => '+02:13:28', 'to' => '+02:00', 'start' => '1921-11-14T00:00:00'],
@@ -6040,6 +6292,7 @@ return [
       'countries' => ['RU'],
       'coordinates' => [53.75, 87.1167],
       'comment' => 'MSK+04 - Kemerovo',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+06', 'from' => '+05:48:48', 'to' => '+06:00', 'start' => '1924-05-01T00:00:00'],
@@ -6063,6 +6316,7 @@ return [
       'countries' => ['RU'],
       'coordinates' => [55.0333, 82.9167],
       'comment' => 'MSK+04 - Novosibirsk',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+06', 'from' => '+05:31:40', 'to' => '+06:00', 'start' => '1919-12-14T06:00:00'],
@@ -6089,6 +6343,7 @@ return [
       'countries' => ['RU'],
       'coordinates' => [55, 73.4],
       'comment' => 'MSK+03 - Omsk',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+05', 'from' => '+04:53:30', 'to' => '+05:00', 'start' => '1919-11-14T00:00:00'],
@@ -6111,6 +6366,7 @@ return [
       'countries' => ['KZ'],
       'coordinates' => [51.2167, 51.35],
       'comment' => 'West Kazakhstan',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+03', 'from' => '+03:25:24', 'to' => '+03:00', 'start' => '1924-05-02T00:00:00'],
@@ -6136,6 +6392,7 @@ return [
       'countries' => ['KH'],
       'coordinates' => [11.55, 104.9167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'PLMT', 'from' => '+06:59:40', 'to' => '+07:06:30', 'start' => '1906-07-01T00:00:00'],
@@ -6149,6 +6406,7 @@ return [
       'countries' => ['ID'],
       'coordinates' => [-0.0333, 109.3333],
       'comment' => 'Borneo (west, central)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'PMT', 'from' => '+07:17:20', 'to' => '+07:17:20', 'start' => '1908-05-01T00:00:00'],
@@ -6165,6 +6423,7 @@ return [
       'countries' => ['KP'],
       'coordinates' => [39.0167, 125.75],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'KST', 'from' => '+08:23', 'to' => '+08:30', 'start' => '1908-04-01T00:00:00'],
@@ -6178,6 +6437,7 @@ return [
       'countries' => ['QA'],
       'coordinates' => [25.2833, 51.5333],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+04', 'from' => '+03:26:08', 'to' => '+04:00', 'start' => '1920-01-01T00:00:00'],
@@ -6188,6 +6448,7 @@ return [
       'countries' => ['KZ'],
       'coordinates' => [53.2, 63.6167],
       'comment' => 'Qostanay/Kostanay/Kustanay',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+04', 'from' => '+04:14:28', 'to' => '+04:00', 'start' => '1924-05-02T00:00:00'],
@@ -6213,6 +6474,7 @@ return [
       'countries' => ['KZ'],
       'coordinates' => [44.8, 65.4667],
       'comment' => 'Qyzylorda/Kyzylorda/Kzyl-Orda',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+04', 'from' => '+04:21:52', 'to' => '+04:00', 'start' => '1924-05-02T00:00:00'],
@@ -6239,6 +6501,7 @@ return [
       'countries' => ['SA'],
       'coordinates' => [24.6333, 46.7167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+03', 'from' => '+03:06:52', 'to' => '+03:00', 'start' => '1947-03-14T00:00:00']
@@ -6248,6 +6511,7 @@ return [
       'countries' => ['RU'],
       'coordinates' => [46.9667, 142.7],
       'comment' => 'MSK+08 - Sakhalin Island',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+09', 'from' => '+09:30:48', 'to' => '+09:00', 'start' => '1905-08-23T00:00:00'],
@@ -6274,6 +6538,7 @@ return [
       'countries' => ['UZ'],
       'coordinates' => [39.6667, 66.8],
       'comment' => 'Uzbekistan (west)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+04', 'from' => '+04:27:53', 'to' => '+04:00', 'start' => '1924-05-02T00:00:00'],
@@ -6291,6 +6556,7 @@ return [
       'countries' => ['KR'],
       'coordinates' => [37.55, 126.9667],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'KST', 'from' => '+08:27:52', 'to' => '+08:30', 'start' => '1908-04-01T00:00:00'],
@@ -6318,6 +6584,7 @@ return [
       'countries' => ['CN'],
       'coordinates' => [31.2333, 121.4667],
       'comment' => 'Beijing Time',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CST', 'from' => '+08:05:43', 'to' => '+08:00', 'start' => '1901-01-01T00:00:00'],
@@ -6345,6 +6612,7 @@ return [
       'countries' => ['SG'],
       'coordinates' => [1.2833, 103.85],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'SMT', 'from' => '+06:55:25', 'to' => '+06:55:25', 'start' => '1901-01-01T00:00:00'],
@@ -6361,6 +6629,7 @@ return [
       'countries' => ['RU'],
       'coordinates' => [67.4667, 153.7167],
       'comment' => 'MSK+08 - Sakha (E), N Kuril Is',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+10', 'from' => '+10:14:52', 'to' => '+10:00', 'start' => '1924-05-02T00:00:00'],
@@ -6383,6 +6652,7 @@ return [
       'countries' => ['TW'],
       'coordinates' => [25.05, 121.5],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CST', 'from' => '+08:06', 'to' => '+08:00', 'start' => '1896-01-01T00:00:00'],
@@ -6409,6 +6679,7 @@ return [
       'countries' => ['UZ'],
       'coordinates' => [41.3333, 69.3],
       'comment' => 'Uzbekistan (east)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+05', 'from' => '+04:37:11', 'to' => '+05:00', 'start' => '1924-05-02T00:00:00'],
@@ -6425,6 +6696,7 @@ return [
       'countries' => ['GE'],
       'coordinates' => [41.7167, 44.8167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'TBMT', 'from' => '+02:59:11', 'to' => '+02:59:11', 'start' => '1880-01-01T00:00:00'],
@@ -6452,6 +6724,7 @@ return [
       'countries' => ['IR'],
       'coordinates' => [35.6667, 51.4333],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'TMT', 'from' => '+03:25:44', 'to' => '+03:25:44', 'start' => '1916-01-01T00:00:00'],
@@ -6502,6 +6775,7 @@ return [
       'countries' => ['BT'],
       'coordinates' => [27.4667, 89.65],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+0530', 'from' => '+05:58:36', 'to' => '+05:30', 'start' => '1947-08-15T00:00:00'],
@@ -6512,6 +6786,7 @@ return [
       'countries' => ['JP'],
       'coordinates' => [35.6544, 139.7447],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'JST', 'from' => '+09:18:59', 'to' => '+09:00', 'start' => '1888-01-01T00:18:59'],
@@ -6525,6 +6800,7 @@ return [
       'countries' => ['RU'],
       'coordinates' => [56.5, 84.9667],
       'comment' => 'MSK+04 - Tomsk',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+06', 'from' => '+05:39:51', 'to' => '+06:00', 'start' => '1919-12-22T00:00:00'],
@@ -6551,6 +6827,7 @@ return [
       'countries' => ['MN'],
       'coordinates' => [47.9167, 106.8833],
       'comment' => 'most of Mongolia',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+07', 'from' => '+07:07:32', 'to' => '+07:00', 'start' => '1905-08-01T00:00:00'],
@@ -6570,6 +6847,7 @@ return [
       'countries' => ['CN'],
       'coordinates' => [43.8, 87.5833],
       'comment' => 'Xinjiang Time',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+06', 'from' => '+05:50:20', 'to' => '+06:00', 'start' => '1928-01-01T00:00:00']
@@ -6579,6 +6857,7 @@ return [
       'countries' => ['RU'],
       'coordinates' => [64.5603, 143.2267],
       'comment' => 'MSK+07 - Oymyakonsky',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+08', 'from' => '+09:32:54', 'to' => '+08:00', 'start' => '1919-12-15T00:00:00'],
@@ -6603,6 +6882,7 @@ return [
       'countries' => ['LA'],
       'coordinates' => [17.9667, 102.6],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'PLMT', 'from' => '+06:50:24', 'to' => '+07:06:30', 'start' => '1906-07-01T00:00:00'],
@@ -6618,6 +6898,7 @@ return [
       'countries' => ['RU'],
       'coordinates' => [43.1667, 131.9333],
       'comment' => 'MSK+07 - Amur River',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+09', 'from' => '+08:47:31', 'to' => '+09:00', 'start' => '1922-11-15T00:00:00'],
@@ -6640,6 +6921,7 @@ return [
       'countries' => ['RU'],
       'coordinates' => [62, 129.6667],
       'comment' => 'MSK+06 - Lena River',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+08', 'from' => '+08:38:58', 'to' => '+08:00', 'start' => '1919-12-15T00:00:00'],
@@ -6662,6 +6944,7 @@ return [
       'countries' => ['MM'],
       'coordinates' => [16.7833, 96.1667],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'RMT', 'from' => '+06:24:47', 'to' => '+06:24:47', 'start' => '1880-01-01T00:00:00'],
@@ -6674,6 +6957,7 @@ return [
       'countries' => ['RU'],
       'coordinates' => [56.85, 60.6],
       'comment' => 'MSK+02 - Urals',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'PMT', 'from' => '+04:02:33', 'to' => '+03:45:05', 'start' => '1916-07-03T00:00:00'],
@@ -6697,6 +6981,7 @@ return [
       'countries' => ['AM'],
       'coordinates' => [40.1833, 44.5],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+03', 'from' => '+02:58', 'to' => '+03:00', 'start' => '1924-05-02T00:00:00'],
@@ -6717,6 +7002,7 @@ return [
       'countries' => ['PT'],
       'coordinates' => [37.7333, -25.6667],
       'comment' => 'Azores',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'HMT', 'from' => '-01:42:40', 'to' => '-01:54:32', 'start' => '1884-01-01T00:00:00'],
@@ -6771,6 +7057,7 @@ return [
       'countries' => ['BM'],
       'coordinates' => [32.2833, -64.7667],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'BMT', 'from' => '-04:19:18', 'to' => '-04:19:18', 'start' => '1890-01-01T00:00:00'],
@@ -6802,6 +7089,7 @@ return [
       'countries' => ['ES'],
       'coordinates' => [28.1, -15.4],
       'comment' => 'Canary Islands',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-01', 'from' => '-01:01:36', 'to' => '-01:00', 'start' => '1922-03-01T00:00:00'],
@@ -6817,6 +7105,7 @@ return [
       'countries' => ['CV'],
       'coordinates' => [14.9167, -23.5167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-02', 'from' => '-01:34:04', 'to' => '-02:00', 'start' => '1912-01-01T00:25:56'],
@@ -6829,6 +7118,7 @@ return [
       'countries' => ['FO'],
       'coordinates' => [62.0167, -6.7667],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'WET', 'from' => '-00:27:04', 'to' => '+00:00', 'start' => '1908-01-11T00:00:00'],
@@ -6842,6 +7132,7 @@ return [
       'countries' => ['PT'],
       'coordinates' => [32.6333, -16.9],
       'comment' => 'Madeira Islands',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'FMT', 'from' => '-01:07:36', 'to' => '-01:07:36', 'start' => '1884-01-01T00:00:00'],
@@ -6895,6 +7186,7 @@ return [
       'countries' => ['IS'],
       'coordinates' => [64.15, -21.85],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-01', 'from' => '-01:28', 'to' => '-01:00', 'start' => '1908-01-01T00:00:00'],
@@ -6920,6 +7212,7 @@ return [
       'countries' => ['GS'],
       'coordinates' => [-54.2667, -36.5333],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-02', 'from' => '-02:26:08', 'to' => '-02:00', 'start' => '1890-01-01T00:00:00']
@@ -6929,6 +7222,7 @@ return [
       'countries' => ['SH'],
       'coordinates' => [-15.9167, -5.7],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'JMT', 'from' => '-00:22:48', 'to' => '-00:22:48', 'start' => '1890-01-01T00:00:00'],
@@ -6939,6 +7233,7 @@ return [
       'countries' => ['FK'],
       'coordinates' => [-51.7, -57.85],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'SMT', 'from' => '-03:51:24', 'to' => '-03:51:24', 'start' => '1890-01-01T00:00:00'],
@@ -6964,6 +7259,7 @@ return [
       'countries' => ['AU'],
       'coordinates' => [-34.9167, 138.5833],
       'comment' => 'South Australia',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'ACST', 'from' => '+09:14:20', 'to' => '+09:00', 'start' => '1895-02-01T00:00:00'],
@@ -6995,6 +7291,7 @@ return [
       'countries' => ['AU'],
       'coordinates' => [-27.4667, 153.0333],
       'comment' => 'Queensland (most areas)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'AEST', 'from' => '+10:12:08', 'to' => '+10:00', 'start' => '1895-01-01T00:00:00'],
@@ -7014,6 +7311,7 @@ return [
       'countries' => ['AU'],
       'coordinates' => [-31.95, 141.45],
       'comment' => 'New South Wales (Yancowinna)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'AEST', 'from' => '+09:25:48', 'to' => '+10:00', 'start' => '1895-02-01T00:00:00'],
@@ -7045,6 +7343,7 @@ return [
       'countries' => ['AU'],
       'coordinates' => [-12.4667, 130.8333],
       'comment' => 'Northern Territory',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'ACST', 'from' => '+08:43:20', 'to' => '+09:00', 'start' => '1895-02-01T00:00:00'],
@@ -7061,6 +7360,7 @@ return [
       'countries' => ['AU'],
       'coordinates' => [-31.7167, 128.8667],
       'comment' => 'Western Australia (Eucla)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+0845', 'from' => '+08:35:28', 'to' => '+08:45', 'start' => '1895-12-01T00:00:00'],
@@ -7084,6 +7384,7 @@ return [
       'countries' => ['AU'],
       'coordinates' => [-42.8833, 147.3167],
       'comment' => 'Tasmania',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'AEST', 'from' => '+09:49:16', 'to' => '+10:00', 'start' => '1895-09-01T00:00:00'],
@@ -7120,6 +7421,7 @@ return [
       'countries' => ['AU'],
       'coordinates' => [-20.2667, 149],
       'comment' => 'Queensland (Whitsunday Islands)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'AEST', 'from' => '+09:55:56', 'to' => '+10:00', 'start' => '1895-01-01T00:00:00'],
@@ -7139,6 +7441,7 @@ return [
       'countries' => ['AU'],
       'coordinates' => [-31.55, 159.0833],
       'comment' => 'Lord Howe Island',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'AEST', 'from' => '+10:36:20', 'to' => '+10:00', 'start' => '1895-02-01T00:00:00'],
@@ -7163,6 +7466,7 @@ return [
       'countries' => ['AU'],
       'coordinates' => [-37.8167, 144.9667],
       'comment' => 'Victoria',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'AEST', 'from' => '+09:39:52', 'to' => '+10:00', 'start' => '1895-02-01T00:00:00'],
@@ -7192,6 +7496,7 @@ return [
       'countries' => ['AU'],
       'coordinates' => [-31.95, 115.85],
       'comment' => 'Western Australia (most areas)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'AWST', 'from' => '+07:43:24', 'to' => '+08:00', 'start' => '1895-12-01T00:00:00'],
@@ -7215,6 +7520,7 @@ return [
       'countries' => ['AU'],
       'coordinates' => [-33.8667, 151.2167],
       'comment' => 'New South Wales (most areas)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'AEST', 'from' => '+10:04:52', 'to' => '+10:00', 'start' => '1895-02-01T00:00:00'],
@@ -7246,6 +7552,7 @@ return [
       'countries' => [],
       'coordinates' => null,
       'comment' => '',
+      'selectable' => false,
       'proleptic' => 'CST',
       'observances' => [
         ['type' => 'daylight', 'name' => 'CDT', 'from' => '-06:00', 'to' => '-05:00', 'start' => '1918-03-31T02:00:00', 'end' => '1919-03-30T02:00:00', 'rule' => ['month' => 3, 'week' => -1, 'weekday' => 'SU']],
@@ -7266,6 +7573,7 @@ return [
       'countries' => [],
       'coordinates' => null,
       'comment' => '',
+      'selectable' => false,
       'proleptic' => 'EST',
       'observances' => [
         ['type' => 'daylight', 'name' => 'EDT', 'from' => '-05:00', 'to' => '-04:00', 'start' => '1918-03-31T02:00:00', 'end' => '1919-03-30T02:00:00', 'rule' => ['month' => 3, 'week' => -1, 'weekday' => 'SU']],
@@ -7286,6 +7594,7 @@ return [
       'countries' => [],
       'coordinates' => null,
       'comment' => '',
+      'selectable' => false,
       'proleptic' => null,
       'observances' => [
         ['type' => 'standard', 'name' => 'GMT', 'from' => '+00:00', 'to' => '+00:00', 'start' => '1970-01-01T00:00:00']
@@ -7295,6 +7604,7 @@ return [
       'countries' => [],
       'coordinates' => null,
       'comment' => '',
+      'selectable' => false,
       'proleptic' => null,
       'observances' => [
         ['type' => 'standard', 'name' => '-01', 'from' => '-01:00', 'to' => '-01:00', 'start' => '1970-01-01T00:00:00']
@@ -7304,6 +7614,7 @@ return [
       'countries' => [],
       'coordinates' => null,
       'comment' => '',
+      'selectable' => false,
       'proleptic' => null,
       'observances' => [
         ['type' => 'standard', 'name' => '-10', 'from' => '-10:00', 'to' => '-10:00', 'start' => '1970-01-01T00:00:00']
@@ -7313,6 +7624,7 @@ return [
       'countries' => [],
       'coordinates' => null,
       'comment' => '',
+      'selectable' => false,
       'proleptic' => null,
       'observances' => [
         ['type' => 'standard', 'name' => '-11', 'from' => '-11:00', 'to' => '-11:00', 'start' => '1970-01-01T00:00:00']
@@ -7322,6 +7634,7 @@ return [
       'countries' => [],
       'coordinates' => null,
       'comment' => '',
+      'selectable' => false,
       'proleptic' => null,
       'observances' => [
         ['type' => 'standard', 'name' => '-12', 'from' => '-12:00', 'to' => '-12:00', 'start' => '1970-01-01T00:00:00']
@@ -7331,6 +7644,7 @@ return [
       'countries' => [],
       'coordinates' => null,
       'comment' => '',
+      'selectable' => false,
       'proleptic' => null,
       'observances' => [
         ['type' => 'standard', 'name' => '-02', 'from' => '-02:00', 'to' => '-02:00', 'start' => '1970-01-01T00:00:00']
@@ -7340,6 +7654,7 @@ return [
       'countries' => [],
       'coordinates' => null,
       'comment' => '',
+      'selectable' => false,
       'proleptic' => null,
       'observances' => [
         ['type' => 'standard', 'name' => '-03', 'from' => '-03:00', 'to' => '-03:00', 'start' => '1970-01-01T00:00:00']
@@ -7349,6 +7664,7 @@ return [
       'countries' => [],
       'coordinates' => null,
       'comment' => '',
+      'selectable' => false,
       'proleptic' => null,
       'observances' => [
         ['type' => 'standard', 'name' => '-04', 'from' => '-04:00', 'to' => '-04:00', 'start' => '1970-01-01T00:00:00']
@@ -7358,6 +7674,7 @@ return [
       'countries' => [],
       'coordinates' => null,
       'comment' => '',
+      'selectable' => false,
       'proleptic' => null,
       'observances' => [
         ['type' => 'standard', 'name' => '-05', 'from' => '-05:00', 'to' => '-05:00', 'start' => '1970-01-01T00:00:00']
@@ -7367,6 +7684,7 @@ return [
       'countries' => [],
       'coordinates' => null,
       'comment' => '',
+      'selectable' => false,
       'proleptic' => null,
       'observances' => [
         ['type' => 'standard', 'name' => '-06', 'from' => '-06:00', 'to' => '-06:00', 'start' => '1970-01-01T00:00:00']
@@ -7376,6 +7694,7 @@ return [
       'countries' => [],
       'coordinates' => null,
       'comment' => '',
+      'selectable' => false,
       'proleptic' => null,
       'observances' => [
         ['type' => 'standard', 'name' => '-07', 'from' => '-07:00', 'to' => '-07:00', 'start' => '1970-01-01T00:00:00']
@@ -7385,6 +7704,7 @@ return [
       'countries' => [],
       'coordinates' => null,
       'comment' => '',
+      'selectable' => false,
       'proleptic' => null,
       'observances' => [
         ['type' => 'standard', 'name' => '-08', 'from' => '-08:00', 'to' => '-08:00', 'start' => '1970-01-01T00:00:00']
@@ -7394,6 +7714,7 @@ return [
       'countries' => [],
       'coordinates' => null,
       'comment' => '',
+      'selectable' => false,
       'proleptic' => null,
       'observances' => [
         ['type' => 'standard', 'name' => '-09', 'from' => '-09:00', 'to' => '-09:00', 'start' => '1970-01-01T00:00:00']
@@ -7403,6 +7724,7 @@ return [
       'countries' => [],
       'coordinates' => null,
       'comment' => '',
+      'selectable' => false,
       'proleptic' => null,
       'observances' => [
         ['type' => 'standard', 'name' => '+01', 'from' => '+01:00', 'to' => '+01:00', 'start' => '1970-01-01T00:00:00']
@@ -7412,6 +7734,7 @@ return [
       'countries' => [],
       'coordinates' => null,
       'comment' => '',
+      'selectable' => false,
       'proleptic' => null,
       'observances' => [
         ['type' => 'standard', 'name' => '+10', 'from' => '+10:00', 'to' => '+10:00', 'start' => '1970-01-01T00:00:00']
@@ -7421,6 +7744,7 @@ return [
       'countries' => [],
       'coordinates' => null,
       'comment' => '',
+      'selectable' => false,
       'proleptic' => null,
       'observances' => [
         ['type' => 'standard', 'name' => '+11', 'from' => '+11:00', 'to' => '+11:00', 'start' => '1970-01-01T00:00:00']
@@ -7430,6 +7754,7 @@ return [
       'countries' => [],
       'coordinates' => null,
       'comment' => '',
+      'selectable' => false,
       'proleptic' => null,
       'observances' => [
         ['type' => 'standard', 'name' => '+12', 'from' => '+12:00', 'to' => '+12:00', 'start' => '1970-01-01T00:00:00']
@@ -7439,6 +7764,7 @@ return [
       'countries' => [],
       'coordinates' => null,
       'comment' => '',
+      'selectable' => false,
       'proleptic' => null,
       'observances' => [
         ['type' => 'standard', 'name' => '+13', 'from' => '+13:00', 'to' => '+13:00', 'start' => '1970-01-01T00:00:00']
@@ -7448,6 +7774,7 @@ return [
       'countries' => [],
       'coordinates' => null,
       'comment' => '',
+      'selectable' => false,
       'proleptic' => null,
       'observances' => [
         ['type' => 'standard', 'name' => '+14', 'from' => '+14:00', 'to' => '+14:00', 'start' => '1970-01-01T00:00:00']
@@ -7457,6 +7784,7 @@ return [
       'countries' => [],
       'coordinates' => null,
       'comment' => '',
+      'selectable' => false,
       'proleptic' => null,
       'observances' => [
         ['type' => 'standard', 'name' => '+02', 'from' => '+02:00', 'to' => '+02:00', 'start' => '1970-01-01T00:00:00']
@@ -7466,6 +7794,7 @@ return [
       'countries' => [],
       'coordinates' => null,
       'comment' => '',
+      'selectable' => false,
       'proleptic' => null,
       'observances' => [
         ['type' => 'standard', 'name' => '+03', 'from' => '+03:00', 'to' => '+03:00', 'start' => '1970-01-01T00:00:00']
@@ -7475,6 +7804,7 @@ return [
       'countries' => [],
       'coordinates' => null,
       'comment' => '',
+      'selectable' => false,
       'proleptic' => null,
       'observances' => [
         ['type' => 'standard', 'name' => '+04', 'from' => '+04:00', 'to' => '+04:00', 'start' => '1970-01-01T00:00:00']
@@ -7484,6 +7814,7 @@ return [
       'countries' => [],
       'coordinates' => null,
       'comment' => '',
+      'selectable' => false,
       'proleptic' => null,
       'observances' => [
         ['type' => 'standard', 'name' => '+05', 'from' => '+05:00', 'to' => '+05:00', 'start' => '1970-01-01T00:00:00']
@@ -7493,6 +7824,7 @@ return [
       'countries' => [],
       'coordinates' => null,
       'comment' => '',
+      'selectable' => false,
       'proleptic' => null,
       'observances' => [
         ['type' => 'standard', 'name' => '+06', 'from' => '+06:00', 'to' => '+06:00', 'start' => '1970-01-01T00:00:00']
@@ -7502,6 +7834,7 @@ return [
       'countries' => [],
       'coordinates' => null,
       'comment' => '',
+      'selectable' => false,
       'proleptic' => null,
       'observances' => [
         ['type' => 'standard', 'name' => '+07', 'from' => '+07:00', 'to' => '+07:00', 'start' => '1970-01-01T00:00:00']
@@ -7511,6 +7844,7 @@ return [
       'countries' => [],
       'coordinates' => null,
       'comment' => '',
+      'selectable' => false,
       'proleptic' => null,
       'observances' => [
         ['type' => 'standard', 'name' => '+08', 'from' => '+08:00', 'to' => '+08:00', 'start' => '1970-01-01T00:00:00']
@@ -7520,6 +7854,7 @@ return [
       'countries' => [],
       'coordinates' => null,
       'comment' => '',
+      'selectable' => false,
       'proleptic' => null,
       'observances' => [
         ['type' => 'standard', 'name' => '+09', 'from' => '+09:00', 'to' => '+09:00', 'start' => '1970-01-01T00:00:00']
@@ -7529,6 +7864,7 @@ return [
       'countries' => [],
       'coordinates' => null,
       'comment' => '',
+      'selectable' => true,
       'proleptic' => null,
       'observances' => [
         ['type' => 'standard', 'name' => 'UTC', 'from' => '+00:00', 'to' => '+00:00', 'start' => '1970-01-01T00:00:00']
@@ -7538,6 +7874,7 @@ return [
       'countries' => ['NL'],
       'coordinates' => [52.3667, 4.9],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'AMT', 'from' => '+00:19:32', 'to' => '+00:19:32', 'start' => '1835-01-01T00:00:00'],
@@ -7578,6 +7915,7 @@ return [
       'countries' => ['AD'],
       'coordinates' => [42.5, 1.5167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'WET', 'from' => '+00:06:04', 'to' => '+00:00', 'start' => '1901-01-01T00:00:00'],
@@ -7592,6 +7930,7 @@ return [
       'countries' => ['RU'],
       'coordinates' => [46.35, 48.05],
       'comment' => 'MSK+01 - Astrakhan',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+03', 'from' => '+03:12:12', 'to' => '+03:00', 'start' => '1924-05-01T00:00:00'],
@@ -7617,6 +7956,7 @@ return [
       'countries' => ['GR'],
       'coordinates' => [37.9667, 23.7167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'AMT', 'from' => '+01:34:52', 'to' => '+01:34:52', 'start' => '1895-09-14T00:00:00'],
@@ -7652,6 +7992,7 @@ return [
       'countries' => ['RS', 'ME'],
       'coordinates' => [44.8333, 20.5],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CET', 'from' => '+01:22', 'to' => '+01:00', 'start' => '1884-01-01T00:00:00'],
@@ -7672,6 +8013,7 @@ return [
       'countries' => ['DE', 'SJ'],
       'coordinates' => [52.5, 13.3667],
       'comment' => 'most of Germany',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CET', 'from' => '+00:53:28', 'to' => '+01:00', 'start' => '1893-04-01T00:00:00'],
@@ -7706,6 +8048,7 @@ return [
       'countries' => ['BE'],
       'coordinates' => [50.8333, 4.3333],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'BMT', 'from' => '+00:17:30', 'to' => '+00:17:30', 'start' => '1880-01-01T00:00:00'],
@@ -7763,6 +8106,7 @@ return [
       'countries' => ['RO'],
       'coordinates' => [44.4333, 26.1],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'BMT', 'from' => '+01:44:24', 'to' => '+01:44:24', 'start' => '1891-10-01T00:00:00'],
@@ -7788,6 +8132,7 @@ return [
       'countries' => ['HU'],
       'coordinates' => [47.5, 19.0833],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CET', 'from' => '+01:16:20', 'to' => '+01:00', 'start' => '1890-11-01T00:00:00'],
@@ -7827,6 +8172,7 @@ return [
       'countries' => ['MD'],
       'coordinates' => [47, 28.8333],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CMT', 'from' => '+01:55:20', 'to' => '+01:55', 'start' => '1880-01-01T00:00:00'],
@@ -7862,6 +8208,7 @@ return [
       'countries' => ['DK'],
       'coordinates' => [55.6667, 12.5833],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CMT', 'from' => '+00:50:20', 'to' => '+00:50:20', 'start' => '1890-01-01T00:00:00'],
@@ -7889,6 +8236,7 @@ return [
       'countries' => ['IE'],
       'coordinates' => [53.3333, -6.25],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'DMT', 'from' => '-00:25:21', 'to' => '-00:25:21', 'start' => '1880-08-02T00:00:00'],
@@ -7948,6 +8296,7 @@ return [
       'countries' => ['GI'],
       'coordinates' => [36.1333, -5.35],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'GMT', 'from' => '-00:21:24', 'to' => '+00:00', 'start' => '1880-08-02T00:00:00'],
@@ -8005,6 +8354,7 @@ return [
       'countries' => ['GG'],
       'coordinates' => [49.4547, -2.5361],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'GMT', 'from' => '-00:10:09', 'to' => '+00:00', 'start' => '1913-06-18T00:00:00'],
@@ -8073,6 +8423,7 @@ return [
       'countries' => ['FI', 'AX'],
       'coordinates' => [60.1667, 24.9667],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'HMT', 'from' => '+01:39:49', 'to' => '+01:39:49', 'start' => '1878-05-31T00:00:00'],
@@ -8091,6 +8442,7 @@ return [
       'countries' => ['IM'],
       'coordinates' => [54.15, -4.4667],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'GMT', 'from' => '-00:17:55', 'to' => '+00:00', 'start' => '1883-03-30T00:00:00'],
@@ -8158,6 +8510,7 @@ return [
       'countries' => ['TR'],
       'coordinates' => [41.0167, 28.9667],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'IMT', 'from' => '+01:55:52', 'to' => '+01:56:56', 'start' => '1880-01-01T00:00:00'],
@@ -8222,6 +8575,7 @@ return [
       'countries' => ['JE'],
       'coordinates' => [49.1836, -2.1067],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'GMT', 'from' => '-00:08:26', 'to' => '+00:00', 'start' => '1898-06-11T15:51:34'],
@@ -8290,6 +8644,7 @@ return [
       'countries' => ['RU'],
       'coordinates' => [54.7167, 20.5],
       'comment' => 'MSK-01 - Kaliningrad',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CET', 'from' => '+01:22', 'to' => '+01:00', 'start' => '1893-04-01T00:00:00'],
@@ -8322,6 +8677,7 @@ return [
       'countries' => ['RU'],
       'coordinates' => [58.6, 49.65],
       'comment' => 'MSK+00 - Kirov',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+03', 'from' => '+03:18:48', 'to' => '+03:00', 'start' => '1919-07-01T03:18:48'],
@@ -8346,6 +8702,7 @@ return [
       'countries' => ['UA'],
       'coordinates' => [50.4333, 30.5167],
       'comment' => 'most of Ukraine',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'KMT', 'from' => '+02:02:04', 'to' => '+02:02:04', 'start' => '1880-01-01T00:00:00'],
@@ -8371,6 +8728,7 @@ return [
       'countries' => ['PT'],
       'coordinates' => [38.7167, -9.1333],
       'comment' => 'Portugal (mainland)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'WET', 'from' => '-00:36:45', 'to' => '+00:00', 'start' => '1911-12-31T23:23:15'],
@@ -8431,6 +8789,7 @@ return [
       'countries' => ['SI'],
       'coordinates' => [46.05, 14.5167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CET', 'from' => '+00:58:04', 'to' => '+01:00', 'start' => '1884-01-01T00:00:00'],
@@ -8450,6 +8809,7 @@ return [
       'countries' => ['GB'],
       'coordinates' => [51.5083, -0.1253],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'GMT', 'from' => '-00:01:15', 'to' => '+00:00', 'start' => '1847-12-01T00:00:00'],
@@ -8517,6 +8877,7 @@ return [
       'countries' => ['LU'],
       'coordinates' => [49.6, 6.15],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CET', 'from' => '+00:24:36', 'to' => '+01:00', 'start' => '1904-06-01T00:00:00'],
@@ -8578,6 +8939,7 @@ return [
       'countries' => ['ES'],
       'coordinates' => [40.4, -3.6833],
       'comment' => 'Spain (mainland)',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'WET', 'from' => '-00:14:44', 'to' => '+00:00', 'start' => '1900-12-31T23:45:16'],
@@ -8622,6 +8984,7 @@ return [
       'countries' => ['MT'],
       'coordinates' => [35.9, 14.5167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CET', 'from' => '+00:58:04', 'to' => '+01:00', 'start' => '1893-11-02T00:00:00'],
@@ -8671,6 +9034,7 @@ return [
       'countries' => ['BY'],
       'coordinates' => [53.9, 27.5667],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'MMT', 'from' => '+01:50:16', 'to' => '+01:50', 'start' => '1880-01-01T00:00:00'],
@@ -8697,6 +9061,7 @@ return [
       'countries' => ['MC'],
       'coordinates' => [43.7, 7.3833],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'PMT', 'from' => '+00:29:32', 'to' => '+00:09:21', 'start' => '1892-06-01T00:00:00'],
@@ -8753,6 +9118,7 @@ return [
       'countries' => ['RU'],
       'coordinates' => [55.7558, 37.6178],
       'comment' => 'MSK+00 - Moscow area',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'MMT', 'from' => '+02:30:17', 'to' => '+02:30:17', 'start' => '1880-01-01T00:00:00'],
@@ -8788,6 +9154,7 @@ return [
       'countries' => ['NO'],
       'coordinates' => [59.9167, 10.75],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CET', 'from' => '+00:43', 'to' => '+01:00', 'start' => '1895-01-01T00:00:00'],
@@ -8812,6 +9179,7 @@ return [
       'countries' => ['FR'],
       'coordinates' => [48.8667, 2.3333],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'PMT', 'from' => '+00:09:21', 'to' => '+00:09:21', 'start' => '1891-03-16T00:00:00'],
@@ -8868,6 +9236,7 @@ return [
       'countries' => ['CZ', 'SK'],
       'coordinates' => [50.0833, 14.4333],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'PMT', 'from' => '+00:57:44', 'to' => '+00:57:44', 'start' => '1850-01-01T00:00:00'],
@@ -8898,6 +9267,7 @@ return [
       'countries' => ['LV'],
       'coordinates' => [56.95, 24.1],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'RMT', 'from' => '+01:36:34', 'to' => '+01:36:34', 'start' => '1880-01-01T00:00:00'],
@@ -8930,6 +9300,7 @@ return [
       'countries' => ['IT', 'SM', 'VA'],
       'coordinates' => [41.9, 12.4833],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'RMT', 'from' => '+00:49:56', 'to' => '+00:49:56', 'start' => '1866-12-12T00:00:00'],
@@ -8982,6 +9353,7 @@ return [
       'countries' => ['RU'],
       'coordinates' => [53.2, 50.15],
       'comment' => 'MSK+01 - Samara, Udmurtia',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+03', 'from' => '+03:20:20', 'to' => '+03:00', 'start' => '1919-07-01T03:20:20'],
@@ -9008,6 +9380,7 @@ return [
       'countries' => ['BA'],
       'coordinates' => [43.8667, 18.4167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CET', 'from' => '+01:13:40', 'to' => '+01:00', 'start' => '1884-01-01T00:00:00'],
@@ -9027,6 +9400,7 @@ return [
       'countries' => ['RU'],
       'coordinates' => [51.5667, 46.0333],
       'comment' => 'MSK+01 - Saratov',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+03', 'from' => '+03:04:18', 'to' => '+03:00', 'start' => '1919-07-01T03:04:18'],
@@ -9052,6 +9426,7 @@ return [
       'countries' => ['UA'],
       'coordinates' => [44.95, 34.1],
       'comment' => 'Crimea',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'SMT', 'from' => '+02:16:24', 'to' => '+02:16', 'start' => '1880-01-01T00:00:00'],
@@ -9086,6 +9461,7 @@ return [
       'countries' => ['MK'],
       'coordinates' => [41.9833, 21.4333],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CET', 'from' => '+01:25:44', 'to' => '+01:00', 'start' => '1884-01-01T00:00:00'],
@@ -9105,6 +9481,7 @@ return [
       'countries' => ['BG'],
       'coordinates' => [42.6833, 23.3167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'IMT', 'from' => '+01:33:16', 'to' => '+01:56:56', 'start' => '1880-01-01T00:00:00'],
@@ -9132,6 +9509,7 @@ return [
       'countries' => ['SE'],
       'coordinates' => [59.3333, 18.05],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'SET', 'from' => '+01:12:12', 'to' => '+01:00:14', 'start' => '1879-01-01T00:00:00'],
@@ -9149,6 +9527,7 @@ return [
       'countries' => ['EE'],
       'coordinates' => [59.4167, 24.75],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'TMT', 'from' => '+01:39', 'to' => '+01:39', 'start' => '1880-01-01T00:00:00'],
@@ -9182,6 +9561,7 @@ return [
       'countries' => ['AL'],
       'coordinates' => [41.3333, 19.8333],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CET', 'from' => '+01:19:20', 'to' => '+01:00', 'start' => '1914-01-01T00:00:00'],
@@ -9214,6 +9594,7 @@ return [
       'countries' => ['RU'],
       'coordinates' => [54.3333, 48.4],
       'comment' => 'MSK+01 - Ulyanovsk',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+03', 'from' => '+03:13:36', 'to' => '+03:00', 'start' => '1919-07-01T03:13:36'],
@@ -9240,6 +9621,7 @@ return [
       'countries' => ['LI'],
       'coordinates' => [47.15, 9.5167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CET', 'from' => '+00:38:04', 'to' => '+01:00', 'start' => '1894-06-01T00:00:00'],
@@ -9255,6 +9637,7 @@ return [
       'countries' => ['AT'],
       'coordinates' => [48.2167, 16.3333],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CET', 'from' => '+01:05:21', 'to' => '+01:00', 'start' => '1893-04-01T00:00:00'],
@@ -9287,6 +9670,7 @@ return [
       'countries' => ['LT'],
       'coordinates' => [54.6833, 25.3167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'WMT', 'from' => '+01:41:16', 'to' => '+01:24', 'start' => '1880-01-01T00:00:00'],
@@ -9321,6 +9705,7 @@ return [
       'countries' => ['RU'],
       'coordinates' => [48.7333, 44.4167],
       'comment' => 'MSK+00 - Volgograd',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+03', 'from' => '+02:57:40', 'to' => '+03:00', 'start' => '1920-01-03T00:00:00'],
@@ -9347,6 +9732,7 @@ return [
       'countries' => ['PL'],
       'coordinates' => [52.25, 21],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'WMT', 'from' => '+01:24', 'to' => '+01:24', 'start' => '1880-01-01T00:00:00'],
@@ -9396,6 +9782,7 @@ return [
       'countries' => ['HR'],
       'coordinates' => [45.8, 15.9667],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'CET', 'from' => '+01:03:52', 'to' => '+01:00', 'start' => '1884-01-01T00:00:00'],
@@ -9415,6 +9802,7 @@ return [
       'countries' => ['CH', 'DE'],
       'coordinates' => [47.3833, 8.5333],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'BMT', 'from' => '+00:34:08', 'to' => '+00:29:46', 'start' => '1853-07-16T00:00:00'],
@@ -9431,6 +9819,7 @@ return [
       'countries' => ['MG'],
       'coordinates' => [-18.9167, 47.5167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'EAT', 'from' => '+03:10:04', 'to' => '+03:00', 'start' => '1911-07-01T00:00:00'],
@@ -9442,6 +9831,7 @@ return [
       'countries' => ['IO'],
       'coordinates' => [-7.3333, 72.4167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+05', 'from' => '+04:49:40', 'to' => '+05:00', 'start' => '1907-01-01T00:00:00'],
@@ -9452,6 +9842,7 @@ return [
       'countries' => ['CX'],
       'coordinates' => [-10.4167, 105.7167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+07', 'from' => '+07:02:52', 'to' => '+07:00', 'start' => '1895-02-01T00:00:00']
@@ -9461,6 +9852,7 @@ return [
       'countries' => ['CC'],
       'coordinates' => [-12.1667, 96.9167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+0630', 'from' => '+06:27:40', 'to' => '+06:30', 'start' => '1900-01-01T00:00:00']
@@ -9470,6 +9862,7 @@ return [
       'countries' => ['KM'],
       'coordinates' => [-11.6833, 43.2667],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'EAT', 'from' => '+02:53:04', 'to' => '+03:00', 'start' => '1911-07-01T00:00:00']
@@ -9479,6 +9872,7 @@ return [
       'countries' => ['TF'],
       'coordinates' => [-49.3528, 70.2175],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => '-00',
       'observances' => [
         ['type' => 'standard', 'name' => '+05', 'from' => '+00:00', 'to' => '+05:00', 'start' => '1950-01-01T00:00:00']
@@ -9488,6 +9882,7 @@ return [
       'countries' => ['SC'],
       'coordinates' => [-4.6667, 55.4667],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+04', 'from' => '+03:41:48', 'to' => '+04:00', 'start' => '1907-01-01T00:00:00']
@@ -9497,6 +9892,7 @@ return [
       'countries' => ['MV'],
       'coordinates' => [4.1667, 73.5],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'MMT', 'from' => '+04:54', 'to' => '+04:54', 'start' => '1880-01-01T00:00:00'],
@@ -9507,6 +9903,7 @@ return [
       'countries' => ['MU'],
       'coordinates' => [-20.1667, 57.5],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+04', 'from' => '+03:50', 'to' => '+04:00', 'start' => '1907-01-01T00:00:00'],
@@ -9520,6 +9917,7 @@ return [
       'countries' => ['YT'],
       'coordinates' => [-12.7833, 45.2333],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'EAT', 'from' => '+03:00:56', 'to' => '+03:00', 'start' => '1911-07-01T00:00:00']
@@ -9529,6 +9927,7 @@ return [
       'countries' => ['RE'],
       'coordinates' => [-20.8667, 55.4667],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+04', 'from' => '+03:41:52', 'to' => '+04:00', 'start' => '1911-06-01T00:00:00']
@@ -9538,6 +9937,7 @@ return [
       'countries' => [],
       'coordinates' => null,
       'comment' => '',
+      'selectable' => false,
       'proleptic' => 'MST',
       'observances' => [
         ['type' => 'daylight', 'name' => 'MDT', 'from' => '-07:00', 'to' => '-06:00', 'start' => '1918-03-31T02:00:00', 'end' => '1919-03-30T02:00:00', 'rule' => ['month' => 3, 'week' => -1, 'weekday' => 'SU']],
@@ -9558,6 +9958,7 @@ return [
       'countries' => [],
       'coordinates' => null,
       'comment' => '',
+      'selectable' => false,
       'proleptic' => 'PST',
       'observances' => [
         ['type' => 'daylight', 'name' => 'PDT', 'from' => '-08:00', 'to' => '-07:00', 'start' => '1918-03-31T02:00:00', 'end' => '1919-03-30T02:00:00', 'rule' => ['month' => 3, 'week' => -1, 'weekday' => 'SU']],
@@ -9578,6 +9979,7 @@ return [
       'countries' => ['WS'],
       'coordinates' => [-13.8333, -171.7333],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'LMT', 'from' => '+12:33:04', 'to' => '-11:26:56', 'start' => '1892-07-05T00:00:00'],
@@ -9595,6 +9997,7 @@ return [
       'countries' => ['NZ'],
       'coordinates' => [-36.8667, 174.7667],
       'comment' => 'most of New Zealand',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'NZMT', 'from' => '+11:39:04', 'to' => '+11:30', 'start' => '1868-11-02T00:00:00'],
@@ -9620,6 +10023,7 @@ return [
       'countries' => ['PG'],
       'coordinates' => [-6.2167, 155.5667],
       'comment' => 'Bougainville',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'PMMT', 'from' => '+10:22:16', 'to' => '+09:48:32', 'start' => '1880-01-01T00:00:00'],
@@ -9633,6 +10037,7 @@ return [
       'countries' => ['NZ'],
       'coordinates' => [-43.95, -176.55],
       'comment' => 'Chatham Islands',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+1215', 'from' => '+12:13:48', 'to' => '+12:15', 'start' => '1868-11-02T00:00:00'],
@@ -9652,6 +10057,7 @@ return [
       'countries' => ['FM'],
       'coordinates' => [7.4167, 151.7833],
       'comment' => 'Chuuk/Truk, Yap',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'LMT', 'from' => '-13:52:52', 'to' => '+10:07:08', 'start' => '1844-12-31T00:00:00'],
@@ -9666,6 +10072,7 @@ return [
       'countries' => ['CL'],
       'coordinates' => [-27.15, -109.4333],
       'comment' => 'Easter Island',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'EMT', 'from' => '-07:17:28', 'to' => '-07:17:28', 'start' => '1890-01-01T00:00:00'],
@@ -9709,6 +10116,7 @@ return [
       'countries' => ['VU'],
       'coordinates' => [-17.6667, 168.4167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+11', 'from' => '+11:13:16', 'to' => '+11:00', 'start' => '1912-01-13T00:00:00'],
@@ -9724,6 +10132,7 @@ return [
       'countries' => ['TK'],
       'coordinates' => [-9.3667, -171.2333],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-11', 'from' => '-11:24:56', 'to' => '-11:00', 'start' => '1901-01-01T00:00:00'],
@@ -9734,6 +10143,7 @@ return [
       'countries' => ['FJ'],
       'coordinates' => [-18.1333, 178.4167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+12', 'from' => '+11:55:44', 'to' => '+12:00', 'start' => '1915-10-26T00:00:00'],
@@ -9755,6 +10165,7 @@ return [
       'countries' => ['TV'],
       'coordinates' => [-8.5167, 179.2167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+12', 'from' => '+11:56:52', 'to' => '+12:00', 'start' => '1901-01-01T00:00:00']
@@ -9764,6 +10175,7 @@ return [
       'countries' => ['EC'],
       'coordinates' => [-0.9, -89.6],
       'comment' => 'Galapagos Islands',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-05', 'from' => '-05:58:24', 'to' => '-05:00', 'start' => '1931-01-01T00:00:00'],
@@ -9776,6 +10188,7 @@ return [
       'countries' => ['PF'],
       'coordinates' => [-23.1333, -134.95],
       'comment' => 'Gambier Islands',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-09', 'from' => '-08:59:48', 'to' => '-09:00', 'start' => '1912-10-01T00:00:00']
@@ -9785,6 +10198,7 @@ return [
       'countries' => ['SB'],
       'coordinates' => [-9.5333, 160.2],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+11', 'from' => '+10:39:48', 'to' => '+11:00', 'start' => '1912-10-01T00:00:00']
@@ -9794,6 +10208,7 @@ return [
       'countries' => ['GU'],
       'coordinates' => [13.4667, 144.75],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'LMT', 'from' => '-14:21', 'to' => '+09:39', 'start' => '1844-12-31T00:00:00'],
@@ -9821,6 +10236,7 @@ return [
       'countries' => ['US'],
       'coordinates' => [21.3069, -157.8583],
       'comment' => 'Hawaii',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'HST', 'from' => '-10:31:26', 'to' => '-10:30', 'start' => '1896-01-13T12:00:00'],
@@ -9836,6 +10252,7 @@ return [
       'countries' => ['KI'],
       'coordinates' => [-2.7833, -171.7167],
       'comment' => 'Phoenix Islands',
+      'selectable' => true,
       'proleptic' => '-00',
       'observances' => [
         ['type' => 'standard', 'name' => '-12', 'from' => '+00:00', 'to' => '-12:00', 'start' => '1937-08-31T00:00:00'],
@@ -9847,6 +10264,7 @@ return [
       'countries' => ['KI'],
       'coordinates' => [1.8667, -157.3333],
       'comment' => 'Line Islands',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-1040', 'from' => '-10:29:20', 'to' => '-10:40', 'start' => '1901-01-01T00:00:00'],
@@ -9858,6 +10276,7 @@ return [
       'countries' => ['FM'],
       'coordinates' => [5.3167, 162.9833],
       'comment' => 'Kosrae',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'LMT', 'from' => '-13:08:04', 'to' => '+10:51:56', 'start' => '1844-12-31T00:00:00'],
@@ -9875,6 +10294,7 @@ return [
       'countries' => ['MH'],
       'coordinates' => [9.0833, 167.3333],
       'comment' => 'Kwajalein',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+11', 'from' => '+11:09:20', 'to' => '+11:00', 'start' => '1901-01-01T00:00:00'],
@@ -9889,6 +10309,7 @@ return [
       'countries' => ['MH'],
       'coordinates' => [7.15, 171.2],
       'comment' => 'most of Marshall Islands',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+11', 'from' => '+11:24:48', 'to' => '+11:00', 'start' => '1901-01-01T00:00:00'],
@@ -9904,6 +10325,7 @@ return [
       'countries' => ['PF'],
       'coordinates' => [-9, -139.5],
       'comment' => 'Marquesas Islands',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-0930', 'from' => '-09:18', 'to' => '-09:30', 'start' => '1912-10-01T00:00:00']
@@ -9913,6 +10335,7 @@ return [
       'countries' => ['UM'],
       'coordinates' => [28.2167, -177.3667],
       'comment' => 'Midway Islands',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-11', 'from' => '-11:49:28', 'to' => '-11:00', 'start' => '1901-01-01T00:00:00'],
@@ -9924,6 +10347,7 @@ return [
       'countries' => ['NR'],
       'coordinates' => [-0.5167, 166.9167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+1130', 'from' => '+11:07:40', 'to' => '+11:30', 'start' => '1921-01-15T00:00:00'],
@@ -9936,6 +10360,7 @@ return [
       'countries' => ['NU'],
       'coordinates' => [-19.0167, -169.9167],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-1120', 'from' => '-11:19:40', 'to' => '-11:20', 'start' => '1952-10-16T00:00:00'],
@@ -9946,6 +10371,7 @@ return [
       'countries' => ['NF'],
       'coordinates' => [-29.05, 167.9667],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+1112', 'from' => '+11:11:52', 'to' => '+11:12', 'start' => '1901-01-01T00:00:00'],
@@ -9961,6 +10387,7 @@ return [
       'countries' => ['NC'],
       'coordinates' => [-22.2667, 166.45],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+11', 'from' => '+11:05:48', 'to' => '+11:00', 'start' => '1912-01-13T00:00:00'],
@@ -9974,6 +10401,7 @@ return [
       'countries' => ['AS'],
       'coordinates' => [-14.2667, -170.7],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'LMT', 'from' => '+12:37:12', 'to' => '-11:22:48', 'start' => '1892-07-05T00:00:00'],
@@ -9984,6 +10412,7 @@ return [
       'countries' => ['PW'],
       'coordinates' => [7.3333, 134.4833],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'LMT', 'from' => '-15:02:04', 'to' => '+08:57:56', 'start' => '1844-12-31T00:00:00'],
@@ -9994,6 +10423,7 @@ return [
       'countries' => ['PN'],
       'coordinates' => [-25.0667, -130.0833],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-0830', 'from' => '-08:40:20', 'to' => '-08:30', 'start' => '1901-01-01T00:00:00'],
@@ -10004,6 +10434,7 @@ return [
       'countries' => ['FM'],
       'coordinates' => [6.9667, 158.2167],
       'comment' => 'Pohnpei/Ponape',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'LMT', 'from' => '-13:27:08', 'to' => '+10:32:52', 'start' => '1844-12-31T00:00:00'],
@@ -10019,6 +10450,7 @@ return [
       'countries' => ['PG'],
       'coordinates' => [-9.5, 147.1667],
       'comment' => 'most of Papua New Guinea',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'PMMT', 'from' => '+09:48:40', 'to' => '+09:48:32', 'start' => '1880-01-01T00:00:00'],
@@ -10029,6 +10461,7 @@ return [
       'countries' => ['CK'],
       'coordinates' => [-21.2333, -159.7667],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'LMT', 'from' => '+13:20:56', 'to' => '-10:39:04', 'start' => '1899-12-26T00:00:00'],
@@ -10042,6 +10475,7 @@ return [
       'countries' => ['MP'],
       'coordinates' => [15.2, 145.75],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => 'LMT', 'from' => '-14:17', 'to' => '+09:43', 'start' => '1844-12-31T00:00:00'],
@@ -10068,6 +10502,7 @@ return [
       'countries' => ['PF'],
       'coordinates' => [-17.5333, -149.5667],
       'comment' => 'Society Islands',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '-10', 'from' => '-09:58:16', 'to' => '-10:00', 'start' => '1912-10-01T00:00:00']
@@ -10077,6 +10512,7 @@ return [
       'countries' => ['KI'],
       'coordinates' => [1.4167, 173],
       'comment' => 'Gilbert Islands',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+12', 'from' => '+11:32:04', 'to' => '+12:00', 'start' => '1901-01-01T00:00:00']
@@ -10086,6 +10522,7 @@ return [
       'countries' => ['TO'],
       'coordinates' => [-21.1333, -175.2],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+1220', 'from' => '+12:19:12', 'to' => '+12:20', 'start' => '1945-09-10T00:00:00'],
@@ -10102,6 +10539,7 @@ return [
       'countries' => ['UM'],
       'coordinates' => [19.2833, 166.6167],
       'comment' => 'Wake Island',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+12', 'from' => '+11:06:28', 'to' => '+12:00', 'start' => '1901-01-01T00:00:00']
@@ -10111,6 +10549,7 @@ return [
       'countries' => ['WF'],
       'coordinates' => [-13.3, -176.1667],
       'comment' => '',
+      'selectable' => true,
       'proleptic' => 'LMT',
       'observances' => [
         ['type' => 'standard', 'name' => '+12', 'from' => '+12:15:20', 'to' => '+12:00', 'start' => '1901-01-01T00:00:00']

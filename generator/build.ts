@@ -67,6 +67,8 @@ const TZURL = 'https://raw.githubusercontent.com/SebastianKrupinski/timezones/ma
 const VERIFY_UNTIL = 2200;
 
 const EXCLUDED_ZONES = new Set(['Factory']);
+/** Zones without a country that pickers still offer */
+const SELECTABLE_WITHOUT_COUNTRY = new Set(['Etc/UTC']);
 
 const readSources = (): Sources => JSON.parse(readFileSync(sourcesFile, 'utf8')) as Sources;
 
@@ -342,6 +344,7 @@ async function build(): Promise<Output> {
         countries: info.countries,
         coordinates: info.coordinates,
         comment: info.comment,
+        selectable: info.countries.length > 0 || SELECTABLE_WITHOUT_COUNTRY.has(id),
         proleptic: history.proleptic,
         observances: history.observances,
       };

@@ -2,12 +2,14 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import {
-  aliases, canonical, countries, isZone, tzdb, windowsZones, zone, zoneIds, zonesOfCountry,
+  aliases, allZoneIds, canonical, countries, isZone, selectableZoneIds, tzdb, windowsZones, zone, zonesOfCountry,
 } from '../../ts/dist/index.js';
 
 interface Fixtures {
   canonical: Record<string, string | null>;
   countries: Record<string, string[]>;
+  selectable: string[];
+  notSelectable: string[];
 }
 
 const fixtures = JSON.parse(readFileSync(new URL('../fixtures/cases.json', import.meta.url), 'utf8')) as Fixtures;
@@ -25,9 +27,27 @@ test('zones of a country', () => {
   }
 });
 
+test('selectable zones', () => {
+  const selectable = selectableZoneIds();
+  for (const id of fixtures.selectable) {
+    assert.equal(zone(id)?.selectable, true, id);
+    assert.ok(selectable.includes(id), id);
+  }
+  for (const id of fixtures.notSelectable) {
+    assert.ok(isZone(id), id);
+    assert.equal(zone(id)?.selectable, false, id);
+    assert.ok(!selectable.includes(id), id);
+  }
+  for (const id of allZoneIds()) {
+    const entry = zone(id);
+    assert.equal(entry?.selectable, (entry?.countries.length ?? 0) > 0 || id === 'Etc/UTC', id);
+  }
+  assert.deepEqual(selectable, [...selectable].sort());
+});
+
 test('catalog is consistent', () => {
   assert.match(tzdb, /^\d{4}[a-z]$/);
-  const ids = zoneIds();
+  const ids = allZoneIds();
   assert.ok(ids.length > 400);
   assert.ok(isZone('Europe/Amsterdam'), 'backzone keeps Amsterdam as a zone');
   assert.ok(!isZone('Asia/Calcutta'));
@@ -55,7 +75,7 @@ test('zone lookup by alias and Windows name', () => {
 });
 
 test('every zone has its data/zones/*.ics file', () => {
-  for (const id of zoneIds()) {
+  for (const id of allZoneIds()) {
     const text = ics(id);
     assert.ok(text.startsWith('BEGIN:VCALENDAR\r\n'), id);
     assert.ok(text.includes(`\r\nTZID:${id}\r\n`), id);

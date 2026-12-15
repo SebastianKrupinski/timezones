@@ -20,6 +20,7 @@ All of it is generated from one pinned **IANA tz database** release (currently 2
       "countries": ["US"],
       "coordinates": [40.7142, -74.0064],
       "comment": "Eastern (most areas)",
+      "selectable": true,
       "proleptic": "LMT",
       "observances": [
         {"type": "standard", "name": "EST", "from": "-04:56:02", "to": "-05:00", "start": "1883-11-18T12:03:58"},
@@ -68,6 +69,9 @@ Other zone fields come from IANA's `zone.tab`/`zone1970.tab`: `countries` (ISO 3
 A country whose `zone.tab` zone is a link is listed under the zone it links to:
 `Europe/Prague` has `["CZ", "SK"]`, as `Europe/Bratislava` links to it.
 `coordinates` and `comment` stay those of the zone's own row.
+`selectable` is whether a time zone picker should offer the zone: true for zones with a country and for `Etc/UTC`,
+false for `Etc/GMT`, `Etc/GMT±N`, `EST5EDT`, `CST6CDT`, `MST7MDT` and `PST8PDT`.
+Those stay valid zones: `canonical()`, `isZone()` and `zone()` accept them.
 `aliases` maps legacy names to canonical ids (`Asia/Calcutta` → `Asia/Kolkata`).
 `windows` maps Windows time zone names to canonical ids, from CLDR's default-territory mapping.
 
@@ -111,7 +115,7 @@ Only canonical zones have files: resolve an alias first (`canonical()` below), a
 ## TypeScript / JavaScript
 
 ```js
-import { canonical, zone, zoneIds, zonesOfCountry, tzdb } from '@sebastiankrupinski/timezones';
+import { canonical, zone, selectableZoneIds, zonesOfCountry, tzdb } from '@sebastiankrupinski/timezones';
 
 canonical('Asia/Calcutta');          // 'Asia/Kolkata'
 canonical('India Standard Time');    // 'Asia/Kolkata'
@@ -120,9 +124,10 @@ canonical('Mars/Olympus');           // null
 
 zone('US/Eastern');                  // { id: 'America/New_York', countries: ['US'], …, observances: [...] }
 zonesOfCountry('PL');                // ['Europe/Warsaw']
+selectableZoneIds();                 // picker list: no Etc/GMT±N, EST5EDT, …
 ```
 
-Also exported: `isZone()`, `aliases()`, `windowsZones()`, `countries()`, `cldr`, the raw `data`, and the types `ZoneEntry`, `Observance` and `Rule`.
+Also exported: `allZoneIds()`, `isZone()`, `aliases()`, `windowsZones()`, `countries()`, `cldr`, the raw `data`, and the types `ZoneEntry`, `Observance` and `Rule`.
 The raw file is exported as `@sebastiankrupinski/timezones/timezones.json`.
 
 ES modules with type declarations. Requires Node 22+ or a bundler that supports JSON imports.
@@ -136,6 +141,7 @@ TimeZones::canonical('Asia/Calcutta');           // 'Asia/Kolkata'
 TimeZones::canonical('Pacific Standard Time');   // 'America/Los_Angeles'
 TimeZones::zone('Europe/Warsaw')?->countries;    // ['PL']
 TimeZones::zonesOfCountry('PL');                 // ['Europe/Warsaw']
+TimeZones::zone('Etc/GMT+5')?->selectable;       // false
 ```
 
 `zone()` returns a `Zone` (or `null`): a readonly object with the same fields as the JSON, its `observances` as `Observance` objects and their `rule` as a `Rule`:
@@ -148,7 +154,7 @@ $last->end;                                            // null: still in force
 $last->rule?->month;                                   // 11
 ```
 
-Also available: `zoneIds()`, `isZone()`, `aliases()`, `windowsZones()`, `countries()`, `tzdb()`, `cldr()`, and `data()` for the raw array.
+Also available: `allZoneIds()`, `selectableZoneIds()`, `isZone()`, `aliases()`, `windowsZones()`, `countries()`, `tzdb()`, `cldr()`, and `data()` for the raw array.
 
 Requires PHP 8.2+, no extensions.
 

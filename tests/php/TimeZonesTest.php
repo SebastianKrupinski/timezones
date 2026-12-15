@@ -44,6 +44,23 @@ final class TimeZonesTest extends TestCase
         }
     }
 
+    public function testSelectableZones(): void
+    {
+        $selectable = TimeZones::selectableZoneIds();
+        foreach (self::fixtures()['selectable'] as $id) {
+            self::assertTrue(TimeZones::zone($id)?->selectable, $id);
+            self::assertContains($id, $selectable, $id);
+        }
+        foreach (self::fixtures()['notSelectable'] as $id) {
+            self::assertTrue(TimeZones::isZone($id), $id);
+            self::assertFalse(TimeZones::zone($id)?->selectable, $id);
+            self::assertNotContains($id, $selectable, $id);
+        }
+        $sorted = $selectable;
+        sort($sorted);
+        self::assertSame($sorted, $selectable);
+    }
+
     public function testPhpDataMatchesJson(): void
     {
         $json = json_decode((string) file_get_contents(__DIR__ . '/../../data/timezones.json'), true, 512, JSON_THROW_ON_ERROR);
@@ -53,14 +70,14 @@ final class TimeZonesTest extends TestCase
     public function testCatalogIsConsistent(): void
     {
         self::assertMatchesRegularExpression('/^\d{4}[a-z]$/', TimeZones::tzdb());
-        self::assertGreaterThan(400, count(TimeZones::zoneIds()));
+        self::assertGreaterThan(400, count(TimeZones::allZoneIds()));
         self::assertTrue(TimeZones::isZone('Europe/Amsterdam'), 'backzone keeps Amsterdam as a zone');
         self::assertFalse(TimeZones::isZone('Asia/Calcutta'));
         foreach ([...array_values(TimeZones::aliases()), ...array_values(TimeZones::windowsZones())] as $target) {
             self::assertTrue(TimeZones::isZone($target), $target);
         }
         $countries = TimeZones::countries();
-        foreach (TimeZones::zoneIds() as $id) {
+        foreach (TimeZones::allZoneIds() as $id) {
             $zone = TimeZones::zone($id);
             self::assertNotNull($zone);
             self::assertSame($id, $zone->id);
@@ -91,7 +108,7 @@ final class TimeZonesTest extends TestCase
     public function testZoneObjectsMirrorTheData(): void
     {
         $data = TimeZones::data()['zones'];
-        foreach (TimeZones::zoneIds() as $id) {
+        foreach (TimeZones::allZoneIds() as $id) {
             $zone = TimeZones::zone($id);
             self::assertNotNull($zone);
             self::assertCount(count($data[$id]['observances']), $zone->observances, $id);
@@ -107,7 +124,7 @@ final class TimeZonesTest extends TestCase
 
     public function testEveryZoneHasItsIcsFile(): void
     {
-        foreach (TimeZones::zoneIds() as $id) {
+        foreach (TimeZones::allZoneIds() as $id) {
             $text = self::ics($id);
             self::assertStringStartsWith("BEGIN:VCALENDAR\r\n", $text, $id);
             self::assertStringContainsString("\r\nTZID:{$id}\r\n", $text, $id);

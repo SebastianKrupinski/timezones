@@ -38,5 +38,20 @@
       "Europe/Zurich"
     ],
     "ZZ": []
-  }
+  },
+  "notSelectable": [
+    "Etc/GMT",
+    "Etc/GMT+5",
+    "Etc/GMT-14",
+    "EST5EDT",
+    "CST6CDT",
+    "MST7MDT",
+    "PST8PDT"
+  ],
+  "selectable": [
+    "Etc/UTC",
+    "Europe/Warsaw",
+    "Antarctica/Troll",
+    "America/New_York"
+  ]
 }
