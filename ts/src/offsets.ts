@@ -33,7 +33,7 @@ const WEEKDAYS = ['SU', 'MO', 'TU', 'WE', 'TH', 'FR', 'SA'];
 const parsed = new WeakMap<Observance, Parsed>();
 
 /** Seconds east of UTC of an offset such as "+01:00" or "-04:56:02" */
-function parseOffset(value: string): number {
+export function parseOffset(value: string): number {
   const match = /^([+-])(\d{2}):(\d{2})(?::(\d{2}))?$/.exec(value);
   if (!match) throw new Error(`Bad offset: ${value}`);
   const seconds = Number(match[2]) * 3600 + Number(match[3]) * 60 + Number(match[4] ?? 0);
@@ -41,7 +41,7 @@ function parseOffset(value: string): number {
 }
 
 /** UTC epoch seconds of a local date-time "1996-10-27T03:00:00", as if it were UTC */
-function parseLocal(value: string): number {
+export function parseLocal(value: string): number {
   const match = /^(-?\d{4,})-(\d{2})-(\d{2})T(\d{2}):(\d{2}):(\d{2})$/.exec(value);
   if (!match) throw new Error(`Bad date-time: ${value}`);
   const [, y, mo, d, h, mi, s] = match.map(Number) as [number, number, number, number, number, number, number];
@@ -103,17 +103,29 @@ function lastChange(observance: Observance, instant: number): number | null {
   return start;
 }
 
-/** The offset in force in a zone at an instant (UTC epoch seconds): that of the last change at or before it, local mean time before the first */
-export function zoneOffset(entry: ZoneEntry, instant: number): ZoneOffset {
+/** The observance in force at an instant (UTC epoch seconds): the one with the last change at or before it; null before the first */
+export function observanceAt(observances: Observance[], instant: number): Observance | null {
   let latest: Observance | null = null;
   let latestChange = -Infinity;
-  for (const observance of entry.observances) {
+  for (const observance of observances) {
     const change = lastChange(observance, instant);
     if (change !== null && change > latestChange) {
       latest = observance;
       latestChange = change;
     }
   }
+  return latest;
+}
+
+/** UTC epoch seconds of an observance's last change; null while its rule is in force */
+export function finalChange(observance: Observance): number | null {
+  const { start, end } = parse(observance);
+  return observance.rule ? end : start;
+}
+
+/** The offset in force in a zone at an instant (UTC epoch seconds): that of the last change at or before it, local mean time before the first */
+export function zoneOffset(entry: ZoneEntry, instant: number): ZoneOffset {
+  const latest = observanceAt(entry.observances, instant);
   if (latest) return { offset: latest.to, seconds: parseOffset(latest.to), name: latest.name, type: latest.type };
   const first = entry.observances[0];
   if (!first) throw new Error('A zone without observances');

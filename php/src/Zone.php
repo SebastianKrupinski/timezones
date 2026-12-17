@@ -55,6 +55,23 @@ final readonly class Zone
      */
     public function offset(\DateTimeInterface|int $instant): ZoneOffset
     {
+        $latest = $this->observanceAt($instant);
+        if ($latest !== null) {
+            return $latest->offset();
+        }
+        $first = $this->observances[0];
+        return ZoneOffset::of($first->from, $this->proleptic ?? $first->name, 'standard');
+    }
+
+    /**
+     * The observance in force at an instant: the one with the last change at or before it
+     *
+     * @param \DateTimeInterface|int $instant a date-time or UTC epoch seconds
+     *
+     * @return Observance|null null before the zone's first change
+     */
+    public function observanceAt(\DateTimeInterface|int $instant): ?Observance
+    {
         $time = $instant instanceof \DateTimeInterface ? $instant->getTimestamp() : $instant;
         $latest = null;
         $latestChange = null;
@@ -65,10 +82,23 @@ final readonly class Zone
                 $latestChange = $change;
             }
         }
-        if ($latest !== null) {
-            return $latest->offset();
-        }
-        $first = $this->observances[0];
-        return ZoneOffset::of($first->from, $this->proleptic ?? $first->name, 'standard');
+        return $latest;
+    }
+
+    /**
+     * The observances needed from an instant on: the one in force then and every one with a change after it
+     *
+     * @param \DateTimeInterface|int $instant a date-time or UTC epoch seconds
+     *
+     * @return list<Observance>
+     */
+    public function observancesFrom(\DateTimeInterface|int $instant): array
+    {
+        $time = $instant instanceof \DateTimeInterface ? $instant->getTimestamp() : $instant;
+        $current = $this->observanceAt($time);
+        return array_values(array_filter(
+            $this->observances,
+            static fn (Observance $o): bool => $o === $current || $o->finalChange() === null || $o->finalChange() > $time,
+        ));
     }
 }

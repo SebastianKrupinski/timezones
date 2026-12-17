@@ -118,6 +118,21 @@ final class TimeZones
         return self::zone($name)?->offset($instant);
     }
 
+    /**
+     * The zone's iCalendar VTIMEZONE component (CRLF line endings, folded), under
+     * its canonical id as TZID. With $from, only what is needed from that instant
+     * on: the observance in force then and every later one. Null when the zone is unknown.
+     *
+     * @param string                      $name  any name canonical() accepts
+     * @param \DateTimeInterface|int|null $from  a date-time or UTC epoch seconds; everything when null
+     * @param string|null                 $tzurl TZURL is this followed by "<zone id>.ics"; no TZURL when null
+     */
+    public static function vtimezone(string $name, \DateTimeInterface|int|null $from = null, ?string $tzurl = null): ?string
+    {
+        $zone = self::zone($name);
+        return $zone === null ? null : (new Vtimezone($zone, $from, $tzurl))->render();
+    }
+
     /** @return array<string, string> legacy name => canonical zone id */
     public static function aliases(): array
     {

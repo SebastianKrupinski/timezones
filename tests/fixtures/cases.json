@@ -216,5 +216,73 @@
       "name": null,
       "type": null
     }
+  ],
+  "vtimezone": [
+    {
+      "zone": "Europe/Warsaw",
+      "from": "2020-01-01T00:00:00Z",
+      "proleptic": false,
+      "blocks": [
+        "DAYLIGHT CEST 19960331T020000",
+        "STANDARD CET 19961027T030000"
+      ]
+    },
+    {
+      "zone": "America/Vancouver",
+      "from": "2026-01-01T00:00:00Z",
+      "proleptic": false,
+      "blocks": [
+        "DAYLIGHT PDT 20070311T020000",
+        "STANDARD PST 20071104T020000",
+        "STANDARD MST 20261101T020000"
+      ]
+    },
+    {
+      "zone": "America/Vancouver",
+      "from": "2027-01-01T00:00:00Z",
+      "proleptic": false,
+      "blocks": [
+        "STANDARD MST 20261101T020000"
+      ]
+    },
+    {
+      "zone": "Australia/Lord_Howe",
+      "from": "2026-01-01T00:00:00Z",
+      "proleptic": false,
+      "blocks": [
+        "STANDARD +1030 20080406T020000",
+        "DAYLIGHT +11 20081005T020000"
+      ]
+    },
+    {
+      "zone": "Asia/Calcutta",
+      "from": "1950-01-01T00:00:00Z",
+      "proleptic": false,
+      "blocks": [
+        "STANDARD IST 19451015T000000"
+      ]
+    },
+    {
+      "zone": "Asia/Kolkata",
+      "from": "1800-01-01T00:00:00Z",
+      "proleptic": true,
+      "blocks": [
+        "STANDARD HMT 18540628T000000",
+        "STANDARD MMT 18700101T000000",
+        "STANDARD IST 19060101T000000",
+        "DAYLIGHT +0630 19411001T000000",
+        "STANDARD IST 19420515T000000",
+        "DAYLIGHT +0630 19420901T000000",
+        "STANDARD IST 19451015T000000"
+      ]
+    },
+    {
+      "zone": "Etc/UTC",
+      "from": "2026-01-01T00:00:00Z",
+      "proleptic": false,
+      "blocks": [
+        "STANDARD UTC 19700101T000000"
+      ]
+    }
   ]
 }

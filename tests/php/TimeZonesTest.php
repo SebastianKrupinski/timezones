@@ -9,6 +9,7 @@ use PHPUnit\Framework\TestCase;
 use SebastianKrupinski\TimeZones\Observance;
 use SebastianKrupinski\TimeZones\Rule;
 use SebastianKrupinski\TimeZones\TimeZones;
+use SebastianKrupinski\TimeZones\Zone;
 
 final class TimeZonesTest extends TestCase
 {
@@ -98,6 +99,52 @@ final class TimeZonesTest extends TestCase
                     $at = TimeZones::offset($id, $change);
                     self::assertSame([$observance->to, $observance->name, $observance->type], [$at?->offset, $at?->name, $at?->type], "{$id} at {$change}");
                     self::assertSame($observance->from, TimeZones::offset($id, $change - 1)?->offset, "{$id} before {$change}");
+                }
+            }
+        }
+    }
+
+    public function testVtimezoneTrimmedFromAnInstant(): void
+    {
+        foreach (self::fixtures()['vtimezone'] as $case) {
+            $text = (string) TimeZones::vtimezone($case['zone'], new \DateTimeImmutable($case['from']));
+            $label = "{$case['zone']} {$case['from']}";
+            self::assertStringStartsWith("BEGIN:VTIMEZONE\r\nTZID:" . TimeZones::canonical($case['zone']) . "\r\n", $text, $label);
+            self::assertSame($case['proleptic'], str_contains($text, 'X-PROLEPTIC-TZNAME:'), $label);
+            preg_match_all('/BEGIN:(STANDARD|DAYLIGHT)\r\nTZNAME:([^\r]*)\r\n(?:[^\r]*\r\n){2}DTSTART:([^\r]*)/', $text, $matches, PREG_SET_ORDER);
+            self::assertSame($case['blocks'], array_map(static fn (array $m): string => "{$m[1]} {$m[2]} {$m[3]}", $matches), $label);
+        }
+        self::assertNull(TimeZones::vtimezone('Mars/Olympus'));
+        self::assertStringNotContainsString('TZURL:', (string) TimeZones::vtimezone('Europe/Warsaw'));
+    }
+
+    public function testVtimezoneWithoutFromIsTheVtimezoneOfTheIcsFile(): void
+    {
+        $tzurl = 'https://raw.githubusercontent.com/SebastianKrupinski/timezones/main/data/zones/';
+        foreach (TimeZones::allZoneIds() as $id) {
+            $text = self::ics($id);
+            $start = (int) strpos($text, 'BEGIN:VTIMEZONE');
+            $end = (int) strpos($text, "END:VTIMEZONE\r\n") + 15;
+            self::assertSame(substr($text, $start, $end - $start), TimeZones::vtimezone($id, null, $tzurl), $id);
+        }
+    }
+
+    public function testTrimmedObservancesGiveTheSameOffsetsFromTheirInstantOn(): void
+    {
+        foreach (TimeZones::allZoneIds() as $id) {
+            $zone = TimeZones::zone($id);
+            self::assertNotNull($zone);
+            foreach ([0, 946684800, 1780272000, 2208988800] as $from) {
+                $trimmed = new Zone($id, $zone->countries, $zone->coordinates, $zone->comment, $zone->selectable, $zone->proleptic, $zone->observancesFrom($from));
+                $instants = [$from];
+                foreach ($zone->observances as $observance) {
+                    $change = $observance->finalChange();
+                    if ($change !== null && $change > $from) {
+                        array_push($instants, $change - 1, $change);
+                    }
+                }
+                foreach ($instants as $instant) {
+                    self::assertEquals($zone->offset($instant), $trimmed->offset($instant), "{$id} from {$from} at {$instant}");
                 }
             }
         }

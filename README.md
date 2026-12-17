@@ -112,6 +112,8 @@ They use CRLF line endings and RFC 5545 line folding.
 `TZURL` points at the file itself on GitHub.
 Only canonical zones have files: resolve an alias first (`canonical()` below), and use the canonical id as the `TZID`.
 
+To put a zone in a calendar file, prefer `vtimezone()` (below): it gives the same component, can leave out the history before a date, and needs no `.ics` file (the Composer package does not ship them).
+
 ## TypeScript / JavaScript
 
 ```js
@@ -137,7 +139,22 @@ offset('Europe/Warsaw', Date.now());   // the offset in force now
 Before a zone's first change it gives local mean time (`LMT`).
 It returns `null` for an unknown zone.
 
-Also exported: `allZoneIds()`, `isZone()`, `aliases()`, `windowsZones()`, `countries()`, `cldr`, the raw `data`, and the types `ZoneEntry`, `ZoneOffset`, `Observance` and `Rule`.
+```js
+vtimezone('Europe/Warsaw', { from: new Date('2020-01-01T00:00:00Z') });
+// BEGIN:VTIMEZONE
+// TZID:Europe/Warsaw
+// X-LIC-LOCATION:Europe/Warsaw
+// BEGIN:DAYLIGHT … RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU … END:DAYLIGHT
+// BEGIN:STANDARD … RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU … END:STANDARD
+// END:VTIMEZONE
+```
+
+`vtimezone()` gives the zone's iCalendar `VTIMEZONE` component, CRLF line endings and folded, with its canonical id as `TZID`.
+With `from` (a `Date` or epoch milliseconds), it keeps only what is needed from that instant on: the observance in force then and every observance with a change after it, so the offset of any instant from `from` on is the same as with the full history.
+Without `from`, it is the component of the zone's `.ics` file. `tzurl` adds a `TZURL` (that base followed by `<zone id>.ics`); there is none by default.
+It returns `null` for an unknown zone.
+
+Also exported: `allZoneIds()`, `isZone()`, `aliases()`, `windowsZones()`, `countries()`, `cldr`, the raw `data`, and the types `ZoneEntry`, `ZoneOffset`, `VtimezoneOptions`, `Observance` and `Rule`.
 The raw file is exported as `@sebastiankrupinski/timezones/timezones.json`.
 
 ES modules with type declarations. Requires Node 22+ or a bundler that supports JSON imports.
@@ -160,6 +177,14 @@ TimeZones::offset('Europe/Warsaw', time())?->name;   // 'CET' or 'CEST'
 
 `offset()` takes a `DateTimeInterface` or UTC epoch seconds and works like the TypeScript one.
 It is a shortcut for `TimeZones::zone($name)?->offset($instant)`: `Zone::offset()` picks the latest change, which `Observance::lastChange()` finds with `Rule::dayIn()`.
+
+```php
+TimeZones::vtimezone('Europe/Warsaw', new DateTimeImmutable('2020-01-01T00:00:00Z'));   // as in TypeScript
+TimeZones::vtimezone('Europe/Warsaw', from: null, tzurl: 'https://example.com/zones/');  // full history, with a TZURL
+```
+
+`vtimezone()` takes the start as a `DateTimeInterface` or UTC epoch seconds and works like the TypeScript one.
+It is a shortcut for `(new Vtimezone($zone, $from, $tzurl))->render()`: `Vtimezone` writes the format, `Zone::observancesFrom()` decides which observances it needs.
 
 `zone()` returns a `Zone` (or `null`): a readonly object with the same fields as the JSON, its `observances` as `Observance` objects and their `rule` as a `Rule`:
 
@@ -235,7 +260,7 @@ npm install && npm run typecheck && npm test   # TypeScript (tests run against t
 composer install && vendor/bin/phpunit         # PHP
 ```
 
-Both suites run the shared cases in `tests/fixtures/cases.json` (the `offsets` cases come from an independent tzdata of the same release),
+Both suites check that `vtimezone()` without a start reproduces every `.ics` file, and that a trimmed one gives the same offsets from its start on. Both run the shared cases in `tests/fixtures/cases.json` (the `offsets` cases come from an independent tzdata of the same release),
 the TypeScript suite checks `offset()` at and just before every transition of every zone through 2100, and the PHP suite checks it at and just before every observance's first and last change, and that `timezones.php` holds exactly the JSON's data. CI's `data:check` makes sure the committed data and `.ics` files match a fresh build.
 
 ## License
