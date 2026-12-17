@@ -1,6 +1,6 @@
 {
   "name": "@sebastiankrupinski/timezones",
-  "version": "2026.6.0",
+  "version": "1.0.0",
   "description": "IANA time zone data as readable JSON and PHP arrays, with iCalendar VTIMEZONE files for every zone, legacy aliases, Windows names and small TypeScript and PHP wrappers",
   "license": "AGPL-3.0-or-later",
   "type": "module",

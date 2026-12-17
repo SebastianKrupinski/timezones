@@ -37,6 +37,7 @@ jobs:
           else
             echo "changed=true" >> "$GITHUB_OUTPUT"
             echo "summary=$(head -n 1 build.log)" >> "$GITHUB_OUTPUT"
+            echo "releases=$(head -n 1 build.log | sed 's/^Updated sources: //')" >> "$GITHUB_OUTPUT"
             echo "version=$(node -p "require('./package.json').version")" >> "$GITHUB_OUTPUT"
           fi
           rm build.log
@@ -67,7 +68,7 @@ jobs:
             package.json
             data
           commit-message: "data: ${{ steps.build.outputs.summary }}"
-          title: "Update time zone data (${{ steps.build.outputs.version }})"
+          title: "Update time zone data to ${{ steps.build.outputs.releases }} (${{ steps.build.outputs.version }})"
           body: |
             ${{ steps.build.outputs.summary }}
 

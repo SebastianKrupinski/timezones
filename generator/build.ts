@@ -10,8 +10,8 @@
  *
  *   node generator/build.ts            write the files
  *   node generator/build.ts --check    exit 1 if they differ from a fresh build
- *   node generator/build.ts --latest   first move sources.json (and the package
- *                                      version) to the latest upstream releases
+ *   node generator/build.ts --latest   first move sources.json to the latest upstream
+ *                                      releases and bump the package's patch version
  *
  * Needs make, a C compiler and tar: IANA's own zic is built from the release
  * and compiles the zones, with backzone (zones that differ only before 1970
@@ -102,16 +102,16 @@ async function cacheAndHash(url: string): Promise<string> {
   return sha512(bytes);
 }
 
-/** Package version for a tz release: 2026f -> 2026.6.0 */
-function packageVersion(tzdb: string): string {
-  const match = /^(\d{4})([a-z])$/.exec(tzdb);
-  if (!match?.[1] || !match[2]) throw new Error(`Unexpected tzdb version ${tzdb}`);
-  return `${match[1]}.${match[2].charCodeAt(0) - 96}.0`;
+/** The next patch version: 1.2.3 -> 1.2.4 */
+function nextPatch(version: string): string {
+  const match = /^(\d+)\.(\d+)\.(\d+)$/.exec(version);
+  if (!match) throw new Error(`Unexpected package version ${version}`);
+  return `${match[1]}.${match[2]}.${Number(match[3]) + 1}`;
 }
 
 /**
  * Point sources.json at the latest IANA and CLDR releases with fresh
- * checksums, and move the package version along. Returns what changed.
+ * checksums, and bump the package's patch version. Returns what changed.
  */
 async function updateSources(): Promise<string[]> {
   const sources = readSources();
@@ -145,11 +145,9 @@ async function updateSources(): Promise<string[]> {
 
   if (changes.length) {
     writeFileSync(sourcesFile, JSON.stringify(sources, null, 2) + '\n');
-    // a new tz release sets the version; a CLDR-only change bumps the patch
+    // new data changes no API: a patch release
     const pkg = JSON.parse(readFileSync(packageFile, 'utf8')) as { version: string };
-    const base = packageVersion(sources.tzdb.version);
-    const [major, minor, patch] = pkg.version.split('.');
-    pkg.version = base === `${major}.${minor}.0` ? `${major}.${minor}.${Number(patch) + 1}` : base;
+    pkg.version = nextPatch(pkg.version);
     writeFileSync(packageFile, JSON.stringify(pkg, null, 2) + '\n');
   }
   return changes;
