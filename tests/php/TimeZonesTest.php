@@ -2,14 +2,14 @@
 
 declare(strict_types=1);
 
-namespace SebastianKrupinski\TimeZones\Tests;
+namespace Ktz\TimeZones\Tests;
 
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
-use SebastianKrupinski\TimeZones\Observance;
-use SebastianKrupinski\TimeZones\Rule;
-use SebastianKrupinski\TimeZones\TimeZones;
-use SebastianKrupinski\TimeZones\Zone;
+use Ktz\TimeZones\Observance;
+use Ktz\TimeZones\Rule;
+use Ktz\TimeZones\TimeZones;
+use Ktz\TimeZones\Zone;
 
 final class TimeZonesTest extends TestCase
 {

@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace SebastianKrupinski\TimeZones;
+namespace Ktz\TimeZones;
 
 /**
  * A yearly repetition (iCalendar RRULE FREQ=YEARLY) of an observance's change,

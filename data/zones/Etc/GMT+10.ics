@@ -1,6 +1,6 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//sebastiankrupinski/timezones//NONSGML tzdb 2026f//EN
+PRODID:-//ktz/timezones//NONSGML tzdb 2026f//EN
 BEGIN:VTIMEZONE
 TZID:Etc/GMT+10
 TZURL:https://raw.githubusercontent.com/SebastianKrupinski/timezones/main/d

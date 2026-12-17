@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace SebastianKrupinski\TimeZones;
+namespace Ktz\TimeZones;
 
 /**
  * The offset from UTC in force in a zone at an instant.
