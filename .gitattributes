@@ -4,15 +4,13 @@
 # (they are served from GitHub as they are stored)
 *.ics -text
 
-# Left out of Composer dist archives (npm uses "files" in package.json)
+# Left out of release archives, which Composer installs from. They keep what npm
+# needs to build the package from a GitHub dependency: package.json, the
+# tsconfigs and ts/src (npm then publishes by "files" in package.json)
 /.github export-ignore
 /generator export-ignore
-/ts export-ignore
 /tests export-ignore
 /data/zones export-ignore
 /.gitattributes export-ignore
 /.gitignore export-ignore
-/package.json export-ignore
-/tsconfig.json export-ignore
-/tsconfig.build.json export-ignore
 /phpunit.xml export-ignore
