@@ -5,10 +5,12 @@
  */
 import timezones from '../../data/timezones.json' with { type: 'json' };
 import { zoneOffset, type ZoneOffset } from './offsets.ts';
+import { renderVtimezone, type VtimezoneOptions } from './vtimezone.ts';
 import type { ZoneEntry } from './types.ts';
 
 export type { Observance, Rule, ZoneEntry } from './types.ts';
 export type { ZoneOffset } from './offsets.ts';
+export type { VtimezoneOptions } from './vtimezone.ts';
 
 /** A zone entry with its canonical id */
 export interface Zone extends ZoneEntry {
@@ -110,4 +112,15 @@ export function offset(name: string, instant: Date | number): ZoneOffset | null 
   if (id === null || !entry) return null;
   const milliseconds = instant instanceof Date ? instant.getTime() : instant;
   return zoneOffset(entry, Math.floor(milliseconds / 1000));
+}
+
+/**
+ * The zone's iCalendar VTIMEZONE component (CRLF line endings, folded), under
+ * its canonical id as TZID. With `from`, only what is needed from that instant
+ * on: the observance in force then and every later one. Null when the zone is unknown.
+ */
+export function vtimezone(name: string, options: VtimezoneOptions = {}): string | null {
+  const id = canonical(name);
+  const entry = id === null ? undefined : data.zones[id];
+  return id === null || !entry ? null : renderVtimezone(id, entry, options);
 }

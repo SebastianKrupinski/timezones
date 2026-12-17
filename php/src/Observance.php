@@ -43,9 +43,9 @@ final readonly class Observance
         public ?Rule $rule = null,
     ) {
         $this->fromSeconds = ZoneOffset::parse($from);
-        $local = self::parseLocal($start);
+        $local = $this->parseLocal($start);
         $this->startTime = $local - $this->fromSeconds;
-        $this->endTime = $end === null ? null : self::parseLocal($end) - $this->fromSeconds;
+        $this->endTime = $end === null ? null : $this->parseLocal($end) - $this->fromSeconds;
         $this->timeOfDay = (($local % 86400) + 86400) % 86400;
     }
 
@@ -101,8 +101,18 @@ final readonly class Observance
         return $this->startTime;
     }
 
+    /**
+     * The observance's last change
+     *
+     * @return int|null UTC epoch seconds; null while its rule is in force
+     */
+    public function finalChange(): ?int
+    {
+        return $this->rule === null ? $this->startTime : $this->endTime;
+    }
+
     /** UTC epoch seconds of a local date-time "1996-10-27T03:00:00", as if it were UTC */
-    private static function parseLocal(string $value): int
+    private function parseLocal(string $value): int
     {
         if (preg_match('/^(-?\d{4,})-(\d{2})-(\d{2})T(\d{2}):(\d{2}):(\d{2})$/', $value, $match) !== 1) {
             throw new \UnexpectedValueException("Bad date-time: {$value}");

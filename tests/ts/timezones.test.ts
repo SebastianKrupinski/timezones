@@ -2,8 +2,10 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import {
-  aliases, allZoneIds, canonical, countries, isZone, offset, selectableZoneIds, tzdb, windowsZones, zone, zonesOfCountry,
+  aliases, allZoneIds, canonical, countries, isZone, offset, selectableZoneIds, tzdb, vtimezone, windowsZones, zone, zonesOfCountry,
 } from '../../ts/dist/index.js';
+import { zoneOffset } from '../../ts/dist/offsets.js';
+import { observancesFrom } from '../../ts/dist/vtimezone.js';
 import { expandObservances } from '../../generator/expand.ts';
 
 interface Fixtures {
@@ -12,7 +14,14 @@ interface Fixtures {
   selectable: string[];
   notSelectable: string[];
   offsets: { zone: string; at: string; offset: string | null; name: string | null; type: string | null }[];
+  vtimezone: { zone: string; from: string; proleptic: boolean; blocks: string[] }[];
 }
+
+const TZURL = 'https://raw.githubusercontent.com/SebastianKrupinski/timezones/main/data/zones/';
+
+/** "DAYLIGHT CEST 19960331T020000" for each STANDARD or DAYLIGHT block */
+const blocks = (text: string): string[] =>
+  [...text.matchAll(/BEGIN:(STANDARD|DAYLIGHT)\r\nTZNAME:([^\r]*)\r\n(?:[^\r]*\r\n){2}DTSTART:([^\r]*)/g)].map(m => `${m[1]} ${m[2]} ${m[3]}`);
 
 const fixtures = JSON.parse(readFileSync(new URL('../fixtures/cases.json', import.meta.url), 'utf8')) as Fixtures;
 const ics = (id: string): string => readFileSync(new URL(`../../data/zones/${id}.ics`, import.meta.url), 'utf8');
@@ -104,6 +113,38 @@ test('zone lookup by alias and Windows name', () => {
   assert.deepEqual(warsaw?.observances.at(-1), {
     type: 'standard', name: 'CET', from: '+02:00', to: '+01:00', start: '1996-10-27T03:00:00', rule: { month: 10, week: -1, weekday: 'SU' },
   });
+});
+
+test('vtimezone() trimmed from an instant', () => {
+  for (const c of fixtures.vtimezone) {
+    const text = vtimezone(c.zone, { from: new Date(c.from) }) ?? '';
+    assert.ok(text.startsWith(`BEGIN:VTIMEZONE\r\nTZID:${canonical(c.zone)}\r\n`), c.zone);
+    assert.equal(text.includes('X-PROLEPTIC-TZNAME:'), c.proleptic, `${c.zone} ${c.from}`);
+    assert.deepEqual(blocks(text), c.blocks, `${c.zone} ${c.from}`);
+  }
+  assert.equal(vtimezone('Mars/Olympus'), null);
+  assert.ok(!vtimezone('Europe/Warsaw')?.includes('TZURL:'));
+});
+
+test('vtimezone() without from is the VTIMEZONE of the .ics file', () => {
+  for (const id of allZoneIds()) {
+    const text = ics(id);
+    assert.equal(vtimezone(id, { tzurl: TZURL }), text.slice(text.indexOf('BEGIN:VTIMEZONE'), text.indexOf('END:VTIMEZONE\r\n') + 15), id);
+  }
+});
+
+test('trimmed observances give the same offsets from their instant on', () => {
+  const froms = [Date.UTC(1970, 0, 1), Date.UTC(2000, 0, 1), Date.UTC(2026, 5, 1), Date.UTC(2040, 0, 1)].map(ms => ms / 1000);
+  for (const id of allZoneIds()) {
+    const entry = zone(id)!;
+    const transitions = expandObservances(entry.observances, 2100).map(t => t.time);
+    for (const from of froms) {
+      const trimmed = { ...entry, observances: observancesFrom(entry.observances, from) };
+      for (const t of [from, ...transitions.filter(t => t > from).flatMap(t => [t - 1, t])]) {
+        assert.deepEqual(zoneOffset(trimmed, t), zoneOffset(entry, t), `${id} from ${from} at ${t}`);
+      }
+    }
+  }
 });
 
 test('every zone has its data/zones/*.ics file', () => {
