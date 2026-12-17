@@ -1,5 +1,5 @@
 {
-    "name": "sebastiankrupinski/timezones",
+    "name": "ktz/timezones",
     "description": "IANA time zone data as readable JSON and PHP arrays, with iCalendar VTIMEZONE files for every zone, legacy aliases, Windows names and small PHP and TypeScript wrappers",
     "type": "library",
     "license": "AGPL-3.0-or-later",
@@ -23,12 +23,12 @@
     },
     "autoload": {
         "psr-4": {
-            "SebastianKrupinski\\TimeZones\\": "php/src/"
+            "Ktz\\TimeZones\\": "php/src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "SebastianKrupinski\\TimeZones\\Tests\\": "tests/php/"
+            "Ktz\\TimeZones\\Tests\\": "tests/php/"
         }
     },
     "scripts": {

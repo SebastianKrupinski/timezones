@@ -12,8 +12,8 @@ All of it is generated from one pinned **IANA tz database** release (currently 2
 ## Installing
 
 ```sh
-npm install @sebastiankrupinski/timezones
-composer require sebastiankrupinski/timezones
+npm install @ktz/timezones
+composer require ktz/timezones
 ```
 
 Versions follow [semantic versioning](https://semver.org/). A new IANA or CLDR release is a patch release, so `^1.0` picks up new time zone data by itself.
@@ -21,7 +21,7 @@ Versions follow [semantic versioning](https://semver.org/). A new IANA or CLDR r
 ## TypeScript / JavaScript
 
 ```js
-import { canonical, zone, offset, vtimezone, zonesOfCountry, selectableZoneIds } from '@sebastiankrupinski/timezones';
+import { canonical, zone, offset, vtimezone, zonesOfCountry, selectableZoneIds } from '@ktz/timezones';
 
 canonical('Asia/Calcutta');          // 'Asia/Kolkata'
 canonical('India Standard Time');    // 'Asia/Kolkata'
@@ -47,14 +47,14 @@ vtimezone('Europe/Warsaw', { from: new Date('2020-01-01T00:00:00Z') });
 - Both return `null` for an unknown zone.
 
 Also exported: `allZoneIds()`, `isZone()`, `aliases()`, `windowsZones()`, `countries()`, `tzdb`, `cldr`, the raw `data`, and the types `ZoneEntry`, `ZoneOffset`, `VtimezoneOptions`, `Observance` and `Rule`.
-The raw file is available as `@sebastiankrupinski/timezones/timezones.json`.
+The raw file is available as `@ktz/timezones/timezones.json`.
 
 ES modules with type declarations. Requires Node 22+ or a bundler that supports JSON imports.
 
 ## PHP
 
 ```php
-use SebastianKrupinski\TimeZones\TimeZones;
+use Ktz\TimeZones\TimeZones;
 
 TimeZones::canonical('Asia/Calcutta');           // 'Asia/Kolkata'
 TimeZones::canonical('Pacific Standard Time');   // 'America/Los_Angeles'

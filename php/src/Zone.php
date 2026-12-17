@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace SebastianKrupinski\TimeZones;
+namespace Ktz\TimeZones;
 
 /**
  * A canonical time zone: its metadata (from IANA zone.tab / zone1970.tab)

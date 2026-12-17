@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace SebastianKrupinski\TimeZones;
+namespace Ktz\TimeZones;
 
 /**
  * A zone as an iCalendar (RFC 5545) VTIMEZONE component: every observance is

@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace SebastianKrupinski\TimeZones;
+namespace Ktz\TimeZones;
 
 /**
  * Time zones from the IANA tz database (with CLDR Windows names), from
