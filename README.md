@@ -222,8 +222,10 @@ composer require sebastiankrupinski/timezones
 npm install @sebastiankrupinski/timezones
 ```
 
-Versions follow the IANA release: 2026f → `2026.6.x`.
-The patch number is for CLDR updates and for fixes to the wrappers or generator.
+Versions follow [semantic versioning](https://semver.org/) for the API:
+a new IANA or CLDR release is a patch release (`1.0.0` → `1.0.1`), so `^1.0` picks up new time zone data by itself;
+new features are minor releases and breaking changes major ones.
+Which releases the data comes from is in `tzdb()` and `cldr()` and in the data's `tzdb` and `cldr` fields; the `.ics` files' `PRODID` names the tzdb release.
 
 ## Generating
 
@@ -247,7 +249,7 @@ It is TypeScript, run directly by Node (22.18+, type stripping).
 
 The **Update time zone data** workflow runs daily (and on demand). When IANA or CLDR publish a release, it does the following:
 
-1. Moves `generator/sources.json` and the package version to the new release.
+1. Moves `generator/sources.json` to the new release and bumps the patch version.
 2. Rebuilds the data and runs both test suites.
 3. Opens a pull request with the diff.
 
