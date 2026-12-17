@@ -37,4 +37,35 @@ final readonly class Rule
     {
         return new self($data['month'], $data['week'] ?? null, $data['weekday'] ?? null, $data['day'] ?? null, $data['days'] ?? null);
     }
+
+    /**
+     * The day the rule falls on in a year
+     *
+     * @param int $year the year
+     *
+     * @return int|null UTC epoch seconds of that day's midnight; null when the rule does not fall in that year
+     */
+    public function dayIn(int $year): ?int
+    {
+        $first = gmmktime(0, 0, 0, $this->month, 1, $year);
+        $length = (int) gmdate('t', $first);
+        if ($this->day !== null) {
+            return $this->day <= $length ? $first + ($this->day - 1) * 86400 : null;
+        }
+        $weekday = array_search($this->weekday, ['SU', 'MO', 'TU', 'WE', 'TH', 'FR', 'SA'], true);
+        if ($weekday === false) {
+            throw new \UnexpectedValueException("Bad rule weekday: {$this->weekday}");
+        }
+        if ($this->days !== null) {
+            [$from, $to] = $this->days;
+            $day = $from + ($weekday - (int) gmdate('w', $first + ($from - 1) * 86400) + 7) % 7;
+            return $day <= min($to, $length) ? $first + ($day - 1) * 86400 : null;
+        }
+        $week = $this->week ?? 1;
+        if ($week > 0) {
+            return $first + ((($weekday - (int) gmdate('w', $first) + 7) % 7) + ($week - 1) * 7) * 86400;
+        }
+        $last = $first + ($length - 1) * 86400;
+        return $last - ((((int) gmdate('w', $last)) - $weekday + 7) % 7) * 86400;
+    }
 }

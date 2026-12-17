@@ -109,6 +109,15 @@ final class TimeZones
         return self::$zones[$id] ??= Zone::fromArray($id, self::data()['zones'][$id]);
     }
 
+    /**
+     * The offset in force in a zone (any name canonical() accepts) at an instant:
+     * a date-time or UTC epoch seconds. Null when the zone is unknown.
+     */
+    public static function offset(string $name, \DateTimeInterface|int $instant): ?ZoneOffset
+    {
+        return self::zone($name)?->offset($instant);
+    }
+
     /** @return array<string, string> legacy name => canonical zone id */
     public static function aliases(): array
     {

@@ -18,6 +18,14 @@ final class TimeZonesTest extends TestCase
         return json_decode((string) file_get_contents(__DIR__ . '/../fixtures/cases.json'), true, 512, JSON_THROW_ON_ERROR);
     }
 
+    /** UTC epoch seconds of a local date-time at an offset such as "-04:56:02" */
+    private static function utc(string $local, string $offset): int
+    {
+        preg_match('/^([+-])(\d{2}):(\d{2})(?::(\d{2}))?$/', $offset, $match);
+        $seconds = (int) $match[2] * 3600 + (int) $match[3] * 60 + (int) ($match[4] ?? 0);
+        return (new \DateTimeImmutable($local . 'Z'))->getTimestamp() - ($match[1] === '-' ? -$seconds : $seconds);
+    }
+
     private static function ics(string $id): string
     {
         return (string) file_get_contents(__DIR__ . "/../../data/zones/{$id}.ics");
@@ -59,6 +67,40 @@ final class TimeZonesTest extends TestCase
         $sorted = $selectable;
         sort($sorted);
         self::assertSame($sorted, $selectable);
+    }
+
+    public function testOffset(): void
+    {
+        foreach (self::fixtures()['offsets'] as $case) {
+            $result = TimeZones::offset($case['zone'], new \DateTimeImmutable($case['at']));
+            $label = "{$case['zone']} {$case['at']}";
+            if ($case['offset'] === null) {
+                self::assertNull($result, $label);
+                continue;
+            }
+            self::assertNotNull($result, $label);
+            self::assertSame([$case['offset'], $case['name'], $case['type']], [$result->offset, $result->name, $result->type], $label);
+        }
+        self::assertSame(7200, TimeZones::offset('Europe/Warsaw', gmmktime(12, 0, 0, 7, 1, 2026))?->seconds);
+    }
+
+    public function testOffsetAtEveryObservanceBoundary(): void
+    {
+        foreach (TimeZones::allZoneIds() as $id) {
+            $zone = TimeZones::zone($id);
+            self::assertNotNull($zone);
+            foreach ($zone->observances as $observance) {
+                $changes = [self::utc($observance->start, $observance->from)];
+                if ($observance->end !== null) {
+                    $changes[] = self::utc($observance->end, $observance->from);
+                }
+                foreach ($changes as $change) {
+                    $at = TimeZones::offset($id, $change);
+                    self::assertSame([$observance->to, $observance->name, $observance->type], [$at?->offset, $at?->name, $at?->type], "{$id} at {$change}");
+                    self::assertSame($observance->from, TimeZones::offset($id, $change - 1)?->offset, "{$id} before {$change}");
+                }
+            }
+        }
     }
 
     public function testPhpDataMatchesJson(): void

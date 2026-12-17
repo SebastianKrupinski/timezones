@@ -2,14 +2,16 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import {
-  aliases, allZoneIds, canonical, countries, isZone, selectableZoneIds, tzdb, windowsZones, zone, zonesOfCountry,
+  aliases, allZoneIds, canonical, countries, isZone, offset, selectableZoneIds, tzdb, windowsZones, zone, zonesOfCountry,
 } from '../../ts/dist/index.js';
+import { expandObservances } from '../../generator/expand.ts';
 
 interface Fixtures {
   canonical: Record<string, string | null>;
   countries: Record<string, string[]>;
   selectable: string[];
   notSelectable: string[];
+  offsets: { zone: string; at: string; offset: string | null; name: string | null; type: string | null }[];
 }
 
 const fixtures = JSON.parse(readFileSync(new URL('../fixtures/cases.json', import.meta.url), 'utf8')) as Fixtures;
@@ -43,6 +45,36 @@ test('selectable zones', () => {
     assert.equal(entry?.selectable, (entry?.countries.length ?? 0) > 0 || id === 'Etc/UTC', id);
   }
   assert.deepEqual(selectable, [...selectable].sort());
+});
+
+test('offset at an instant', () => {
+  for (const c of fixtures.offsets) {
+    const result = offset(c.zone, new Date(c.at));
+    if (c.offset === null) {
+      assert.equal(result, null, c.zone);
+      continue;
+    }
+    assert.deepEqual(
+      result && { offset: result.offset, name: result.name, type: result.type },
+      { offset: c.offset, name: c.name, type: c.type },
+      `${c.zone} ${c.at}`,
+    );
+  }
+  assert.equal(offset('Europe/Warsaw', Date.UTC(2026, 6, 1))?.seconds, 7200);
+});
+
+test('offset at and just before every transition through 2100', () => {
+  for (const id of allZoneIds()) {
+    for (const t of expandObservances(zone(id)?.observances ?? [], 2100)) {
+      const at = offset(id, t.time * 1000);
+      assert.deepEqual(
+        at && { seconds: at.seconds, name: at.name, daylight: at.type === 'daylight' },
+        { seconds: t.offset, name: t.name, daylight: t.dst },
+        `${id} at ${t.time}`,
+      );
+      assert.equal(offset(id, t.time * 1000 - 1)?.seconds, t.fromOffset, `${id} before ${t.time}`);
+    }
+  }
 });
 
 test('catalog is consistent', () => {

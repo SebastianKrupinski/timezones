@@ -53,5 +53,168 @@
     "Europe/Warsaw",
     "Antarctica/Troll",
     "America/New_York"
+  ],
+  "offsets": [
+    {
+      "zone": "America/Vancouver",
+      "at": "2025-07-15T20:00:00Z",
+      "offset": "-07:00",
+      "name": "PDT",
+      "type": "daylight"
+    },
+    {
+      "zone": "America/Vancouver",
+      "at": "2026-01-15T20:00:00Z",
+      "offset": "-08:00",
+      "name": "PST",
+      "type": "standard"
+    },
+    {
+      "zone": "America/Vancouver",
+      "at": "2027-01-15T20:00:00Z",
+      "offset": "-07:00",
+      "name": "MST",
+      "type": "standard"
+    },
+    {
+      "zone": "Europe/Warsaw",
+      "at": "2026-03-29T00:59:59Z",
+      "offset": "+01:00",
+      "name": "CET",
+      "type": "standard"
+    },
+    {
+      "zone": "Europe/Warsaw",
+      "at": "2026-03-29T01:00:00Z",
+      "offset": "+02:00",
+      "name": "CEST",
+      "type": "daylight"
+    },
+    {
+      "zone": "Europe/Warsaw",
+      "at": "2100-07-01T12:00:00Z",
+      "offset": "+02:00",
+      "name": "CEST",
+      "type": "daylight"
+    },
+    {
+      "zone": "Europe/Dublin",
+      "at": "2026-01-01T12:00:00Z",
+      "offset": "+00:00",
+      "name": "GMT",
+      "type": "standard"
+    },
+    {
+      "zone": "Europe/Dublin",
+      "at": "2026-07-01T12:00:00Z",
+      "offset": "+01:00",
+      "name": "IST",
+      "type": "daylight"
+    },
+    {
+      "zone": "Australia/Lord_Howe",
+      "at": "2026-01-01T00:00:00Z",
+      "offset": "+11:00",
+      "name": "+11",
+      "type": "daylight"
+    },
+    {
+      "zone": "Australia/Lord_Howe",
+      "at": "2026-07-01T00:00:00Z",
+      "offset": "+10:30",
+      "name": "+1030",
+      "type": "standard"
+    },
+    {
+      "zone": "Africa/Cairo",
+      "at": "2026-07-01T12:00:00Z",
+      "offset": "+03:00",
+      "name": "EEST",
+      "type": "daylight"
+    },
+    {
+      "zone": "Africa/Cairo",
+      "at": "2026-12-01T12:00:00Z",
+      "offset": "+02:00",
+      "name": "EET",
+      "type": "standard"
+    },
+    {
+      "zone": "Africa/Casablanca",
+      "at": "2026-03-01T12:00:00Z",
+      "offset": "+00:00",
+      "name": "+00",
+      "type": "standard"
+    },
+    {
+      "zone": "Africa/Casablanca",
+      "at": "2026-07-01T12:00:00Z",
+      "offset": "+01:00",
+      "name": "+01",
+      "type": "daylight"
+    },
+    {
+      "zone": "Africa/Casablanca",
+      "at": "2027-07-01T12:00:00Z",
+      "offset": "+00:00",
+      "name": "+00",
+      "type": "standard"
+    },
+    {
+      "zone": "Asia/Kolkata",
+      "at": "1850-01-01T00:00:00Z",
+      "offset": "+05:53:28",
+      "name": "LMT",
+      "type": "standard"
+    },
+    {
+      "zone": "Asia/Kolkata",
+      "at": "1900-01-01T00:00:00Z",
+      "offset": "+05:21:10",
+      "name": "MMT",
+      "type": "standard"
+    },
+    {
+      "zone": "America/New_York",
+      "at": "1883-11-18T16:59:59Z",
+      "offset": "-04:56:02",
+      "name": "LMT",
+      "type": "standard"
+    },
+    {
+      "zone": "America/New_York",
+      "at": "1883-11-18T17:00:00Z",
+      "offset": "-05:00",
+      "name": "EST",
+      "type": "standard"
+    },
+    {
+      "zone": "US/Eastern",
+      "at": "2026-07-01T12:00:00Z",
+      "offset": "-04:00",
+      "name": "EDT",
+      "type": "daylight"
+    },
+    {
+      "zone": "Etc/UTC",
+      "at": "1900-01-01T00:00:00Z",
+      "offset": "+00:00",
+      "name": "UTC",
+      "type": "standard"
+    },
+    {
+      "zone": "Pacific/Apia",
+      "at": "2011-12-31T10:00:00Z",
+      "offset": "+14:00",
+      "name": "+14",
+      "type": "daylight"
+    },
+    {
+      "zone": "Mars/Olympus",
+      "at": "2026-07-01T12:00:00Z",
+      "offset": null,
+      "name": null,
+      "type": null
+    }
   ]
 }

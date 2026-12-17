@@ -125,9 +125,19 @@ canonical('Mars/Olympus');           // null
 zone('US/Eastern');                  // { id: 'America/New_York', countries: ['US'], …, observances: [...] }
 zonesOfCountry('PL');                // ['Europe/Warsaw']
 selectableZoneIds();                 // picker list: no Etc/GMT±N, EST5EDT, …
+
+offset('America/Vancouver', new Date('2026-01-15T20:00:00Z'));
+                                     // { offset: '-08:00', seconds: -28800, name: 'PST', type: 'standard' }
+offset('America/Vancouver', new Date('2027-01-15T20:00:00Z'));
+                                     // { offset: '-07:00', seconds: -25200, name: 'MST', type: 'standard' }
+offset('Europe/Warsaw', Date.now());   // the offset in force now
 ```
 
-Also exported: `allZoneIds()`, `isZone()`, `aliases()`, `windowsZones()`, `countries()`, `cldr`, the raw `data`, and the types `ZoneEntry`, `Observance` and `Rule`.
+`offset()` takes a `Date` or epoch milliseconds and returns the offset in force in the zone at that instant, from the zone's observances: the last change at or before the instant decides it.
+Before a zone's first change it gives local mean time (`LMT`).
+It returns `null` for an unknown zone.
+
+Also exported: `allZoneIds()`, `isZone()`, `aliases()`, `windowsZones()`, `countries()`, `cldr`, the raw `data`, and the types `ZoneEntry`, `ZoneOffset`, `Observance` and `Rule`.
 The raw file is exported as `@sebastiankrupinski/timezones/timezones.json`.
 
 ES modules with type declarations. Requires Node 22+ or a bundler that supports JSON imports.
@@ -142,7 +152,14 @@ TimeZones::canonical('Pacific Standard Time');   // 'America/Los_Angeles'
 TimeZones::zone('Europe/Warsaw')?->countries;    // ['PL']
 TimeZones::zonesOfCountry('PL');                 // ['Europe/Warsaw']
 TimeZones::zone('Etc/GMT+5')?->selectable;       // false
+
+TimeZones::offset('America/Vancouver', new DateTimeImmutable('2027-01-15T20:00:00Z'));
+                                                 // ZoneOffset { offset: '-07:00', seconds: -25200, name: 'MST', type: 'standard' }
+TimeZones::offset('Europe/Warsaw', time())?->name;   // 'CET' or 'CEST'
 ```
+
+`offset()` takes a `DateTimeInterface` or UTC epoch seconds and works like the TypeScript one.
+It is a shortcut for `TimeZones::zone($name)?->offset($instant)`: `Zone::offset()` picks the latest change, which `Observance::lastChange()` finds with `Rule::dayIn()`.
 
 `zone()` returns a `Zone` (or `null`): a readonly object with the same fields as the JSON, its `observances` as `Observance` objects and their `rule` as a `Rule`:
 
@@ -218,7 +235,8 @@ npm install && npm run typecheck && npm test   # TypeScript (tests run against t
 composer install && vendor/bin/phpunit         # PHP
 ```
 
-Both suites run the shared cases in `tests/fixtures/cases.json`, and the PHP suite checks that `timezones.php` holds exactly the JSON's data. CI's `data:check` makes sure the committed data and `.ics` files match a fresh build.
+Both suites run the shared cases in `tests/fixtures/cases.json` (the `offsets` cases come from an independent tzdata of the same release),
+the TypeScript suite checks `offset()` at and just before every transition of every zone through 2100, and the PHP suite checks it at and just before every observance's first and last change, and that `timezones.php` holds exactly the JSON's data. CI's `data:check` makes sure the committed data and `.ics` files match a fresh build.
 
 ## License
 

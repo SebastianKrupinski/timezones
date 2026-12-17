@@ -4,9 +4,11 @@
  * metadata and its history as iCalendar VTIMEZONE observances.
  */
 import timezones from '../../data/timezones.json' with { type: 'json' };
+import { zoneOffset, type ZoneOffset } from './offsets.ts';
 import type { ZoneEntry } from './types.ts';
 
 export type { Observance, Rule, ZoneEntry } from './types.ts';
+export type { ZoneOffset } from './offsets.ts';
 
 /** A zone entry with its canonical id */
 export interface Zone extends ZoneEntry {
@@ -96,4 +98,16 @@ export function countries(): Record<string, string> {
 export function zonesOfCountry(code: string): string[] {
   const upper = code.toUpperCase();
   return Object.entries(data.zones).filter(([, entry]) => entry.countries.includes(upper)).map(([id]) => id);
+}
+
+/**
+ * The offset in force in a zone (any name canonical() accepts) at an instant:
+ * a Date or epoch milliseconds. Null when the zone is unknown.
+ */
+export function offset(name: string, instant: Date | number): ZoneOffset | null {
+  const id = canonical(name);
+  const entry = id === null ? undefined : data.zones[id];
+  if (id === null || !entry) return null;
+  const milliseconds = instant instanceof Date ? instant.getTime() : instant;
+  return zoneOffset(entry, Math.floor(milliseconds / 1000));
 }
