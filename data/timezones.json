@@ -1,6 +1,6 @@
 {
   "tzdb": "2026f",
-  "cldr": "49",
+  "cldr": "49-1",
   "zones": {
     "Africa/Abidjan": {
       "countries": ["CI"],

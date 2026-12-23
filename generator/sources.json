@@ -13,10 +13,10 @@
     }
   },
   "cldr": {
-    "version": "49",
+    "version": "49-1",
     "files": {
       "windowsZones": {
-        "url": "https://raw.githubusercontent.com/unicode-org/cldr/release-49/common/supplemental/windowsZones.xml",
+        "url": "https://raw.githubusercontent.com/unicode-org/cldr/release-49-1/common/supplemental/windowsZones.xml",
         "sha512": "46305a023c18502fa4f1b5c6275eb3a0f5842ecd97be1f32d480ce55d4a8b161d06777ef65082c58f1bfb6d7e26f8939e4deceabe8699fb79efcc3fb6e11b395"
       }
     }
